@@ -1,0 +1,73 @@
+product_table,model_name,warehouse,stock,restock_status
+phone_info,iQOO Z9,华东仓,6,需要补货
+phone_info,Redmi Note 13 Pro,华东仓,18,正常
+phone_info,荣耀 X50,华南仓,7,需要补货
+phone_info,一加 Ace 3,华北仓,9,需要补货
+phone_info,华为 Mate 60,华东仓,5,需要补货
+phone_info,华为 Pura 70,华南仓,12,正常
+phone_info,iPhone 15,华北仓,15,正常
+phone_info,小米 14,华东仓,20,正常
+laptop_info,联想 ThinkBook 14+,华东仓,8,需要补货
+laptop_info,惠普战 66,华南仓,13,正常
+laptop_info,联想小新 Pro16,华北仓,6,需要补货
+laptop_info,MacBook Air M3,华东仓,5,需要补货
+laptop_info,华为 MateBook 14,华南仓,7,需要补货
+laptop_info,荣耀 MagicBook Pro 16,华北仓,11,正常
+earphone_info,AirPods Pro 2,华东仓,8,需要补货
+earphone_info,Sony WF-1000XM5,华北仓,6,需要补货
+earphone_info,Bose QC Ultra Earbuds,华南仓,4,需要补货
+earphone_info,华为 FreeBuds Pro 3,华东仓,16,正常
+earphone_info,小米 Buds 5 Pro,华南仓,21,正常
+earphone_info,Redmi Buds 5,华东仓,45,正常
+earphone_info,Nothing Ear,华北仓,7,需要补货
+earphone_info,森海塞尔 Momentum True Wireless 4,华南仓,5,需要补货
+phone_info,Samsung Galaxy S24 Ultra,华东仓,5,需要补货
+phone_info,Samsung Galaxy Z Flip5,华南仓,7,需要补货
+phone_info,Samsung Galaxy Z Fold5,华北仓,3,需要补货
+phone_info,Samsung Galaxy A35,西南仓,28,库存充足
+phone_info,Google Pixel 9 Pro,华东仓,4,需要补货
+phone_info,Google Pixel 8a,华南仓,11,正常
+phone_info,小米 14 Ultra,华北仓,7,需要补货
+phone_info,Redmi Note 14 Pro,西南仓,38,库存充足
+phone_info,华为 Mate 60 Pro,华东仓,6,需要补货
+phone_info,华为 Pura 70 Ultra,华南仓,4,需要补货
+phone_info,OPPO Find X7 Ultra,华北仓,8,需要补货
+phone_info,vivo X100 Pro,西南仓,10,正常
+phone_info,iQOO 12,华东仓,15,正常
+phone_info,realme GT5 Pro,华南仓,12,正常
+phone_info,一加 Ace 3 Pro,华北仓,14,正常
+phone_info,荣耀 200 Pro,西南仓,11,正常
+phone_info,Sony Xperia 1 VI,华东仓,3,需要补货
+phone_info,ASUS ROG Phone 8,华南仓,5,需要补货
+phone_info,中兴 Axon 60 Ultra,华北仓,6,需要补货
+phone_info,Nothing Phone 2a,西南仓,18,正常
+laptop_info,MacBook Air M4,华东仓,6,需要补货
+laptop_info,MacBook Pro 16 M3 Max,华南仓,2,需要补货
+laptop_info,联想 ThinkPad X1 Carbon Gen 12,华北仓,3,需要补货
+laptop_info,联想拯救者 Y9000P,西南仓,5,需要补货
+laptop_info,华硕 ROG 魔霸新锐,华东仓,4,需要补货
+laptop_info,华硕 灵耀 14,华南仓,12,正常
+laptop_info,华为 MateBook 16s,华北仓,6,需要补货
+laptop_info,华为 MateBook D 16,西南仓,20,库存充足
+laptop_info,小米 Book Air 13,华东仓,8,需要补货
+laptop_info,戴尔 XPS 16,华南仓,3,需要补货
+laptop_info,惠普 Spectre x360,华北仓,5,需要补货
+laptop_info,三星 Galaxy Book4 Ultra,西南仓,2,需要补货
+laptop_info,微软 Surface Laptop 7,华东仓,3,需要补货
+laptop_info,宏碁 暗影骑士·擎,华南仓,9,需要补货
+laptop_info,机械革命 蛟龙 16,华北仓,10,正常
+earphone_info,AirPods 4,西南仓,12,正常
+earphone_info,Samsung Galaxy Buds3 Pro,华东仓,8,需要补货
+earphone_info,Sony WF-C510,华南仓,20,库存充足
+earphone_info,Sony WH-1000XM6,华北仓,4,需要补货
+earphone_info,Bose QuietComfort Ultra Headphones,西南仓,4,需要补货
+earphone_info,JBL Tune Beam,华东仓,25,库存充足
+earphone_info,华为 FreeBuds 6i,华南仓,18,正常
+earphone_info,小米 Buds 6,华北仓,22,库存充足
+earphone_info,OPPO Enco Air3 Pro,西南仓,15,正常
+earphone_info,vivo TWS Air Pro,华东仓,28,库存充足
+earphone_info,漫步者 NeoBuds Evo,华南仓,7,需要补货
+earphone_info,一加 Buds Pro 3,华北仓,11,正常
+earphone_info,Anker Soundcore Liberty 4 NC,西南仓,14,正常
+earphone_info,荣耀 Earbuds X7,华东仓,16,正常
+earphone_info,Beats Studio Pro,华南仓,5,需要补货

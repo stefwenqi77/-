@@ -1,0 +1,13 @@
+.git
+.env
+archive
+dist
+output/*
+!output/prediction_test_613.json
+!output/prediction_val_flash_200.json
+tmp
+__pycache__
+.pytest_cache
+*.pyc
+*.log
+*.db

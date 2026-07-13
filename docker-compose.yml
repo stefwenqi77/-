@@ -1,0 +1,43 @@
+services:
+  mysql:
+    image: mysql:8.0
+    command: --sql-mode=ANSI_QUOTES
+    environment:
+      MYSQL_ROOT_PASSWORD: nl2sql-local-root
+      MYSQL_DATABASE: nl2sql
+      MYSQL_USER: nl2sql
+      MYSQL_PASSWORD: nl2sql-local
+    ports:
+      - "3307:3306"
+    volumes:
+      - nl2sql_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  api:
+    build: .
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      NL2SQL_DB_MODE: mysql
+      DB_HOST: mysql
+      DB_PORT: "3306"
+      DB_USER: nl2sql
+      DB_PASSWORD: nl2sql-local
+      DB_NAME: nl2sql
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      DEEPSEEK_MODEL: ${DEEPSEEK_MODEL:-deepseek-v4-flash}
+      SQL_REPAIR_ATTEMPTS: "1"
+    command:
+      - sh
+      - -c
+      - python scripts/import_official_mysql.py && uvicorn service.api:app --host 0.0.0.0 --port 8000 --workers 1
+    ports:
+      - "8000:8000"
+
+volumes:
+  nl2sql_mysql_data:

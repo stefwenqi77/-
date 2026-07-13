@@ -1,0 +1,72 @@
+product_table,model_name,rating,review_count,positive_rate,data_note
+phone_info,Redmi Note 13 Pro,4.7,18320,96,课程演示评价数据
+phone_info,Redmi K70,4.6,14200,95,课程演示评价数据
+phone_info,荣耀 X50,4.7,20110,96,课程演示评价数据
+phone_info,iQOO Z9,4.6,12780,94,课程演示评价数据
+phone_info,一加 Ace 3,4.7,11980,95,课程演示评价数据
+phone_info,vivo S18,4.5,9860,93,课程演示评价数据
+phone_info,OPPO A2 Pro,4.5,10400,93,课程演示评价数据
+phone_info,华为 nova 12,4.6,13200,94,课程演示评价数据
+laptop_info,联想 ThinkBook 14+,4.6,6210,94,课程演示评价数据
+laptop_info,惠普战 66,4.5,7410,93,课程演示评价数据
+laptop_info,小米 Redmi Book Pro 14,4.5,5320,92,课程演示评价数据
+laptop_info,MacBook Air M3,4.8,8500,97,课程演示评价数据
+laptop_info,华为 MateBook 14,4.6,4900,94,课程演示评价数据
+laptop_info,荣耀 MagicBook Pro 16,4.5,4300,92,课程演示评价数据
+earphone_info,Redmi Buds 5,4.6,24500,95,课程演示评价数据
+earphone_info,小米 Buds 5 Pro,4.7,11200,96,课程演示评价数据
+earphone_info,vivo TWS 4,4.6,9200,94,课程演示评价数据
+earphone_info,倍思 Bowie MA10,4.5,15800,93,课程演示评价数据
+earphone_info,Sony WF-1000XM5,4.8,7600,97,课程演示评价数据
+earphone_info,AirPods Pro 2,4.8,18100,97,课程演示评价数据
+earphone_info,JBL Live Pro 2,4.5,6200,92,课程演示评价数据
+phone_info,Samsung Galaxy S24 Ultra,4.6,1619,95,课程演示评价数据
+phone_info,Samsung Galaxy Z Flip5,4.4,5372,92,课程演示评价数据
+phone_info,Samsung Galaxy Z Fold5,4.7,18670,92,课程演示评价数据
+phone_info,Samsung Galaxy A35,4.6,1841,91,课程演示评价数据
+phone_info,Google Pixel 9 Pro,4.3,8423,91,课程演示评价数据
+phone_info,Google Pixel 8a,4.6,24262,97,课程演示评价数据
+phone_info,小米 14 Ultra,4.4,20109,95,课程演示评价数据
+phone_info,Redmi Note 14 Pro,4.8,1012,93,课程演示评价数据
+phone_info,华为 Mate 60 Pro,4.7,11949,95,课程演示评价数据
+phone_info,华为 Pura 70 Ultra,4.3,11829,92,课程演示评价数据
+phone_info,OPPO Find X7 Ultra,4.3,3969,96,课程演示评价数据
+phone_info,vivo X100 Pro,4.8,20582,95,课程演示评价数据
+phone_info,iQOO 12,4.8,24711,98,课程演示评价数据
+phone_info,realme GT5 Pro,4.6,13203,92,课程演示评价数据
+phone_info,一加 Ace 3 Pro,4.6,21399,96,课程演示评价数据
+phone_info,荣耀 200 Pro,4.6,23887,92,课程演示评价数据
+phone_info,Sony Xperia 1 VI,4.2,8267,95,课程演示评价数据
+phone_info,ASUS ROG Phone 8,4.9,8428,92,课程演示评价数据
+phone_info,中兴 Axon 60 Ultra,4.5,15657,96,课程演示评价数据
+phone_info,Nothing Phone 2a,4.3,12441,94,课程演示评价数据
+laptop_info,MacBook Air M4,4.7,23797,92,课程演示评价数据
+laptop_info,MacBook Pro 16 M3 Max,4.6,6407,94,课程演示评价数据
+laptop_info,联想 ThinkPad X1 Carbon Gen 12,4.3,13233,95,课程演示评价数据
+laptop_info,联想拯救者 Y9000P,4.9,21771,94,课程演示评价数据
+laptop_info,华硕 ROG 魔霸新锐,4.7,2632,94,课程演示评价数据
+laptop_info,华硕 灵耀 14,4.8,11136,97,课程演示评价数据
+laptop_info,华为 MateBook 16s,4.4,7713,96,课程演示评价数据
+laptop_info,华为 MateBook D 16,4.3,17158,97,课程演示评价数据
+laptop_info,小米 Book Air 13,4.8,21864,98,课程演示评价数据
+laptop_info,戴尔 XPS 16,4.3,5375,94,课程演示评价数据
+laptop_info,惠普 Spectre x360,4.7,18461,95,课程演示评价数据
+laptop_info,三星 Galaxy Book4 Ultra,4.7,14838,97,课程演示评价数据
+laptop_info,微软 Surface Laptop 7,4.5,5332,98,课程演示评价数据
+laptop_info,宏碁 暗影骑士·擎,4.3,2343,92,课程演示评价数据
+laptop_info,机械革命 蛟龙 16,4.3,6042,97,课程演示评价数据
+earphone_info,AirPods 4,4.6,13408,97,课程演示评价数据
+earphone_info,Samsung Galaxy Buds3 Pro,4.6,16137,95,课程演示评价数据
+earphone_info,Sony WF-C510,4.9,1176,92,课程演示评价数据
+earphone_info,Sony WH-1000XM6,4.7,18395,95,课程演示评价数据
+earphone_info,Bose QuietComfort Ultra Headphones,4.7,11946,92,课程演示评价数据
+earphone_info,JBL Tune Beam,4.4,5982,98,课程演示评价数据
+earphone_info,华为 FreeBuds 6i,4.2,24461,95,课程演示评价数据
+earphone_info,小米 Buds 6,4.9,6654,92,课程演示评价数据
+earphone_info,OPPO Enco Air3 Pro,4.8,10579,94,课程演示评价数据
+earphone_info,vivo TWS Air Pro,4.3,6093,91,课程演示评价数据
+earphone_info,漫步者 NeoBuds Evo,4.6,16810,91,课程演示评价数据
+earphone_info,一加 Buds Pro 3,4.3,12694,95,课程演示评价数据
+earphone_info,Anker Soundcore Liberty 4 NC,4.4,8692,92,课程演示评价数据
+earphone_info,荣耀 Earbuds X7,4.3,16724,92,课程演示评价数据
+earphone_info,Beats Studio Pro,4.9,18255,93,课程演示评价数据

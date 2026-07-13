@@ -1,0 +1,3683 @@
+{
+  "team_id": "2075438978563178497",
+  "results": [
+    {
+      "id": "0",
+      "query": "我想找适合客厅用的柜机，要求使用R32冷媒、带自清洁功能，而且噪音不超过50分贝，有哪些可以选？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用面积_平方米, 噪音_dB, 制冷量_W FROM air_conditioner WHERE 安装方式 = '立柜式' AND 冷媒类型 = 'R32' AND 自清洁功能 = '是' AND 噪音_dB <= 50 AND 适用场景 LIKE '%客厅%'",
+      "lantancy": "3.879s"
+    },
+    {
+      "id": "1",
+      "query": "哪些空调使用R32冷媒、制冷量在3500W以上、能效比制热超过4.0，而且支持语音控制和睡眠模式，适合卧室用的？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 制冷量_W, 能效比_制热, 适用面积_平方米 FROM air_conditioner WHERE 冷媒类型 = 'R32' AND 制冷量_W > 3500 AND 能效比_制热 > 4.0 AND 语音控制 = '是' AND 睡眠模式 = '是' AND 适用场景 LIKE '%卧室%'",
+      "lantancy": "3.599s"
+    },
+    {
+      "id": "2",
+      "query": "我想找噪音不超过20分贝、适用面积20平以上、有自清洁功能和除湿功能的壁挂式空调，最好是日立或者大金的，有哪些型号？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 噪音_dB, 适用面积_平方米, 自清洁功能, 除湿功能 FROM air_conditioner WHERE 噪音_dB <= 20 AND 适用面积_平方米 >= 20 AND 自清洁功能 = '是' AND 除湿功能 = '是' AND 安装方式 = '壁挂式' AND 品牌 IN ('日立','大金')",
+      "lantancy": "2.814s"
+    },
+    {
+      "id": "3",
+      "query": "有没有压缩机保修10年以上、能效比制冷超过4.0、支持WiFi控制和定时功能的全直流变频空调，要求制冷最高温度能到50度的？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 压缩机保修年限_年, 能效比_制冷, WiFi控制, 定时功能, 变频类型, 制冷最高温度_℃ FROM air_conditioner WHERE 压缩机保修年限_年 >= 10 AND 能效比_制冷 > 4.0 AND WiFi控制 = '是' AND 定时功能 = '是' AND 变频类型 = '全直流变频' AND 制冷最高温度_℃ = 50",
+      "lantancy": "4.215s"
+    },
+    {
+      "id": "4",
+      "query": "想买一台2024年上市的柜机空调，要求适用面积至少60平米，制热量7000W以上，带上下左右摆风，用R410A冷媒的，有什么推荐？",
+      "predicted_sql": "SELECT 品牌, 型号, 适用面积_平方米, 制热量_W, 摆风方式, 冷媒类型 FROM air_conditioner WHERE 上市年份 = 2024 AND 安装方式 LIKE '%柜%' AND 适用面积_平方米 >= 60 AND 制热量_W > 7000 AND 摆风方式 LIKE '%上下左右%' AND 冷媒类型 = 'R410A'",
+      "lantancy": "3.355s"
+    },
+    {
+      "id": "5",
+      "query": "我家是老房子电压不太稳，想找个适用电压范围是198~242V的空调，要求室外机不超过30公斤、管道长度至少3米、有睡眠模式和节能模式，最好是松下或者志高的，有什么型号？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用电压范围_V, 室外机重量_kg, 管道长度_m FROM air_conditioner WHERE 适用电压范围_V = '198~242V' AND 室外机重量_kg <= 30 AND 管道长度_m >= 3 AND 睡眠模式 = '是' AND 节能模式 = '是' AND 品牌 IN ('松下','志高')",
+      "lantancy": "3.076s"
+    },
+    {
+      "id": "6",
+      "query": "我想找年耗电量不超过500度、循环风量600以上、带空气净化和负离子功能的一级能效壁挂式空调，要求压缩机是转子式的，有哪些可以选？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 年耗电量_kWh, 循环风量_立方米每小时, 能效等级 FROM air_conditioner WHERE 年耗电量_kWh <= 500 AND 循环风量_立方米每小时 > 600 AND 空气净化功能 = '是' AND 负离子功能 = '是' AND 能效等级 = 1 AND 安装方式 = '壁挂式' AND 压缩机类型 = '转子式'",
+      "lantancy": "6.458s"
+    },
+    {
+      "id": "7",
+      "query": "室外机防腐等级为C3、适用气候类型为T1的三相电空调，它们的型号、制冷量和制热量分别是多少？",
+      "predicted_sql": "SELECT 型号, 制冷量_W, 制热量_W FROM air_conditioner WHERE 室外机防腐等级 = 'C3' AND 适用气候类型 = 'T1' AND 电源相数 = '三相'",
+      "lantancy": "2.947s"
+    },
+    {
+      "id": "8",
+      "query": "2024年上市的带自清洁功能的柜式空调，室外机重量和室外机尺寸分别是多少？",
+      "predicted_sql": "SELECT 室外机重量_kg, 室外机尺寸 FROM air_conditioner WHERE 上市年份 = 2024 AND 自清洁功能 = '是' AND 安装方式 = '立柜式'",
+      "lantancy": "3.453s"
+    },
+    {
+      "id": "9",
+      "query": "噪音不超过20分贝的一级能效空调，它们的循环风量和摆风方式分别是怎样的？",
+      "predicted_sql": "SELECT 循环风量_立方米每小时, 摆风方式 FROM air_conditioner WHERE 噪音_dB <= 20 AND 能效等级 = 1",
+      "lantancy": "2.590s"
+    },
+    {
+      "id": "10",
+      "query": "适用面积在50平米以上的三相电空调，它们的品牌、型号、制冷剂充注量和年耗电量分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷剂充注量_kg, 年耗电量_kWh FROM air_conditioner WHERE 适用面积_平方米 > 50 AND 电源相数 = '三相'",
+      "lantancy": "2.268s"
+    },
+    {
+      "id": "11",
+      "query": "制冷量在3500W以上且带自清洁功能的立柜式空调，它们的室内机尺寸、室外机重量和过滤网类型分别是什么？",
+      "predicted_sql": "SELECT 室内机尺寸, 室外机重量_kg, 过滤网类型 FROM air_conditioner WHERE CAST(制冷量_W AS REAL) > 3500 AND 自清洁功能 = '是' AND 安装方式 = '立柜式'",
+      "lantancy": "3.073s"
+    },
+    {
+      "id": "12",
+      "query": "2024年上市的壁挂式一级能效空调，它们的系列名称、冷媒类型和年耗电量各是多少？",
+      "predicted_sql": "SELECT 系列, 冷媒类型, 年耗电量_kWh FROM air_conditioner WHERE 上市年份 = 2024 AND 安装方式 LIKE '%壁挂式%' AND 能效等级 = 1",
+      "lantancy": "3.091s"
+    },
+    {
+      "id": "13",
+      "query": "支持WiFi控制和语音控制的嵌入式空调，它们的品牌、型号、最大管道长度和最大高度差分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 最大管道长度_m, 最大高度差_m FROM air_conditioner WHERE WiFi控制 = '是' AND 语音控制 = '是' AND 安装方式 = '嵌入式'",
+      "lantancy": "2.589s"
+    },
+    {
+      "id": "14",
+      "query": "松下CS-Z60VKHS这款空调的能效、制冷制热能力以及智能功能方面的配置是怎样的？",
+      "predicted_sql": "SELECT 能效等级, 能效比_制冷, 能效比_制热, 制冷量_W, 制热量_W, 制冷功率_W, 制热功率_W, WiFi控制, 智能控制, 语音控制 FROM air_conditioner WHERE 型号 = 'CS-Z60VKHS'",
+      "lantancy": "2.493s"
+    },
+    {
+      "id": "15",
+      "query": "帮我查一下三菱电机霓虹系列MSZ-NX50VFD这款空调的所有参数信息",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 品牌='三菱电机' AND 系列='霓虹系列' AND 型号='MSZ-NX50VFD'",
+      "lantancy": "2.302s"
+    },
+    {
+      "id": "16",
+      "query": "我想买LG的S3-W306K3AA，能帮我把这个型号的参数都拉出来看看吗",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 品牌 = 'LG' AND 型号 = 'S3-W306K3AA'",
+      "lantancy": "1.824s"
+    },
+    {
+      "id": "17",
+      "query": "开利户式中央空调40GXC072DS这个型号怎么样？帮我看看它的详细参数",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 型号 = '40GXC072DS'",
+      "lantancy": "1.751s"
+    },
+    {
+      "id": "18",
+      "query": "日立豪华系列RAS-32NX的完整参数配置能给我看一下吗？",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 品牌 = '日立' AND 系列 = '豪华系列' AND 型号 = 'RAS-32NX'",
+      "lantancy": "2.627s"
+    },
+    {
+      "id": "19",
+      "query": "松下CS-RZ系列的CS-RZ35VKA空调各项参数都有哪些？麻烦帮我查一下",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 品牌 = '松下' AND 系列 = 'CS-RZ系列' AND 型号 = 'CS-RZ35VKA'",
+      "lantancy": "2.528s"
+    },
+    {
+      "id": "20",
+      "query": "帮我查查三菱电机变频系列那款MSZ-EF50VES的所有信息，我想全面了解一下这台机器",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 品牌 = '三菱电机' AND 型号 = 'MSZ-EF50VES'",
+      "lantancy": "2.112s"
+    },
+    {
+      "id": "21",
+      "query": "我想了解一下开利精密空调系列的42DWQ144N，能把所有参数信息都调出来吗？",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 品牌 = '开利' AND 型号 = '42DWQ144N'",
+      "lantancy": "2.404s"
+    },
+    {
+      "id": "22",
+      "query": "松下CS-TX71WKA的压缩机类型是什么？",
+      "predicted_sql": "SELECT 压缩机类型 FROM air_conditioner WHERE 型号 = 'CS-TX71WKA'",
+      "lantancy": "1.507s"
+    },
+    {
+      "id": "23",
+      "query": "三菱电机MSZ-EF25VES的制冷最高工作温度能到多少度？",
+      "predicted_sql": "SELECT 制冷最高温度_℃ FROM air_conditioner WHERE 型号 = 'MSZ-EF25VES'",
+      "lantancy": "1.562s"
+    },
+    {
+      "id": "24",
+      "query": "开利42QHC018FS的制冷剂充注量是多少公斤？",
+      "predicted_sql": "SELECT 制冷剂充注量_kg FROM air_conditioner WHERE 型号 = '42QHC018FS'",
+      "lantancy": "2.075s"
+    },
+    {
+      "id": "25",
+      "query": "格力KFR-26GW/NhAa3BAk这个型号的循环风量有多大？",
+      "predicted_sql": "SELECT 循环风量_立方米每小时 FROM air_conditioner WHERE 型号 = 'KFR-26GW/NhAa3BAk'",
+      "lantancy": "1.701s"
+    },
+    {
+      "id": "26",
+      "query": "三菱电机MSZ-ZW3622S能在多低的温度下制热？",
+      "predicted_sql": "SELECT 制热最低温度_℃ FROM air_conditioner WHERE 型号 = 'MSZ-ZW3622S'",
+      "lantancy": "1.697s"
+    },
+    {
+      "id": "27",
+      "query": "长虹KFR-35GW/DHY+R3这款空调用的是什么冷媒？",
+      "predicted_sql": "SELECT 冷媒类型 FROM air_conditioner WHERE 型号 = 'KFR-35GW/DHY+R3'",
+      "lantancy": "1.530s"
+    },
+    {
+      "id": "28",
+      "query": "日立RAS-28YVP一年大概耗多少度电？",
+      "predicted_sql": "SELECT 年耗电量_kWh FROM air_conditioner WHERE 型号 = 'RAS-28YVP'",
+      "lantancy": "1.832s"
+    },
+    {
+      "id": "29",
+      "query": "TCL KFRd-50GW/D-XFP11Bp(B1)的循环风量是多少？",
+      "predicted_sql": "SELECT 循环风量_立方米每小时 FROM air_conditioner WHERE 型号 = 'KFRd-50GW/D-XFP11Bp(B1)'",
+      "lantancy": "1.725s"
+    },
+    {
+      "id": "30",
+      "query": "美的酷金KFR-32GW/BP3DN8Y-PC401(B1)这款空调支持WiFi控制吗？它的智能控制、语音控制、自清洁功能和睡眠模式情况怎么样？",
+      "predicted_sql": "SELECT 品牌, 型号, WiFi控制, 智能控制, 语音控制, 自清洁功能, 睡眠模式 FROM air_conditioner WHERE 型号='KFR-32GW/BP3DN8Y-PC401(B1)'",
+      "lantancy": "3.094s"
+    },
+    {
+      "id": "31",
+      "query": "长虹KFR-32GW/DHY+C1这款空调的安装方式、循环风量、制热最低温度、适用气候类型和防护等级各是什么？",
+      "predicted_sql": "SELECT 安装方式, 循环风量_立方米每小时, 制热最低温度_℃, 适用气候类型, 防护等级 FROM air_conditioner WHERE 型号 = 'KFR-32GW/DHY+C1'",
+      "lantancy": "2.160s"
+    },
+    {
+      "id": "32",
+      "query": "海尔KFR-35GW/02EAA81U1这款空调的噪音、风速档位数、摆风方式、导风板数量和遥控器类型分别是怎样的？",
+      "predicted_sql": "SELECT 噪音_dB, 风速档位数, 摆风方式, 导风板数量, 遥控器类型 FROM air_conditioner WHERE 型号 = 'KFR-35GW/02EAA81U1'",
+      "lantancy": "2.887s"
+    },
+    {
+      "id": "33",
+      "query": "日立RAS-14NX3这款空调的能效等级、能效比（制冷和制热）、年耗电量和节能模式情况怎么样？",
+      "predicted_sql": "SELECT 能效等级, 能效比_制冷, 能效比_制热, 年耗电量_kWh, 节能模式 FROM air_conditioner WHERE 型号 = 'RAS-14NX3'",
+      "lantancy": "2.092s"
+    },
+    {
+      "id": "34",
+      "query": "美的KFR-26GW/N8MXC1这款空调的适用面积、安装方式、变频类型、自清洁功能和适用场景分别是什么？",
+      "predicted_sql": "SELECT 适用面积_平方米, 安装方式, 变频类型, 自清洁功能, 适用场景 FROM air_conditioner WHERE 型号 = 'KFR-26GW/N8MXC1'",
+      "lantancy": "2.309s"
+    },
+    {
+      "id": "35",
+      "query": "志高KFR-140LW/YF2+1这款空调的室内机尺寸、室外机尺寸、室内机重量、室外机重量和安装方式分别是什么？",
+      "predicted_sql": "SELECT 室内机尺寸, 室外机尺寸, 室内机重量_kg, 室外机重量_kg, 安装方式 FROM air_conditioner WHERE 型号 = 'KFR-140LW/YF2+1'",
+      "lantancy": "2.416s"
+    },
+    {
+      "id": "36",
+      "query": "长虹KFR-72LW/DHF3+A1这款空调的电源电压、电源相数、适用电压范围、制热最低温度和制冷最高温度各是多少？",
+      "predicted_sql": "SELECT 电源电压_V, 电源相数, 适用电压范围_V, 制热最低温度_℃, 制冷最高温度_℃ FROM air_conditioner WHERE 型号 = 'KFR-72LW/DHF3+A1'",
+      "lantancy": "2.713s"
+    },
+    {
+      "id": "37",
+      "query": "大金和三星的壁挂式空调在制冷功率、制热功率、年耗电量和能效比方面各是什么情况？",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷功率_W, 制热功率_W, 年耗电量_kWh, 能效比_制冷, 能效比_制热 FROM air_conditioner WHERE 品牌 IN ('大金', '三星') AND 安装方式 = '壁挂式'",
+      "lantancy": "2.693s"
+    },
+    {
+      "id": "38",
+      "query": "格力天丽和格力大松这两个系列，在循环风量、噪音、除湿量、摆风方式和风速档位数上各是什么情况？",
+      "predicted_sql": "SELECT 系列, 循环风量_立方米每小时, 噪音_dB, 除湿量_升每小时, 摆风方式, 风速档位数 FROM air_conditioner WHERE 品牌 = '格力' AND 系列 IN ('天丽', '大松')",
+      "lantancy": "3.045s"
+    },
+    {
+      "id": "39",
+      "query": "壁挂式和柜式空调在保修年限、压缩机保修年限和防护等级上有什么区别？帮我列出来对比下",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 保修年限_年, 压缩机保修年限_年, 防护等级 FROM air_conditioner WHERE 安装方式 IN ('壁挂式', '柜式') ORDER BY 安装方式, 品牌, 系列, 型号",
+      "lantancy": "6.016s"
+    },
+    {
+      "id": "40",
+      "query": "噪音只有19分贝的空调是哪些品牌的什么系列？",
+      "predicted_sql": "SELECT 品牌, 系列 FROM air_conditioner WHERE 噪音_dB = 19",
+      "lantancy": "1.456s"
+    },
+    {
+      "id": "41",
+      "query": "室外机重量超过80公斤的空调都有哪些？把品牌、系列、型号和安装方式列出来",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 安装方式 FROM air_conditioner WHERE 室外机重量_kg > 80",
+      "lantancy": "2.071s"
+    },
+    {
+      "id": "42",
+      "query": "哪些空调用的是三菱电机的压缩机？列出品牌、系列和型号",
+      "predicted_sql": "SELECT 品牌, 系列, 型号 FROM air_conditioner WHERE 压缩机品牌 = '三菱电机'",
+      "lantancy": "1.950s"
+    },
+    {
+      "id": "43",
+      "query": "适用面积在130平米以上、采用嵌入式安装的空调有哪些？请列出品牌、系列、型号和适用场景",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用场景 FROM air_conditioner WHERE CAST(适用面积_平方米 AS REAL) > 130 AND 安装方式 = '嵌入式'",
+      "lantancy": "3.091s"
+    },
+    {
+      "id": "44",
+      "query": "噪音只有19分贝的空调是哪些？我想看品牌、系列、型号和适用面积",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用面积_平方米 FROM air_conditioner WHERE 噪音_dB = 19",
+      "lantancy": "1.753s"
+    },
+    {
+      "id": "45",
+      "query": "支持WiFi控制和语音控制的立柜式空调，它们的品牌、型号、制冷量和年耗电量分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷量_W, 年耗电量_kWh FROM air_conditioner WHERE WiFi控制 = '是' AND 语音控制 = '是' AND 安装方式 = '立柜式'",
+      "lantancy": "1.872s"
+    },
+    {
+      "id": "46",
+      "query": "三相电源的定频空调都有哪些，想了解它们的品牌、型号、制冷量、额定功率、适用面积和压缩机品牌？",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷量_W, 额定功率_W, 适用面积_平方米, 压缩机品牌 FROM air_conditioner WHERE 电源相数 = '三相' AND 变频类型 = '定频'",
+      "lantancy": "2.198s"
+    },
+    {
+      "id": "47",
+      "query": "室外机重量超过100公斤并且采用三相电源的空调，它们的品牌、型号、系列、适用面积、制冷量、制热量、安装方式和适用场景分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 系列, 适用面积_平方米, 制冷量_W, 制热量_W, 安装方式, 适用场景 FROM air_conditioner WHERE 室外机重量_kg > 100 AND 电源相数 = '三相'",
+      "lantancy": "2.683s"
+    },
+    {
+      "id": "48",
+      "query": "制热最低温度能到零下20度且适用面积在50平方米以上的空调，它们的品牌、型号、变频类型、冷媒类型、压缩机品牌、压缩机类型和能效等级分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 变频类型, 冷媒类型, 压缩机品牌, 压缩机类型, 能效等级 FROM air_conditioner WHERE 制热最低温度_℃ <= -20 AND 适用面积_平方米 >= 50",
+      "lantancy": "1.680s"
+    },
+    {
+      "id": "49",
+      "query": "2024年上市的一级能效壁挂式空调里，哪些有负离子功能？请列出它们的品牌、型号、系列、制冷量、能效比（制冷）、过滤网类型和年耗电量。",
+      "predicted_sql": "SELECT 品牌, 型号, 系列, 制冷量_W, 能效比_制冷, 过滤网类型, 年耗电量_kWh FROM air_conditioner WHERE 上市年份 = 2024 AND 能效等级 = 1 AND 安装方式 = '壁挂式' AND 负离子功能 = '是'",
+      "lantancy": "2.653s"
+    },
+    {
+      "id": "50",
+      "query": "噪音不超过25分贝而且支持上下左右自动摆风的空调，它们的品牌、型号、系列、安装方式、循环风量、风速档位数和导风板数量是怎样的？",
+      "predicted_sql": "SELECT 品牌, 型号, 系列, 安装方式, 循环风量_立方米每小时, 风速档位数, 导风板数量 FROM air_conditioner WHERE 噪音_dB <= 25 AND 摆风方式 = '上下左右自动摆风'",
+      "lantancy": "2.853s"
+    },
+    {
+      "id": "51",
+      "query": "制冷能效比最高的前5款空调是哪些？请列出品牌、系列、型号、制冷能效比和能效等级",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 能效比_制冷, 能效等级 FROM air_conditioner ORDER BY 能效比_制冷 DESC LIMIT 5",
+      "lantancy": "2.072s"
+    },
+    {
+      "id": "52",
+      "query": "噪音最低的前8款壁挂式空调是哪些？请列出品牌、系列、型号、噪音和能效等级",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 噪音_dB, 能效等级 FROM air_conditioner WHERE 空调类型 = '壁挂式' ORDER BY 噪音_dB ASC LIMIT 8",
+      "lantancy": "2.889s"
+    },
+    {
+      "id": "53",
+      "query": "制冷功率最低的前6款一级能效空调有哪些？请告诉我品牌、型号、制冷功率、制冷量和压缩机类型",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷功率_W, 制冷量_W, 压缩机类型 FROM air_conditioner WHERE 能效等级 = 1 ORDER BY 制冷功率_W ASC LIMIT 6",
+      "lantancy": "2.724s"
+    },
+    {
+      "id": "54",
+      "query": "循环风量最大的前5款空调分别是什么？请列出品牌、型号、循环风量、适用面积和安装方式",
+      "predicted_sql": "SELECT 品牌, 型号, 循环风量_立方米每小时, 适用面积_平方米, 安装方式 FROM air_conditioner ORDER BY 循环风量_立方米每小时 DESC LIMIT 5",
+      "lantancy": "2.139s"
+    },
+    {
+      "id": "55",
+      "query": "制冷功率最低的前6款空调有哪些？请给出品牌、型号、制冷功率、制冷量和变频类型",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷功率_W, 制冷量_W, 变频类型 FROM air_conditioner ORDER BY 制冷功率_W ASC LIMIT 6",
+      "lantancy": "2.404s"
+    },
+    {
+      "id": "56",
+      "query": "噪音最低的前7款空调都是哪些？帮我列出品牌、系列、型号、噪音、空调类型和适用场景",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 噪音_dB, 空调类型, 适用场景 FROM air_conditioner ORDER BY 噪音_dB ASC LIMIT 7",
+      "lantancy": "2.498s"
+    },
+    {
+      "id": "57",
+      "query": "哪些空调的制热量最大？帮我找出前5名，显示品牌、型号、制热量、制热功率和制热最低温度",
+      "predicted_sql": "SELECT 品牌, 型号, 制热量_W, 制热功率_W, 制热最低温度_℃ FROM air_conditioner ORDER BY 制热量_W DESC LIMIT 5",
+      "lantancy": "2.003s"
+    },
+    {
+      "id": "58",
+      "query": "循环风量最大的前5款空调分别是什么？请列出品牌、型号、循环风量、安装方式和噪音",
+      "predicted_sql": "SELECT 品牌, 型号, 循环风量_立方米每小时, 安装方式, 噪音_dB FROM air_conditioner ORDER BY 循环风量_立方米每小时 DESC LIMIT 5",
+      "lantancy": "2.316s"
+    },
+    {
+      "id": "59",
+      "query": "适用面积最大的前10款空调有哪些？请列出品牌、系列、型号、适用面积、制冷量和安装方式",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用面积_平方米, 制冷量_W, 安装方式 FROM air_conditioner ORDER BY 适用面积_平方米 DESC LIMIT 10",
+      "lantancy": "1.931s"
+    },
+    {
+      "id": "60",
+      "query": "年耗电量在200到500度之间、压缩机保修年限不低于10年的全直流变频空调有哪些，按年耗电量从低到高排列，显示品牌、系列、型号、年耗电量、压缩机保修年限和变频类型",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 年耗电量_kWh, 压缩机保修年限_年, 变频类型 FROM air_conditioner WHERE 年耗电量_kWh BETWEEN 200 AND 500 AND 压缩机保修年限_年 >= 10 AND 变频类型 = '全直流变频' ORDER BY 年耗电量_kWh ASC",
+      "lantancy": "2.171s"
+    },
+    {
+      "id": "61",
+      "query": "年耗电量在200到500度之间、保修年限不少于3年且上市年份为2024年的直流变频空调有哪些，按年耗电量从低到高排列，显示品牌、系列、型号、年耗电量、保修年限和变频类型",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 年耗电量_kWh, 保修年限_年, 变频类型 FROM air_conditioner WHERE 年耗电量_kWh BETWEEN 200 AND 500 AND 保修年限_年 >= 3 AND 上市年份 = 2024 AND 变频类型 = '直流变频' ORDER BY 年耗电量_kWh ASC",
+      "lantancy": "3.332s"
+    },
+    {
+      "id": "62",
+      "query": "制冷功率在1000到1500瓦之间、适用面积在15到30平方米、噪音不超过40分贝的空调都有哪些，按年耗电量从低到高排，显示品牌、型号、制冷功率、适用面积、噪音和年耗电量",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷功率_W, 适用面积_平方米, 噪音_dB, 年耗电量_kWh FROM air_conditioner WHERE CAST(制冷功率_W AS REAL) BETWEEN 1000 AND 1500 AND 适用面积_平方米 BETWEEN 15 AND 30 AND CAST(噪音_dB AS REAL) <= 40 ORDER BY 年耗电量_kWh ASC",
+      "lantancy": "2.644s"
+    },
+    {
+      "id": "63",
+      "query": "循环风量在600到1000立方米每小时之间、室外机重量不超过50公斤且能效等级为1级的冷暖型空调有哪些，按能效比（制热）从高到低排列，显示品牌、型号、循环风量、室外机重量、能效等级和能效比（制热）",
+      "predicted_sql": "SELECT 品牌, 型号, 循环风量_立方米每小时, 室外机重量_kg, 能效等级, 能效比_制热 FROM air_conditioner WHERE 循环风量_立方米每小时 BETWEEN 600 AND 1000 AND CAST(室外机重量_kg AS REAL) <= 50 AND 能效等级 = 1 AND 空调类型 = '冷暖型' ORDER BY 能效比_制热 DESC",
+      "lantancy": "3.424s"
+    },
+    {
+      "id": "64",
+      "query": "制热量在3000到5000瓦之间、制热最低温度不高于-10度、压缩机保修年限至少8年的空调有哪些，按制热功率从低到高排列，显示品牌、型号、制热量、制热功率、制热最低温度、压缩机品牌和压缩机保修年限",
+      "predicted_sql": "SELECT 品牌, 型号, 制热量_W, 制热功率_W, 制热最低温度_℃, 压缩机品牌, 压缩机保修年限_年 FROM air_conditioner WHERE 制热量_W BETWEEN 3000 AND 5000 AND 制热最低温度_℃ <= -10 AND 压缩机保修年限_年 >= 8 ORDER BY 制热功率_W ASC",
+      "lantancy": "3.856s"
+    },
+    {
+      "id": "65",
+      "query": "额定功率在800到1500瓦之间、适用面积不小于30平方米、支持WiFi控制且有自清洁功能的空调有哪些，按能效比（制冷）从高到低排列，显示品牌、系列、型号、额定功率、适用面积、能效等级和能效比（制冷）",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 额定功率_W, 适用面积_平方米, 能效等级, 能效比_制冷 FROM air_conditioner WHERE 额定功率_W BETWEEN 800 AND 1500 AND 适用面积_平方米 >= 30 AND WiFi控制 = '是' AND 自清洁功能 = '是' ORDER BY 能效比_制冷 DESC",
+      "lantancy": "2.470s"
+    },
+    {
+      "id": "66",
+      "query": "室外机重量在25到35公斤之间、制冷量不低于2500瓦、噪音在20到35分贝之间的壁挂式空调有哪些，按能效比（制冷）从高到低排列，显示品牌、型号、制冷量、噪音、室外机重量和能效比（制冷）",
+      "predicted_sql": "SELECT 品牌, 型号, 制冷量_W, 噪音_dB, 室外机重量_kg, 能效比_制冷 FROM air_conditioner WHERE 室外机重量_kg BETWEEN 25 AND 35 AND 制冷量_W >= 2500 AND 噪音_dB BETWEEN 20 AND 35 AND 空调类型 = '壁挂式' ORDER BY 能效比_制冷 DESC",
+      "lantancy": "4.637s"
+    },
+    {
+      "id": "67",
+      "query": "上市年份在2023到2024年之间、年耗电量不超过300度、制冷最高温度达到43度以上的直流变频空调有哪些，按能效比（制冷）从高到低排列，显示品牌、系列、型号、变频类型、年耗电量、制冷最高温度和能效比（制冷）",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 变频类型, 年耗电量_kWh, 制冷最高温度_℃, 能效比_制冷 FROM air_conditioner WHERE 上市年份 BETWEEN 2023 AND 2024 AND 年耗电量_kWh <= 300 AND 制冷最高温度_℃ >= 43 AND 变频类型 = '直流变频' ORDER BY 能效比_制冷 DESC",
+      "lantancy": "2.616s"
+    },
+    {
+      "id": "68",
+      "query": "想找适合客厅用的立柜式空调，要求是直流变频、使用R32冷媒、噪音不超过50分贝的，有哪些型号？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 噪音_dB, 适用面积_平方米 FROM air_conditioner WHERE 安装方式 = '立柜式' AND 变频类型 = '直流变频' AND 冷媒类型 = 'R32' AND 噪音_dB <= 50 AND 适用场景 LIKE '%客厅%'",
+      "lantancy": "3.670s"
+    },
+    {
+      "id": "69",
+      "query": "帮我找一下适用面积在20平方米以上、循环风量超过800立方米每小时、制热最低温度能到零下20度以下、并且有空气净化功能的直流变频空调有哪些？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号 FROM air_conditioner WHERE 适用面积_平方米 >= 20 AND 循环风量_立方米每小时 > 800 AND 制热最低温度_℃ <= -20 AND 空气净化功能 = '是' AND 变频类型 = '直流变频'",
+      "lantancy": "2.501s"
+    },
+    {
+      "id": "70",
+      "query": "请帮我查一下立柜式安装、使用R410A冷媒、制冷量在5000W以上、循环风量超过1000立方米每小时、而且室外机重量不超过55公斤的空调有哪些？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 制冷量_W, 循环风量_立方米每小时, 室外机重量_kg FROM air_conditioner WHERE 安装方式 = '立柜式' AND 冷媒类型 = 'R410A' AND 制冷量_W > 5000 AND 循环风量_立方米每小时 > 1000 AND 室外机重量_kg <= 55",
+      "lantancy": "2.589s"
+    },
+    {
+      "id": "71",
+      "query": "我想看看有没有三相电源、适用面积在70平方米以上、能效等级不超过2级、带自清洁和除湿功能、而且室外机防腐等级达到C3的冷暖型空调，列出来看看？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用面积_平方米, 能效等级, 电源相数, 自清洁功能, 除湿功能, 室外机防腐等级, 空调类型 FROM air_conditioner WHERE 电源相数 = '三相' AND 适用面积_平方米 >= 70 AND 能效等级 <= 2 AND 自清洁功能 = '是' AND 除湿功能 = '是' AND 室外机防腐等级 = 'C3' AND 空调类型 = '冷暖型'",
+      "lantancy": "3.599s"
+    },
+    {
+      "id": "72",
+      "query": "我想找噪音不超过25分贝、能效比制冷在4.0以上、使用R32冷媒、带负离子功能和空气净化功能、而且适用面积在20到35平方米之间的壁挂式空调，有哪些选择？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用面积_平方米, 噪音_dB, 能效比_制冷 FROM air_conditioner WHERE 噪音_dB <= 25 AND 能效比_制冷 >= 4.0 AND 冷媒类型 = 'R32' AND 负离子功能 = '是' AND 空气净化功能 = '是' AND 适用面积_平方米 BETWEEN 20 AND 35 AND 安装方式 = '壁挂式'",
+      "lantancy": "2.819s"
+    },
+    {
+      "id": "73",
+      "query": "有没有嵌入式安装的、出风口数量4个、制冷功率在2000W以上、最大管道长度不低于30米、而且带自清洁和除湿功能的空调？帮我列一下",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 制冷功率_W, 最大管道长度_m, 出风口数量, 安装方式 FROM air_conditioner WHERE 安装方式 = '嵌入式' AND 出风口数量 = '4' AND 制冷功率_W > 2000 AND 最大管道长度_m >= 30 AND 自清洁功能 = '是' AND 除湿功能 = '是'",
+      "lantancy": "3.386s"
+    },
+    {
+      "id": "74",
+      "query": "帮我筛选一下制热量在3000W以上、制热最低温度能到零下15度、循环风量超过500立方米每小时、有节能模式和自动运行模式、而且室外机防腐等级是C3的直流变频冷暖型空调，都有哪些？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 制冷量_W, 制热量_W, 循环风量_立方米每小时, 制热最低温度_℃, 适用面积_平方米 FROM air_conditioner WHERE 制热量_W > 3000 AND 制热最低温度_℃ <= -15 AND 循环风量_立方米每小时 > 500 AND 节能模式 = '是' AND 自动运行模式 = '是' AND 室外机防腐等级 = 'C3' AND 变频类型 = '直流变频' AND 空调类型 = '冷暖型'",
+      "lantancy": "3.295s"
+    },
+    {
+      "id": "75",
+      "query": "我想找适用面积20平米以上、能效等级1级、年耗电量不超过300度、用R32冷媒、压缩机类型是转子式、而且能效比制冷在4.5以上的全直流变频空调，有哪些型号？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号 FROM air_conditioner WHERE 适用面积_平方米 >= 20 AND 能效等级 = 1 AND 年耗电量_kWh <= 300 AND 冷媒类型 = 'R32' AND 压缩机类型 = '转子式' AND 能效比_制冷 > 4.5 AND 变频类型 = '全直流变频'",
+      "lantancy": "5.160s"
+    },
+    {
+      "id": "76",
+      "query": "有没有那种管道长度至少5米、最大高度差15米以上、防护等级IPX4、带除湿功能但不带加湿功能、而且噪音控制在25分贝以内的壁挂式冷暖空调？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 适用面积_平方米, 制冷量_W, 制热量_W, 噪音_dB, 管道长度_m, 最大高度差_m, 变频类型 FROM air_conditioner WHERE 管道长度_m >= 5 AND 最大高度差_m > 15 AND 防护等级 = 'IPX4' AND 除湿功能 = '是' AND 加湿功能 = '否' AND 噪音_dB <= 25 AND 安装方式 = '壁挂式' AND 空调类型 = '冷暖型'",
+      "lantancy": "2.753s"
+    },
+    {
+      "id": "77",
+      "query": "请问有哪些三相立柜式空调，制冷量7000W以上、能效等级1级、支持WiFi控制和自清洁、制热最低温度能到零下20度、而且室外机重量不超过90公斤的？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号 FROM air_conditioner WHERE 电源相数 = '三相' AND 安装方式 = '立柜式' AND 制冷量_W >= 7000 AND 能效等级 = 1 AND WiFi控制 = '是' AND 自清洁功能 = '是' AND 制热最低温度_℃ <= -20 AND 室外机重量_kg <= 90",
+      "lantancy": "3.704s"
+    },
+    {
+      "id": "78",
+      "query": "我想看看电源功率在750W以上、主板规格是ATX、带蓝牙5.2、有Type-C接口的台式机都有哪些？",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 电源功率_W > 750 AND 主板规格 = 'ATX' AND 蓝牙版本 = '5.2' AND USB_Type_C接口数量 > 0",
+      "lantancy": "2.354s"
+    },
+    {
+      "id": "79",
+      "query": "帮我看看有哪些DDR5内存、固态硬盘容量1TB及以上、电源认证80PLUS金牌的台式电脑？",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 内存类型 = 'DDR5' AND 固态硬盘容量_GB >= 1024 AND 电源认证 = '80PLUS金牌'",
+      "lantancy": "3.265s"
+    },
+    {
+      "id": "80",
+      "query": "有没有苹果品牌的、散热方式是风冷、固态硬盘至少512GB、预装了系统的台式电脑？",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 品牌 = '苹果' AND 散热方式 = '风冷' AND CAST(固态硬盘容量_GB AS REAL) >= 512 AND 是否预装系统 = '是'",
+      "lantancy": "2.811s"
+    },
+    {
+      "id": "81",
+      "query": "我想找2024年上市的、水冷散热、显存容量12GB以上、带RGB灯效的游戏台式机，有哪些选择？",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE CAST(上市年份 AS REAL) = 2024 AND 散热方式 = '水冷' AND CAST(显存容量_GB AS REAL) > 12 AND RGB灯效 = '是'",
+      "lantancy": "8.785s"
+    },
+    {
+      "id": "82",
+      "query": "内存类型是DDR5并且支持扩展的台式机，它们的品牌、型号、内存频率和最大支持内存分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 内存频率_MHz, 最大支持内存_GB FROM desktop_computer WHERE 内存类型 = 'DDR5' AND 是否支持扩展 = '是'",
+      "lantancy": "1.904s"
+    },
+    {
+      "id": "83",
+      "query": "处理器核心数达到16核及以上的台式机，它们的型号、处理器基础频率、最大睿频以及处理器缓存分别是多少？",
+      "predicted_sql": "SELECT 型号, 处理器基础频率_GHz, 处理器最大睿频_GHz, 处理器缓存_MB FROM desktop_computer WHERE 处理器核心数 >= 16",
+      "lantancy": "1.872s"
+    },
+    {
+      "id": "84",
+      "query": "搭载NVIDIA显卡且带有RGB灯效的台式机，它们的品牌、型号、显卡型号以及机箱颜色分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 显卡型号, 机箱颜色 FROM desktop_computer WHERE 显卡品牌 = 'NVIDIA' AND RGB灯效 = '是'",
+      "lantancy": "2.353s"
+    },
+    {
+      "id": "85",
+      "query": "2024年上市的Mini-ITX机箱类型台式机，它们的品牌、型号、整机重量和产品尺寸分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 整机重量_kg, 产品尺寸_mm FROM desktop_computer WHERE 上市年份 = 2024 AND 机箱类型 = 'Mini-ITX'",
+      "lantancy": "1.980s"
+    },
+    {
+      "id": "86",
+      "query": "2024年上市的水冷散热台式机，整机重量和产品尺寸分别是多少？",
+      "predicted_sql": "SELECT 整机重量_kg, 产品尺寸_mm FROM desktop_computer WHERE 上市年份 = 2024 AND 散热方式 = '水冷'",
+      "lantancy": "2.532s"
+    },
+    {
+      "id": "87",
+      "query": "固态硬盘容量1TB及以上、显存类型为GDDR6X的台式机，它们的操作系统版本和售后服务类型分别是什么？",
+      "predicted_sql": "SELECT 操作系统版本, 售后服务类型 FROM desktop_computer WHERE 固态硬盘容量_GB >= 1024 AND 显存类型 = 'GDDR6X'",
+      "lantancy": "2.696s"
+    },
+    {
+      "id": "88",
+      "query": "处理器核心数达到24核并且内存类型是DDR5的台式机，它们的品牌、系列、电源功率和主板芯片组分别是什么？",
+      "predicted_sql": "SELECT 品牌, 系列, 电源功率_W, 主板芯片组 FROM desktop_computer WHERE 处理器核心数 >= 24 AND 内存类型 = 'DDR5'",
+      "lantancy": "2.522s"
+    },
+    {
+      "id": "89",
+      "query": "机箱材质是钢化玻璃+钢、显卡类型为独立显卡的台式机，它们的显卡型号、显存容量和电源功率分别是多少？",
+      "predicted_sql": "SELECT 显卡型号, 显存容量_GB, 电源功率_W FROM desktop_computer WHERE 机箱材质 = '钢化玻璃+钢' AND 显卡类型 = '独立显卡'",
+      "lantancy": "2.159s"
+    },
+    {
+      "id": "90",
+      "query": "内存容量32GB以上、支持Wi-Fi 6E无线网卡的台式机，处理器型号和处理器最大睿频各是多少？",
+      "predicted_sql": "SELECT 处理器型号, 处理器最大睿频_GHz FROM desktop_computer WHERE CAST(内存容量_GB AS REAL) > 32 AND 无线网卡标准 = 'Wi-Fi 6E（802.11ax）'",
+      "lantancy": "2.078s"
+    },
+    {
+      "id": "91",
+      "query": "雷神黑武士Titan这台主机配置怎么样？帮我查查它的详细规格",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 品牌 = '雷神' AND 型号 = '黑武士Titan'",
+      "lantancy": "1.502s"
+    },
+    {
+      "id": "92",
+      "query": "微星MEG Trident X 10SFS-062CN这款迷你主机怎么样？全部参数都帮我拉出来看看",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 品牌 = '微星' AND 型号 = 'MEG Trident X 10SFS-062CN'",
+      "lantancy": "3.289s"
+    },
+    {
+      "id": "93",
+      "query": "商品编码是HP-PD600G8-I7-512的那台台式机，帮我把所有信息都调出来看看",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 商品编码 = 'HP-PD600G8-I7-512'",
+      "lantancy": "1.669s"
+    },
+    {
+      "id": "94",
+      "query": "我看中了一台宏碁Nitro N100系列的N100-220，能帮我把这台机器的所有参数都查出来吗？",
+      "predicted_sql": "SELECT * FROM computer_join_main WHERE 品牌名称 = '宏碁' AND 系列名称 = 'Nitro N100系列' AND 型号名称 = 'N100-220'",
+      "lantancy": "4.495s"
+    },
+    {
+      "id": "95",
+      "query": "帮我查一下华为MateStation B系列B555这款台式机的全部详细配置参数",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 型号 = 'MateStation B系列B555'",
+      "lantancy": "1.877s"
+    },
+    {
+      "id": "96",
+      "query": "联想Legion T5i 26IRB8这个型号的台式电脑配置怎么样，给我看看全部信息",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 型号 = 'Legion T5i 26IRB8'",
+      "lantancy": "2.621s"
+    },
+    {
+      "id": "97",
+      "query": "雷神911-Pro9用的是什么散热方式？",
+      "predicted_sql": "SELECT 散热方式 FROM desktop_computer WHERE 型号 = '911-Pro9'",
+      "lantancy": "1.663s"
+    },
+    {
+      "id": "98",
+      "query": "苹果iMac M3 MQRR3LL/A的处理器最大睿频能到多少GHz？",
+      "predicted_sql": "SELECT 处理器最大睿频_GHz FROM desktop_computer WHERE 品牌 = '苹果' AND 型号 = 'MQRR3LL/A'",
+      "lantancy": "2.183s"
+    },
+    {
+      "id": "99",
+      "query": "联想天骄550支持的最大内存是多少GB？",
+      "predicted_sql": "SELECT 最大支持内存_GB FROM desktop_computer WHERE 品牌='联想' AND 型号='天骄550'",
+      "lantancy": "9.271s"
+    },
+    {
+      "id": "100",
+      "query": "微星Codex X 11TC-045的电源功率是多少瓦？",
+      "predicted_sql": "SELECT 电源功率_W FROM desktop_computer WHERE 型号 = '微星Codex X 11TC-045'",
+      "lantancy": "1.940s"
+    },
+    {
+      "id": "101",
+      "query": "苹果Mac mini M4 MQKP3CH/A用的是什么散热方式？",
+      "predicted_sql": "SELECT 散热方式 FROM desktop_computer WHERE 型号 = 'MQKP3CH/A' AND 品牌 = '苹果' AND 系列 = 'Mac mini M4'",
+      "lantancy": "2.649s"
+    },
+    {
+      "id": "102",
+      "query": "华硕ROG Huracan G21CX-CN003T的处理器基础频率是多少GHz？",
+      "predicted_sql": "SELECT 处理器基础频率_GHz FROM desktop_computer WHERE 型号 = 'ROG Huracan G21CX-CN003T'",
+      "lantancy": "2.024s"
+    },
+    {
+      "id": "103",
+      "query": "宏碁Aspire TC-1760-UR23有几个USB Type-C接口？",
+      "predicted_sql": "SELECT USB_C接口数量 FROM computer_join_main WHERE 型号名称 = 'Aspire TC-1760-UR23'",
+      "lantancy": "2.381s"
+    },
+    {
+      "id": "104",
+      "query": "技嘉Origami R9-3900这台电脑有多重？",
+      "predicted_sql": "SELECT 机身重量kg FROM computer_join_main WHERE 品牌名称 = '技嘉' AND 型号名称 = 'Origami R9-3900'",
+      "lantancy": "3.720s"
+    },
+    {
+      "id": "105",
+      "query": "雷神911-X7A这台主机的显卡型号、显存容量、电源功率、散热方式和无线网卡标准分别是什么？",
+      "predicted_sql": "SELECT 显卡型号, 显存容量_GB, 电源功率_W, 散热方式, 无线网卡标准 FROM desktop_computer WHERE 型号 = '911-X7A'",
+      "lantancy": "2.051s"
+    },
+    {
+      "id": "106",
+      "query": "华硕ROG Strix G15CF-81700F032W的电源功率、散热方式、散热器类型、机箱材质、RGB灯效和是否支持扩展分别是怎样的？",
+      "predicted_sql": "SELECT 电源功率_W, 散热方式, 散热器类型, 机箱材质, RGB灯效, 是否支持扩展 FROM desktop_computer WHERE 型号 = 'ROG Strix G15CF-81700F032W'",
+      "lantancy": "2.552s"
+    },
+    {
+      "id": "107",
+      "query": "微星Trident A 9SI-2060这款迷你主机的处理器型号、内存容量、固态硬盘容量、显卡型号、显存容量和无线网卡标准分别是什么？",
+      "predicted_sql": "SELECT 处理器型号, 内存容量_GB, 固态硬盘容量_GB, 显卡型号, 显存容量_GB, 无线网卡标准 FROM desktop_computer WHERE 型号 = 'Trident A 9SI-2060'",
+      "lantancy": "2.355s"
+    },
+    {
+      "id": "108",
+      "query": "联想Legion T5i 26IRB8这款台式机的处理器核心数、处理器线程数、处理器基础频率、处理器最大睿频、内存容量和内存类型各是多少？",
+      "predicted_sql": "SELECT 处理器核心数, 处理器线程数, 处理器基础频率_GHz, 处理器最大睿频_GHz, 内存容量_GB, 内存类型 FROM desktop_computer WHERE 型号 = 'Legion T5i 26IRB8'",
+      "lantancy": "2.215s"
+    },
+    {
+      "id": "109",
+      "query": "技嘉AORUS Master这台主机的电源功率、电源认证、机箱类型、散热方式、散热器类型、整机重量分别是多少？",
+      "predicted_sql": "SELECT 电源功率_W, 电源认证, 机箱类型, 散热方式, 散热器类型, 整机重量_kg FROM desktop_computer WHERE 型号 = 'AORUS Master'",
+      "lantancy": "1.951s"
+    },
+    {
+      "id": "110",
+      "query": "我想了解一下宏碁N200-N2610这款台式机的硬盘类型、固态硬盘容量、硬盘接口类型、显卡型号、显存容量以及无线网卡标准，能告诉我吗？",
+      "predicted_sql": "SELECT 硬盘类型, 固态硬盘容量_GB, 硬盘接口类型, 显卡型号, 显存容量_GB, 无线网卡标准 FROM desktop_computer WHERE 型号 = '宏碁N200-N2610'",
+      "lantancy": "2.940s"
+    },
+    {
+      "id": "111",
+      "query": "我想对比一下宏碁PO9-900、微星MEG Trident X 10SD-010US和雷神ST-I7-32G512，看看它们的电源功率、电源认证、机箱类型、机箱材质、散热方式和散热器类型分别是什么样的？",
+      "predicted_sql": "SELECT 型号, 电源功率_W, 电源认证, 机箱类型, 机箱材质, 散热方式, 散热器类型 FROM desktop_computer WHERE 型号 IN ('PO9-900', 'MEG Trident X 10SD-010US', 'ST-I7-32G512')",
+      "lantancy": "3.774s"
+    },
+    {
+      "id": "112",
+      "query": "我想横向对比一下苹果MMFK3LL/A、技嘉Aero Pro D9X Elite和雷神极光 T7，看看它们的硬盘类型、固态硬盘容量、硬盘接口类型、USB接口数量、USB Type-C接口数量以及蓝牙版本各是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 硬盘类型, 固态硬盘容量_GB, 硬盘接口类型, USB接口数量, USB_Type_C接口数量, 蓝牙版本 FROM desktop_computer WHERE 型号 IN ('MMFK3LL/A', 'Aero Pro D9X Elite', '极光 T7')",
+      "lantancy": "3.229s"
+    },
+    {
+      "id": "113",
+      "query": "电源认证为80PLUS铜牌的台式机有哪些？我想知道它们的品牌、型号和电源功率",
+      "predicted_sql": "SELECT 品牌, 型号, 电源功率_W FROM desktop_computer WHERE 电源认证 = '80PLUS铜牌'",
+      "lantancy": "1.773s"
+    },
+    {
+      "id": "114",
+      "query": "哪些台式机配备了RTX 4060显卡？帮我列出品牌、型号和显存容量",
+      "predicted_sql": "SELECT 品牌, 型号, 显存容量_GB FROM desktop_computer WHERE 显卡型号 LIKE '%RTX 4060%'",
+      "lantancy": "1.830s"
+    },
+    {
+      "id": "115",
+      "query": "电源认证为80PLUS金牌且内存类型是DDR5的台式机，它们的品牌、型号、处理器型号、内存容量和固态硬盘容量分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 内存容量_GB, 固态硬盘容量_GB FROM desktop_computer WHERE 电源认证 = '80PLUS金牌' AND 内存类型 = 'DDR5'",
+      "lantancy": "1.821s"
+    },
+    {
+      "id": "116",
+      "query": "采用水冷散热并且支持Wi-Fi 6E无线网卡的台式机，它们的品牌、型号、处理器型号、内存容量、显卡型号和电源功率分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 内存容量_GB, 显卡型号, 电源功率_W FROM desktop_computer WHERE 散热方式 = '水冷' AND 无线网卡标准 = 'Wi-Fi 6E'",
+      "lantancy": "2.715s"
+    },
+    {
+      "id": "117",
+      "query": "支持蓝牙5.2且有RGB灯效的台式机，它们的品牌、型号、显卡型号、散热器类型、电源功率和适用场景分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 显卡型号, 散热器类型, 电源功率_W, 适用场景 FROM desktop_computer WHERE 蓝牙版本 = '5.2' AND RGB灯效 = '是'",
+      "lantancy": "2.145s"
+    },
+    {
+      "id": "118",
+      "query": "电源认证为80PLUS金牌且显存类型是GDDR6X的台式机，它们的品牌、型号、处理器型号、处理器核心数、内存容量、固态硬盘容量、电源功率和散热器类型分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 处理器核心数, 内存容量_GB, 固态硬盘容量_GB, 电源功率_W, 散热器类型 FROM desktop_computer WHERE 电源认证 = '80PLUS金牌' AND 显存类型 = 'GDDR6X'",
+      "lantancy": "2.521s"
+    },
+    {
+      "id": "119",
+      "query": "内存插槽数为4且硬盘类型是SSD+HDD的台式机，它们的品牌、型号、主板芯片组、硬盘容量、固态硬盘容量、硬盘接口类型和硬盘数量各是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 主板芯片组, 硬盘容量_GB, 固态硬盘容量_GB, 硬盘接口类型, 硬盘数量 FROM desktop_computer WHERE 内存插槽数 = 4 AND 硬盘类型 = 'SSD+HDD'",
+      "lantancy": "2.143s"
+    },
+    {
+      "id": "120",
+      "query": "处理器核心数大于等于16且电源功率在700W以上的台式机，它们的品牌、型号、处理器型号、处理器线程数、显卡型号、显存容量、内存容量、固态硬盘容量、散热方式和适用场景分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 处理器线程数, 显卡型号, 显存容量_GB, 内存容量_GB, 固态硬盘容量_GB, 散热方式, 适用场景 FROM desktop_computer WHERE 处理器核心数 >= 16 AND 电源功率_W > 700",
+      "lantancy": "3.111s"
+    },
+    {
+      "id": "121",
+      "query": "散热方式是风冷并且机箱类型为中塔的台式机，它们的品牌、型号、电源功率、电源认证、机箱材质、机箱颜色和整机重量分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 电源功率_W, 电源认证, 机箱材质, 机箱颜色, 整机重量_kg FROM desktop_computer WHERE 散热方式 = '风冷' AND 机箱类型 = '中塔'",
+      "lantancy": "1.830s"
+    },
+    {
+      "id": "122",
+      "query": "2024年上市的水冷散热台式机里，哪些配了独立显卡？帮我列出品牌、型号、处理器型号、显卡型号、显存容量、内存容量和适用场景",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 显卡型号, 显存容量_GB, 内存容量_GB, 适用场景 FROM desktop_computer WHERE 上市年份 = 2024 AND 散热方式 = '水冷' AND 显卡类型 = '独立显卡'",
+      "lantancy": "3.605s"
+    },
+    {
+      "id": "123",
+      "query": "哪些台式机的处理器核心数最多？列出核心数排名前5的型号及其品牌、处理器型号和核心数",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 处理器核心数 FROM desktop_computer ORDER BY 处理器核心数 DESC LIMIT 5",
+      "lantancy": "1.970s"
+    },
+    {
+      "id": "124",
+      "query": "2023年上市的台式机中，噪音最低的前5款是哪些？请列出品牌、型号、噪音等级、散热方式和适用场景",
+      "predicted_sql": "SELECT 品牌, 型号, 噪音等级_dB, 散热方式, 适用场景 FROM desktop_computer WHERE 上市年份 = 2023 ORDER BY CAST(噪音等级_dB AS REAL) ASC LIMIT 5",
+      "lantancy": "1.774s"
+    },
+    {
+      "id": "125",
+      "query": "内存频率最高的前7款台式机有哪些？请列出品牌、系列、型号、内存类型、内存频率和内存容量",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 内存类型, 内存频率_MHz, 内存容量_GB FROM desktop_computer ORDER BY 内存频率_MHz DESC LIMIT 7",
+      "lantancy": "2.137s"
+    },
+    {
+      "id": "126",
+      "query": "电源功率在600W以上且使用水冷散热的台式机中，整机功耗最高的前4款是哪些？请列出品牌、型号、电源功率、电源认证、整机功耗和散热器类型",
+      "predicted_sql": "SELECT 品牌, 型号, 电源功率_W, 电源认证, 整机功耗_W, 散热器类型 FROM desktop_computer WHERE 电源功率_W >= 600 AND 散热方式 = '水冷' ORDER BY 整机功耗_W DESC LIMIT 4",
+      "lantancy": "5.143s"
+    },
+    {
+      "id": "127",
+      "query": "整机重量最轻的前6款台式机是哪些？请列出品牌、型号、系列、机箱类型、整机重量和产品尺寸",
+      "predicted_sql": "SELECT 品牌, 型号, 系列, 机箱类型, 整机重量_kg, 产品尺寸_mm FROM desktop_computer ORDER BY 整机重量_kg ASC LIMIT 6",
+      "lantancy": "1.998s"
+    },
+    {
+      "id": "128",
+      "query": "哪些台式机的处理器缓存最大？列出前8款的品牌、型号、处理器型号、处理器缓存、处理器核心数和处理器基础频率",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 处理器缓存_MB, 处理器核心数, 处理器基础频率_GHz FROM desktop_computer ORDER BY 处理器缓存_MB DESC LIMIT 8",
+      "lantancy": "1.897s"
+    },
+    {
+      "id": "129",
+      "query": "显存容量最大的前7款台式机有哪些？请列出品牌、型号、显卡型号、显存容量、显存类型和显卡接口",
+      "predicted_sql": "SELECT 品牌, 型号, 显卡型号, 显存容量_GB, 显存类型, 显卡接口 FROM desktop_computer ORDER BY 显存容量_GB DESC LIMIT 7",
+      "lantancy": "1.950s"
+    },
+    {
+      "id": "130",
+      "query": "内存频率最高的前5款台式机分别是什么？请列出品牌、型号、内存容量、内存类型、内存频率和内存插槽数",
+      "predicted_sql": "SELECT 品牌, 型号, 内存容量_GB, 内存类型, 内存频率_MHz, 内存插槽数 FROM desktop_computer ORDER BY 内存频率_MHz DESC LIMIT 5",
+      "lantancy": "2.003s"
+    },
+    {
+      "id": "131",
+      "query": "2023年上市的台式机中，噪音等级最低的前5款分别是哪些？请给出品牌、型号、散热方式、散热器类型、噪音等级和适用场景",
+      "predicted_sql": "SELECT 品牌, 型号, 散热方式, 散热器类型, 噪音等级_dB, 适用场景 FROM desktop_computer WHERE 上市年份 = 2023 ORDER BY 噪音等级_dB ASC LIMIT 5",
+      "lantancy": "1.732s"
+    },
+    {
+      "id": "132",
+      "query": "处理器核心数在8到16之间、内存容量不低于16GB的台式机有哪些，列出品牌、型号、处理器型号和内存容量？",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 内存容量_GB FROM desktop_computer WHERE 处理器核心数 BETWEEN 8 AND 16 AND 内存容量_GB >= 16.0",
+      "lantancy": "1.658s"
+    },
+    {
+      "id": "133",
+      "query": "处理器核心数在8到16之间、内存容量不低于16GB、并且电源认证为80PLUS金牌的台式机有哪些，帮我看看品牌、型号、处理器型号、处理器核心数、内存容量和电源功率？",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 处理器核心数, 内存容量_GB, 电源功率_W FROM desktop_computer WHERE 处理器核心数 BETWEEN 8 AND 16 AND 内存容量_GB >= 16.0 AND 电源认证 = '80PLUS金牌'",
+      "lantancy": "1.797s"
+    },
+    {
+      "id": "134",
+      "query": "帮我找一下2020到2022年上市的、整机重量在5到10公斤之间、电源功率不超过600W的台式机，按上市年份从近到远排，显示品牌、型号、上市年份、上市月份、整机重量和电源功率？",
+      "predicted_sql": "SELECT 品牌, 型号, 上市年份, 上市月份, 整机重量_kg, 电源功率_W FROM desktop_computer WHERE 上市年份 BETWEEN 2020 AND 2022 AND 整机重量_kg BETWEEN 5 AND 10 AND 电源功率_W <= 600 ORDER BY 上市年份 DESC",
+      "lantancy": "2.126s"
+    },
+    {
+      "id": "135",
+      "query": "想找USB接口总数在6到10个之间、网络速率达到1000Mbps、USB Type-C接口至少有1个的台式机，按整机重量从轻到重排，给我看看型号、品牌、USB接口数量、USB_Type_C接口数量、网络速率和整机重量？",
+      "predicted_sql": "SELECT 型号, 品牌, USB接口数量, USB_Type_C接口数量, 网络速率_Mbps, 整机重量_kg FROM desktop_computer WHERE USB接口数量 BETWEEN 6 AND 10 AND 网络速率_Mbps = 1000 AND USB_Type_C接口数量 >= 1 ORDER BY 整机重量_kg ASC",
+      "lantancy": "2.133s"
+    },
+    {
+      "id": "136",
+      "query": "帮我筛选处理器最大睿频在4.5到5.5GHz之间、最大支持内存不低于64GB、固态硬盘容量在512到2000GB范围内的台式机，按处理器缓存从大到小排列，显示型号、处理器型号、处理器最大睿频、最大支持内存、固态硬盘容量和处理器缓存？",
+      "predicted_sql": "SELECT 型号, 处理器型号, 处理器最大睿频_GHz, 最大支持内存_GB, 固态硬盘容量_GB, 处理器缓存_MB FROM desktop_computer WHERE 处理器最大睿频_GHz BETWEEN 4.5 AND 5.5 AND 最大支持内存_GB >= 64.0 AND 固态硬盘容量_GB BETWEEN 512 AND 2000 ORDER BY 处理器缓存_MB DESC",
+      "lantancy": "3.928s"
+    },
+    {
+      "id": "137",
+      "query": "有哪些噪音在25到30分贝之间、整机功耗在100到200W之间、质保年限不少于3年的台式机？按内存容量从高到低排，我要看品牌、型号、噪音等级、整机功耗、质保年限和内存容量。",
+      "predicted_sql": "SELECT 品牌, 型号, 噪音等级_dB, 整机功耗_W, 质保年限_年, 内存容量_GB FROM desktop_computer WHERE 噪音等级_dB BETWEEN 25 AND 30 AND 整机功耗_W BETWEEN 100 AND 200 AND 质保年限_年 >= 3 ORDER BY 内存容量_GB DESC",
+      "lantancy": "2.299s"
+    },
+    {
+      "id": "138",
+      "query": "我想看看处理器核心数在8到16之间、内存容量不低于16GB、显存类型是GDDR6或GDDR6X的台式机，按处理器线程数从多到少排列，列出品牌、型号、处理器核心数、处理器线程数、内存容量、显存容量和显存类型。",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器核心数, 处理器线程数, 内存容量_GB, 显存容量_GB, 显存类型 FROM desktop_computer WHERE 处理器核心数 BETWEEN 8 AND 16 AND 内存容量_GB >= 16.0 AND 显存类型 IN ('GDDR6', 'GDDR6X') ORDER BY 处理器线程数 DESC",
+      "lantancy": "2.721s"
+    },
+    {
+      "id": "139",
+      "query": "帮我找一下电源功率在500到1000W之间、处理器缓存在16到128MB范围内、上市年份在2022到2024年的台式机，按电源功率从大到小排列，显示品牌、型号、电源功率、电源认证、处理器缓存和上市年份？",
+      "predicted_sql": "SELECT 品牌, 型号, 电源功率_W, 电源认证, 处理器缓存_MB, 上市年份 FROM desktop_computer WHERE 电源功率_W BETWEEN 500 AND 1000 AND 处理器缓存_MB BETWEEN 16 AND 128 AND 上市年份 BETWEEN 2022 AND 2024 ORDER BY 电源功率_W DESC",
+      "lantancy": "2.127s"
+    },
+    {
+      "id": "140",
+      "query": "我想找处理器核心数至少8核、线程数16以上、基础频率不低于3.0GHz、内存类型DDR5、电源认证80PLUS金牌、带RGB灯效的台式机，列出品牌、型号、处理器型号、电源功率和整机重量",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 电源功率_W, 整机重量_kg FROM desktop_computer WHERE 处理器核心数 >= 8 AND 处理器线程数 > 16 AND 处理器基础频率_GHz >= 3.0 AND 内存类型 = 'DDR5' AND 电源认证 = '80PLUS金牌' AND RGB灯效 = '是'",
+      "lantancy": "2.569s"
+    },
+    {
+      "id": "141",
+      "query": "我想找显卡类型是独立显卡、显存容量不低于12GB、电源功率750W以上、主板规格ATX、支持扩展并且带有RGB灯效的台式机，请列出品牌、型号、显卡型号、显存容量、电源功率和电源认证",
+      "predicted_sql": "SELECT 品牌, 型号, 显卡型号, 显存容量_GB, 电源功率_W, 电源认证 FROM desktop_computer WHERE 显卡类型 = '独立显卡' AND CAST(显存容量_GB AS REAL) >= 12 AND CAST(电源功率_W AS INTEGER) > 750 AND 主板规格 = 'ATX' AND 是否支持扩展 = '是' AND RGB灯效 = '是'",
+      "lantancy": "3.832s"
+    },
+    {
+      "id": "142",
+      "query": "请帮我筛选出处理器品牌是Intel、内存频率6000MHz、电源认证80PLUS金牌、散热方式水冷、有RGB灯效并且质保年限3年的台式机，我要看品牌、型号、处理器型号、内存容量、电源功率和散热器类型",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 内存容量_GB, 电源功率_W, 散热器类型 FROM desktop_computer WHERE 处理器品牌 = 'Intel' AND 内存频率_MHz = 6000 AND 电源认证 = '80PLUS金牌' AND 散热方式 = '水冷' AND RGB灯效 = '是' AND 质保年限_年 = 3",
+      "lantancy": "2.252s"
+    },
+    {
+      "id": "143",
+      "query": "我想找处理器品牌AMD、内存类型DDR5、固态硬盘容量不低于1000GB、有无线网卡、操作系统是Windows并且噪音不超过35分贝的台式机，显示品牌、型号、处理器型号、内存容量、固态硬盘容量和噪音等级",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 内存容量_GB, 固态硬盘容量_GB, 噪音等级_dB FROM desktop_computer WHERE 处理器品牌 = 'AMD' AND 内存类型 = 'DDR5' AND 固态硬盘容量_GB >= 1000 AND 无线网卡标准 IS NOT NULL AND 无线网卡标准 != '' AND 操作系统 LIKE '%Windows%' AND 噪音等级_dB <= 35",
+      "lantancy": "6.851s"
+    },
+    {
+      "id": "144",
+      "query": "我想找显卡类型是独立显卡、显存容量不低于8GB、主板规格ATX、电源功率至少850W、机箱材质是钢化玻璃+钢而且处理器线程数大于等于24的台式机，帮我列出品牌、型号、处理器型号、显卡型号、电源功率和电源认证",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 显卡型号, 电源功率_W, 电源认证 FROM desktop_computer WHERE 显卡类型 = '独立显卡' AND 显存容量_GB >= 8 AND 主板规格 = 'ATX' AND 电源功率_W >= 850 AND 机箱材质 = '钢化玻璃+钢' AND 处理器线程数 >= 24",
+      "lantancy": "2.881s"
+    },
+    {
+      "id": "145",
+      "query": "帮我查一下散热方式是水冷、显存类型GDDR6X、处理器核心数至少16核、USB_Type_C接口数量不少于2个、上市年份2024年并且电源功率不低于750W的台式机，列出品牌、型号、显卡型号、显存容量、散热器类型和整机功耗",
+      "predicted_sql": "SELECT 品牌, 型号, 显卡型号, 显存容量_GB, 散热器类型, 整机功耗_W FROM desktop_computer WHERE 散热方式 = '水冷' AND 显存类型 = 'GDDR6X' AND 处理器核心数 >= 16 AND USB_Type_C接口数量 >= 2 AND 上市年份 = 2024 AND 电源功率_W >= 750",
+      "lantancy": "2.395s"
+    },
+    {
+      "id": "146",
+      "query": "帮我查一下品牌是联想、内存类型DDR5、显卡品牌NVIDIA、机箱颜色黑色、有预装系统而且上市年份在2023年之后的台式机，我想看型号、系列、处理器型号、内存容量、显卡型号和电源功率",
+      "predicted_sql": "SELECT 型号, 系列, 处理器型号, 内存容量_GB, 显卡型号, 电源功率_W FROM desktop_computer WHERE 品牌 = '联想' AND 内存类型 = 'DDR5' AND 显卡品牌 = 'NVIDIA' AND 机箱颜色 = '黑色' AND 是否预装系统 = '是' AND 上市年份 > 2023",
+      "lantancy": "2.684s"
+    },
+    {
+      "id": "147",
+      "query": "有哪些支持8K视频拍摄且机身重量不超过700克的微单相机？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 视频分辨率, 机身重量_g FROM digital_camera WHERE 视频分辨率 LIKE '%8K%' AND 机身重量_g <= 700 AND 产品类型 = '微单相机'",
+      "lantancy": "2.811s"
+    },
+    {
+      "id": "148",
+      "query": "哪些相机是2022年上市的、带触摸屏并且支持RAW格式拍摄的？",
+      "predicted_sql": "SELECT 品牌, 型号, 系列 FROM digital_camera WHERE 上市年份 = 2022 AND 触摸屏 = '是' AND RAW格式支持 = '是'",
+      "lantancy": "3.419s"
+    },
+    {
+      "id": "149",
+      "query": "哪些相机是APS-C画幅、支持RAW格式、屏幕可以翻转、并且上市时间在2020年之后的？",
+      "predicted_sql": "SELECT 品牌, 型号, 上市年份, 传感器尺寸, RAW格式支持, 屏幕是否可翻转 FROM digital_camera WHERE 传感器尺寸 = 'APS-C' AND RAW格式支持 = '是' AND 屏幕是否可翻转 = '是' AND 上市年份 > 2020",
+      "lantancy": "2.845s"
+    },
+    {
+      "id": "150",
+      "query": "帮我找找全画幅传感器、有眼部对焦功能、电子取景器分辨率在300万点以上、而且支持外接麦克风的相机都有哪些？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 传感器尺寸, 眼部对焦功能, 取景器类型, 取景器分辨率_万点, 外接麦克风接口 FROM digital_camera WHERE 传感器尺寸 = '全画幅' AND 眼部对焦功能 = '是' AND 取景器类型 LIKE '%电子取景器%' AND 取景器分辨率_万点 > 300 AND 外接麦克风接口 = '是'",
+      "lantancy": "3.748s"
+    },
+    {
+      "id": "151",
+      "query": "有哪些Sony品牌的相机机身重量不超过500克、支持WiFi和蓝牙、并且液晶屏分辨率在100万点以上的？",
+      "predicted_sql": "SELECT 品牌, 型号, 机身重量_g, 液晶屏分辨率_万点 FROM digital_camera WHERE 品牌 = 'Sony' AND 机身重量_g <= 500 AND WiFi功能 = '是' AND 蓝牙功能 = '是' AND 液晶屏分辨率_万点 > 100",
+      "lantancy": "4.328s"
+    },
+    {
+      "id": "152",
+      "query": "我想找一款2015年以后上市的卡片相机，要求光学变焦至少10倍、有GPS功能、还得支持NFC，有哪些选择？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 上市年份, 光学变焦倍数_倍, GPS功能, NFC功能 FROM digital_camera WHERE 上市年份 > 2015 AND 产品类型 = '卡片相机' AND 光学变焦倍数_倍 >= 10 AND GPS功能 = '是' AND NFC功能 = '是'",
+      "lantancy": "2.068s"
+    },
+    {
+      "id": "153",
+      "query": "哪些相机的传感器尺寸是全画幅的？告诉我它们的品牌、型号和ISO范围。",
+      "predicted_sql": "SELECT 品牌, 型号, ISO范围 FROM digital_camera WHERE 传感器尺寸 = '全画幅'",
+      "lantancy": "1.898s"
+    },
+    {
+      "id": "154",
+      "query": "有没有支持双卡槽并且能拍RAW格式的相机？我想知道它们的品牌、型号、存储卡类型和传感器尺寸。",
+      "predicted_sql": "SELECT 品牌, 型号, 存储卡类型, 传感器尺寸 FROM digital_camera WHERE 双卡槽 = '是' AND RAW格式支持 = '是'",
+      "lantancy": "2.145s"
+    },
+    {
+      "id": "155",
+      "query": "连拍速度在20张每秒以上的微单相机，液晶屏尺寸和取景器分辨率分别是多少？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 液晶屏尺寸_英寸, 取景器分辨率_万点 FROM digital_camera WHERE 产品类型 = '微单相机' AND 连拍速度_张每秒 >= 20",
+      "lantancy": "4.405s"
+    },
+    {
+      "id": "156",
+      "query": "2024年上市的运动相机，视频帧率和视频分辨率分别是多少？",
+      "predicted_sql": "SELECT 型号, 视频帧率_fps, 视频分辨率 FROM digital_camera WHERE 上市年份 = 2024 AND 产品类型 = '运动相机'",
+      "lantancy": "1.826s"
+    },
+    {
+      "id": "157",
+      "query": "连拍速度超过15张每秒的相机，快门速度范围和自动对焦点数分别是多少？",
+      "predicted_sql": "SELECT 型号, 快门速度范围, 自动对焦点数 FROM digital_camera WHERE CAST(连拍速度_张每秒 AS REAL) > 15",
+      "lantancy": "1.829s"
+    },
+    {
+      "id": "158",
+      "query": "有WiFi又有蓝牙功能的相机，屏幕尺寸和屏幕分辨率各是多少？",
+      "predicted_sql": "SELECT 液晶屏尺寸_英寸, 液晶屏分辨率_万点 FROM digital_camera WHERE WiFi功能 = '是' AND 蓝牙功能 = '是'",
+      "lantancy": "2.152s"
+    },
+    {
+      "id": "159",
+      "query": "朋友推荐我看看富士X30 Advanced，这款卡片机到底怎么样，能把它的完整参数拉出来给我看看吗？",
+      "predicted_sql": "SELECT * FROM digital_camera WHERE 品牌 = '富士' AND 型号 = 'X30 Advanced'",
+      "lantancy": "1.711s"
+    },
+    {
+      "id": "160",
+      "query": "朋友推荐我看看富士GFX 100 II这台中画幅微单，能不能帮我把它的详细参数都调出来看看？",
+      "predicted_sql": "SELECT * FROM digital_camera WHERE 型号 = 'GFX 100 II'",
+      "lantancy": "1.701s"
+    },
+    {
+      "id": "161",
+      "query": "我在二手市场看到一台Canon EOS M，想全面了解下这款相机的各项参数再决定值不值得收，帮我查查吧",
+      "predicted_sql": "SELECT * FROM digital_camera WHERE 型号 = 'EOS M'",
+      "lantancy": "1.580s"
+    },
+    {
+      "id": "162",
+      "query": "索尼A6400这款微单我一直挺心水的，能帮我把它所有的参数规格都拉出来看看吗？",
+      "predicted_sql": "SELECT * FROM digital_camera WHERE 品牌 = '索尼' AND 型号 = 'A6400'",
+      "lantancy": "1.962s"
+    },
+    {
+      "id": "163",
+      "query": "帮我查一下华为CV50全景相机的完整信息，我想看看这款老机器的具体参数怎么样",
+      "predicted_sql": "SELECT * FROM digital_camera WHERE 品牌 = '华为' AND 型号 = 'CV50全景'",
+      "lantancy": "2.612s"
+    },
+    {
+      "id": "164",
+      "query": "松下LX3这款卡片机当年口碑很好，帮我查查它的所有规格参数，我想了解下这台经典机器",
+      "predicted_sql": "SELECT * FROM digital_camera WHERE 品牌 = '松下' AND 型号 = 'LX3'",
+      "lantancy": "2.128s"
+    },
+    {
+      "id": "165",
+      "query": "奥林巴斯E-400的快门速度范围是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 快门速度范围 FROM digital_camera WHERE 型号 = 'E-400'",
+      "lantancy": "2.209s"
+    },
+    {
+      "id": "166",
+      "query": "富士X-E4的传感器尺寸是多大的？",
+      "predicted_sql": "SELECT 传感器尺寸 FROM digital_camera WHERE 型号 = 'X-E4'",
+      "lantancy": "1.622s"
+    },
+    {
+      "id": "167",
+      "query": "哈苏XCD 35-75mm这台相机的取景器分辨率有多少万点？",
+      "predicted_sql": "SELECT 取景器分辨率_万点 FROM digital_camera WHERE 型号 = '哈苏XCD 35-75mm'",
+      "lantancy": "2.486s"
+    },
+    {
+      "id": "168",
+      "query": "Sony A7 IV的连拍速度是多少张每秒？",
+      "predicted_sql": "SELECT 连拍速度_张每秒 FROM digital_camera WHERE 型号 = 'Sony A7 IV'",
+      "lantancy": "1.971s"
+    },
+    {
+      "id": "169",
+      "query": "徕卡D-Lux 109的电池容量是多少毫安时？",
+      "predicted_sql": "SELECT 电池容量_mAh FROM digital_camera WHERE 品牌 = '徕卡' AND 型号 = 'D-Lux 109'",
+      "lantancy": "2.323s"
+    },
+    {
+      "id": "170",
+      "query": "适马SD Quattro S的传感器尺寸是多大的？",
+      "predicted_sql": "SELECT 传感器尺寸 FROM digital_camera WHERE 型号 = 'SD Quattro S'",
+      "lantancy": "1.397s"
+    },
+    {
+      "id": "171",
+      "query": "富士X70 Black这款相机的传感器尺寸、有效像素、最大光圈、连拍速度和续航张数分别是多少？",
+      "predicted_sql": "SELECT 传感器尺寸, 有效像素_万, 最大光圈, 连拍速度_张每秒, 续航张数_张 FROM digital_camera WHERE 型号 = 'X70 Black'",
+      "lantancy": "2.098s"
+    },
+    {
+      "id": "172",
+      "query": "我想了解一下尼康P80这台相机，它的光学变焦是多少倍，镜头焦距范围覆盖多少，ISO范围怎样，内置闪光灯有没有，还有它支不支持WiFi和蓝牙？",
+      "predicted_sql": "SELECT 光学变焦倍数_倍, 镜头焦距范围_mm, ISO范围, 内置闪光灯, WiFi功能, 蓝牙功能 FROM digital_camera WHERE 型号 = 'P80'",
+      "lantancy": "2.657s"
+    },
+    {
+      "id": "173",
+      "query": "佳能IXUS系列的DC-2000这款相机，它的传感器类型、传感器尺寸、有效像素、最大分辨率、连拍速度和续航张数分别是多少？",
+      "predicted_sql": "SELECT 传感器类型, 传感器尺寸, 有效像素_万, 最大分辨率, 连拍速度_张每秒, 续航张数_张 FROM digital_camera WHERE 品牌 = '佳能' AND 系列 = 'IXUS系列' AND 型号 = 'DC-2000'",
+      "lantancy": "1.927s"
+    },
+    {
+      "id": "174",
+      "query": "佳能EOS R10这款相机的连拍速度多少，ISO范围是什么，自动对焦点数有多少个，支持哪些对焦模式，能拍多高分辨率的视频，帧率多少？",
+      "predicted_sql": "SELECT 连拍速度_张每秒, ISO范围, 自动对焦点数, 对焦模式, 视频分辨率, 视频帧率_fps FROM digital_camera WHERE 型号 = 'EOS R10' LIMIT 1",
+      "lantancy": "2.627s"
+    },
+    {
+      "id": "175",
+      "query": "想问下松下GX880的液晶屏尺寸和分辨率各是多少，屏幕能翻转吗，有没有触摸屏，支不支持WiFi和蓝牙，充电方式是怎样的？",
+      "predicted_sql": "SELECT 液晶屏尺寸_英寸, 液晶屏分辨率_万点, 屏幕是否可翻转, 触摸屏, WiFi功能, 蓝牙功能, 充电方式 FROM digital_camera WHERE 型号 = 'GX880'",
+      "lantancy": "2.199s"
+    },
+    {
+      "id": "176",
+      "query": "尼康A2500这款相机是哪年上市的，属于什么产品类型，光学变焦多少倍，数字变焦多少倍，镜头焦距范围是多少，存储卡用的什么类型？",
+      "predicted_sql": "SELECT 上市年份, 产品类型, 光学变焦倍数_倍, 数字变焦倍数_倍, 镜头焦距范围_mm, 存储卡类型 FROM digital_camera WHERE 品牌 = '尼康' AND 型号 = 'A2500'",
+      "lantancy": "3.469s"
+    },
+    {
+      "id": "177",
+      "query": "帮我查一下松下LX15的最大光圈、最小光圈、防抖类型、防抖级数，还有它的测光模式和曝光模式分别支持哪些？",
+      "predicted_sql": "SELECT 最大光圈, 最小光圈, 防抖类型, 防抖级数_级, 测光模式, 曝光模式 FROM digital_camera WHERE 品牌 = '松下' AND 型号 = 'LX15'",
+      "lantancy": "3.106s"
+    },
+    {
+      "id": "178",
+      "query": "佳能IXUS系列的D-Lux 109这台相机连拍速度是多少，ISO范围多大，自动对焦点有几个，对焦模式和白平衡模式各支持哪些，取景器是什么类型的，分辨率多少万点？",
+      "predicted_sql": "SELECT 连拍速度_张每秒, ISO范围, 自动对焦点数, 对焦模式, 白平衡模式, 取景器类型, 取景器分辨率_万点 FROM digital_camera WHERE 品牌 = '佳能' AND 型号 = 'D-Lux 109'",
+      "lantancy": "2.835s"
+    },
+    {
+      "id": "179",
+      "query": "我想了解一下富士X70 Plus这款相机，它的传感器是什么类型和尺寸，有效像素多少万，最大分辨率是多少，快门速度范围怎么样，ISO范围覆盖多大，视频能拍到什么分辨率？",
+      "predicted_sql": "SELECT 传感器类型, 传感器尺寸, 有效像素_万, 最大分辨率, 快门速度范围, ISO范围, 视频分辨率 FROM digital_camera WHERE 型号 = 'X70 Plus'",
+      "lantancy": "1.928s"
+    },
+    {
+      "id": "180",
+      "query": "帮我比较一下松下FZ330、徕卡V-Lux 2和大疆Neo 5这三款相机，看看它们的产品类型、传感器尺寸、最大光圈、视频帧率和机身材质有什么不同？",
+      "predicted_sql": "SELECT 型号, 产品类型, 传感器尺寸, 最大光圈, 视频帧率_fps, 机身材质 FROM digital_camera WHERE 型号 IN ('FZ330', 'V-Lux 2', 'Neo 5')",
+      "lantancy": "2.834s"
+    },
+    {
+      "id": "181",
+      "query": "我想看看2018年上市的Canon卡片相机和2017年上市的徕卡微单相机，在有效像素、ISO范围、连拍速度、液晶屏分辨率和机身材质方面各有什么表现？",
+      "predicted_sql": "SELECT 品牌, 型号, 有效像素_万, ISO范围, 连拍速度_张每秒, 液晶屏分辨率_万点, 机身材质 FROM digital_camera WHERE (品牌 = 'Canon' AND 产品类型 = '卡片相机' AND 上市年份 = 2018) OR (品牌 = '徕卡' AND 产品类型 = '微单相机' AND 上市年份 = 2017)",
+      "lantancy": "16.371s"
+    },
+    {
+      "id": "182",
+      "query": "帮我对比一下奥林巴斯TG-820和海鸥FL-300，这两台都是卡片机，我想看看防水深度、防尘防水等级、电池容量、续航张数、光学变焦倍数和机身材质，主要想知道户外使用哪个更靠谱",
+      "predicted_sql": "SELECT 型号, 品牌, 防水深度_m, 防尘防水等级, 电池容量_mAh, 续航张数_张, 光学变焦倍数_倍, 机身材质 FROM digital_camera WHERE (品牌='奥林巴斯' AND 型号='TG-820') OR (品牌='海鸥' AND 型号='FL-300')",
+      "lantancy": "4.934s"
+    },
+    {
+      "id": "183",
+      "query": "佳能IXUS系列和尼康B500这几款卡片机/长焦机，在光学变焦倍数、镜头焦距范围、最大光圈、连拍速度、视频分辨率和续航张数上各是什么水平？我想看看不同品牌入门机的差异",
+      "predicted_sql": "SELECT 品牌, 型号, 光学变焦倍数_倍, 镜头焦距范围_mm, 最大光圈, 连拍速度_张每秒, 视频分辨率, 续航张数_张 FROM digital_camera WHERE (品牌 = 'Canon' AND 系列 LIKE 'IXUS%') OR (品牌 = 'Nikon' AND 型号 = 'B500')",
+      "lantancy": "14.603s"
+    },
+    {
+      "id": "184",
+      "query": "我在纠结佳能EOS Kiss X6i和尼康S2500，一个是单反一个是卡片机，能帮我把产品类型、传感器尺寸、有效像素、ISO范围、连拍速度、续航张数、机身重量和上市年份都列出来对比下吗？我想看看这两个完全不同定位的机器差多少",
+      "predicted_sql": "SELECT 型号, 产品类型, 传感器尺寸, 有效像素_万, ISO范围, 连拍速度_张每秒, 续航张数_张, 机身重量_g, 上市年份 FROM digital_camera WHERE 型号 = 'EOS Kiss X6i' OR 型号 = 'S2500'",
+      "lantancy": "3.212s"
+    },
+    {
+      "id": "185",
+      "query": "机身材质是镁合金、铝合金的相机有哪些？请列出品牌、型号和机身重量",
+      "predicted_sql": "SELECT 品牌, 型号, 机身重量_g FROM digital_camera WHERE 机身材质 LIKE '%镁合金%' OR 机身材质 LIKE '%铝合金%'",
+      "lantancy": "2.040s"
+    },
+    {
+      "id": "186",
+      "query": "哪些相机是在日本生产的？请列出品牌、型号和上市年份",
+      "predicted_sql": "SELECT 品牌, 型号, 上市年份 FROM digital_camera WHERE 原产地 = '日本'",
+      "lantancy": "2.230s"
+    },
+    {
+      "id": "187",
+      "query": "支持RAW格式拍摄的相机都有哪些？我想看看型号、品牌和产品类型",
+      "predicted_sql": "SELECT 型号, 品牌, 产品类型 FROM digital_camera WHERE RAW格式支持 = '是'",
+      "lantancy": "2.095s"
+    },
+    {
+      "id": "188",
+      "query": "电池容量在1800mAh以上并且支持WiFi功能的相机有哪些？列出品牌、型号和续航张数",
+      "predicted_sql": "SELECT 品牌, 型号, 续航张数_张 FROM digital_camera WHERE CAST(电池容量_mAh AS REAL) > 1800 AND WiFi功能 = '是'",
+      "lantancy": "1.748s"
+    },
+    {
+      "id": "189",
+      "query": "防抖级数在5级以上且有触摸屏的相机，它们的品牌、型号、防抖类型、液晶屏分辨率和屏幕是否可翻转分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 防抖类型, 液晶屏分辨率_万点, 屏幕是否可翻转 FROM digital_camera WHERE 防抖级数_级 > 5 AND 触摸屏 = '是'",
+      "lantancy": "2.373s"
+    },
+    {
+      "id": "190",
+      "query": "屏幕可翻转且有触摸屏的微单相机，它们的品牌、型号、液晶屏尺寸、液晶屏分辨率、防抖类型和防抖级数分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 液晶屏尺寸_英寸, 液晶屏分辨率_万点, 防抖类型, 防抖级数_级 FROM digital_camera WHERE 屏幕是否可翻转 = '是' AND 触摸屏 = '是' AND 产品类型 = '微单相机'",
+      "lantancy": "1.887s"
+    },
+    {
+      "id": "191",
+      "query": "有GPS功能并且防尘防水等级不是无的相机，它们的品牌、型号、防水深度、防尘防水等级、机身重量和原产地分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 防水深度_m, 防尘防水等级, 机身重量_g, 原产地 FROM digital_camera WHERE GPS功能 = '是' AND 防尘防水等级 != '无'",
+      "lantancy": "4.650s"
+    },
+    {
+      "id": "192",
+      "query": "支持RAW格式且有眼部对焦功能的相机，它们的品牌、型号、传感器尺寸、有效像素、连拍速度和自动对焦点数分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 传感器尺寸, 有效像素_万, 连拍速度_张每秒, 自动对焦点数 FROM digital_camera WHERE RAW格式支持 = '是' AND 眼部对焦功能 = '是'",
+      "lantancy": "1.796s"
+    },
+    {
+      "id": "193",
+      "query": "机身材质是镁合金的相机，它们的品牌、型号、机身重量、续航张数和电池容量分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 机身重量_g, 续航张数_张, 电池容量_mAh FROM digital_camera WHERE 机身材质 LIKE '%镁合金%'",
+      "lantancy": "2.222s"
+    },
+    {
+      "id": "194",
+      "query": "机身最轻的前8款数码相机是哪些？请列出型号、品牌、产品类型、机身重量和机身材质",
+      "predicted_sql": "SELECT 型号, 品牌, 产品类型, 机身重量_g, 机身材质 FROM digital_camera ORDER BY 机身重量_g ASC LIMIT 8",
+      "lantancy": "1.993s"
+    },
+    {
+      "id": "195",
+      "query": "续航张数最多的前10款数码相机有哪些？请列出品牌、型号、电池型号、电池容量和续航张数",
+      "predicted_sql": "SELECT 品牌, 型号, 电池型号, 电池容量_mAh, 续航张数_张 FROM digital_camera ORDER BY 续航张数_张 DESC LIMIT 10",
+      "lantancy": "2.411s"
+    },
+    {
+      "id": "196",
+      "query": "哪6款数码相机的有效像素最高？请列出型号、品牌、传感器尺寸、有效像素和最大分辨率",
+      "predicted_sql": "SELECT 型号, 品牌, 传感器尺寸, 有效像素_万, 最大分辨率 FROM digital_camera ORDER BY 有效像素_万 DESC LIMIT 6",
+      "lantancy": "2.239s"
+    },
+    {
+      "id": "197",
+      "query": "光学变焦倍数最大的前4款数码相机是什么？请列出品牌、型号、光学变焦倍数、镜头焦距范围和产品类型",
+      "predicted_sql": "SELECT 品牌, 型号, 光学变焦倍数_倍, 镜头焦距范围_mm, 产品类型 FROM digital_camera ORDER BY CAST(光学变焦倍数_倍 AS REAL) DESC LIMIT 4",
+      "lantancy": "1.868s"
+    },
+    {
+      "id": "198",
+      "query": "液晶屏分辨率最高的前7款数码相机分别是哪些？请给出型号、品牌、液晶屏尺寸、液晶屏分辨率、屏幕是否可翻转和触摸屏信息",
+      "predicted_sql": "SELECT 型号, 品牌, 液晶屏尺寸_英寸, 液晶屏分辨率_万点, 屏幕是否可翻转, 触摸屏 FROM digital_camera ORDER BY 液晶屏分辨率_万点 DESC LIMIT 7",
+      "lantancy": "1.750s"
+    },
+    {
+      "id": "199",
+      "query": "连拍速度最快的5款数码相机是哪些？请告诉我型号、品牌、连拍速度、ISO范围和快门类型",
+      "predicted_sql": "SELECT 型号, 品牌, 连拍速度_张每秒, ISO范围, 快门类型 FROM digital_camera ORDER BY 连拍速度_张每秒 DESC LIMIT 5",
+      "lantancy": "1.756s"
+    },
+    {
+      "id": "200",
+      "query": "续航张数最少的3款数码相机是哪些？请列出品牌、型号、电池型号、电池容量和续航张数",
+      "predicted_sql": "SELECT 品牌, 型号, 电池型号, 电池容量_mAh, 续航张数_张 FROM digital_camera ORDER BY 续航张数_张 ASC LIMIT 3",
+      "lantancy": "2.462s"
+    },
+    {
+      "id": "201",
+      "query": "连拍速度最快的数码相机是哪款，连拍速度是多少张每秒，它的ISO范围是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 连拍速度_张每秒, ISO范围 FROM digital_camera WHERE 连拍速度_张每秒 > 0 ORDER BY 连拍速度_张每秒 DESC LIMIT 1",
+      "lantancy": "1.641s"
+    },
+    {
+      "id": "202",
+      "query": "电池容量最大的数码相机是哪款，电池容量多少毫安时，支持什么充电方式？",
+      "predicted_sql": "SELECT 品牌, 型号, 电池容量_mAh, 充电方式 FROM digital_camera ORDER BY CAST(电池容量_mAh AS REAL) DESC LIMIT 1",
+      "lantancy": "1.908s"
+    },
+    {
+      "id": "203",
+      "query": "续航能力最强的数码相机是哪款，能拍多少张，用的什么电池？",
+      "predicted_sql": "SELECT 品牌, 型号, 续航张数_张, 电池型号 FROM digital_camera ORDER BY 续航张数_张 DESC LIMIT 1",
+      "lantancy": "2.466s"
+    },
+    {
+      "id": "204",
+      "query": "光学变焦倍数最大的数码相机是哪款，变焦多少倍，焦距范围和最大光圈分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 光学变焦倍数_倍, 镜头焦距范围_mm, 最大光圈 FROM digital_camera WHERE 光学变焦倍数_倍 > 0 ORDER BY 光学变焦倍数_倍 DESC LIMIT 1",
+      "lantancy": "2.596s"
+    },
+    {
+      "id": "205",
+      "query": "液晶屏分辨率最高的数码相机是哪款，屏幕多大，能不能翻转和触摸？",
+      "predicted_sql": "SELECT 品牌, 型号, 液晶屏尺寸_英寸, 屏幕是否可翻转, 触摸屏 FROM digital_camera ORDER BY CAST(液晶屏分辨率_万点 AS REAL) DESC LIMIT 1",
+      "lantancy": "2.773s"
+    },
+    {
+      "id": "206",
+      "query": "电池容量最大的数码相机是哪款，续航能拍多少张，支持什么充电方式？",
+      "predicted_sql": "SELECT 品牌, 型号, 电池容量_mAh, 续航张数_张, 充电方式 FROM digital_camera ORDER BY 电池容量_mAh DESC LIMIT 1",
+      "lantancy": "2.318s"
+    },
+    {
+      "id": "207",
+      "query": "机身最轻的数码相机是哪款，重量多少克，机身是什么材质的，尺寸多大？",
+      "predicted_sql": "SELECT 品牌, 型号, 机身重量_g, 机身材质, 机身尺寸_mm FROM digital_camera ORDER BY 机身重量_g ASC LIMIT 1",
+      "lantancy": "1.850s"
+    },
+    {
+      "id": "208",
+      "query": "2015年到2020年上市的、液晶屏分辨率在100万点以上且支持触摸屏的相机，按有效像素从高到低排列，显示品牌、型号、液晶屏分辨率和有效像素？",
+      "predicted_sql": "SELECT 品牌, 型号, 液晶屏分辨率_万点, 有效像素_万 FROM digital_camera WHERE 上市年份 BETWEEN 2015 AND 2020 AND 液晶屏分辨率_万点 > 100 AND 触摸屏 = '是' ORDER BY 有效像素_万 DESC",
+      "lantancy": "2.281s"
+    },
+    {
+      "id": "209",
+      "query": "液晶屏尺寸在3.0到3.5英寸之间、液晶屏分辨率在100万点到200万点之间、屏幕可翻转且支持触摸屏的相机有哪些，按有效像素从高到低排列，显示品牌、型号、液晶屏尺寸、液晶屏分辨率和有效像素？",
+      "predicted_sql": "SELECT 品牌, 型号, 液晶屏尺寸_英寸, 液晶屏分辨率_万点, 有效像素_万 FROM digital_camera WHERE 液晶屏尺寸_英寸 BETWEEN 3.0 AND 3.5 AND 液晶屏分辨率_万点 BETWEEN 100 AND 200 AND 屏幕是否可翻转 = '是' AND 触摸屏 = '是' ORDER BY 有效像素_万 DESC",
+      "lantancy": "2.432s"
+    },
+    {
+      "id": "210",
+      "query": "机身重量在300克到600克之间、有效像素不低于1000万、上市年份在2010到2020年之间且机身材质是镁合金的相机，按有效像素从高到低排列，显示品牌、型号、有效像素、机身重量和传感器尺寸？",
+      "predicted_sql": "SELECT 品牌, 型号, 有效像素_万, 机身重量_g, 传感器尺寸 FROM digital_camera WHERE 机身重量_g BETWEEN 300 AND 600 AND 有效像素_万 >= 1000 AND 上市年份 BETWEEN 2010 AND 2020 AND 机身材质 = '镁合金' ORDER BY 有效像素_万 DESC",
+      "lantancy": "2.834s"
+    },
+    {
+      "id": "211",
+      "query": "连拍速度在8到15张每秒之间、光学变焦倍数不超过5倍、上市年份在2015到2022年之间的相机，按连拍速度从快到慢排列，显示品牌、型号、连拍速度、光学变焦倍数、产品类型和上市年份？",
+      "predicted_sql": "SELECT 品牌, 型号, 连拍速度_张每秒, 光学变焦倍数_倍, 产品类型, 上市年份 FROM digital_camera WHERE 连拍速度_张每秒 BETWEEN 8 AND 15 AND 光学变焦倍数_倍 <= 5 AND 上市年份 BETWEEN 2015 AND 2022 ORDER BY 连拍速度_张每秒 DESC",
+      "lantancy": "2.302s"
+    },
+    {
+      "id": "212",
+      "query": "有哪些续航在500张到1500张之间、电池容量在1500到3000毫安时之间、视频分辨率为4K的相机，按续航张数从多到少排列，显示品牌、型号、续航张数、电池容量和视频帧率？",
+      "predicted_sql": "SELECT 品牌, 型号, 续航张数_张, 电池容量_mAh, 视频帧率_fps FROM digital_camera WHERE 续航张数_张 BETWEEN 500 AND 1500 AND 电池容量_mAh BETWEEN 1500 AND 3000 AND 视频分辨率 = '4K' ORDER BY 续航张数_张 DESC",
+      "lantancy": "3.169s"
+    },
+    {
+      "id": "213",
+      "query": "哪些相机的自动对焦点数在100到500之间、产品净重在0.3到0.8公斤之间、支持RAW格式且有WiFi功能，按自动对焦点数从多到少排列，显示品牌、型号、自动对焦点数、产品净重、传感器尺寸和上市年份？",
+      "predicted_sql": "SELECT 品牌, 型号, 自动对焦点数, 产品净重_kg, 传感器尺寸, 上市年份 FROM digital_camera WHERE 自动对焦点数 BETWEEN 100 AND 500 AND 产品净重_kg BETWEEN 0.3 AND 0.8 AND RAW格式支持 = '是' AND WiFi功能 = '是' ORDER BY 自动对焦点数 DESC",
+      "lantancy": "2.581s"
+    },
+    {
+      "id": "214",
+      "query": "帮我找一下佳能品牌的单反相机，要求有效像素在2000万以上，支持RAW格式，并且有双卡槽的都有哪些型号？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 有效像素_万, RAW格式支持, 双卡槽 FROM digital_camera WHERE 品牌 = 'Canon' AND 产品类型 = '单反相机' AND 有效像素_万 >= 2000 AND RAW格式支持 = '是' AND 双卡槽 = '是'",
+      "lantancy": "2.599s"
+    },
+    {
+      "id": "215",
+      "query": "想找一款索尼E卡口的微单相机，要求连拍速度不低于10张每秒，有眼部对焦功能，并且支持WiFi，有哪些可以选？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 连拍速度_张每秒, 眼部对焦功能, WiFi功能 FROM digital_camera WHERE 品牌 = 'Sony' AND 产品类型 = '微单相机' AND 镜头卡口类型 = 'E卡口' AND 连拍速度_张每秒 >= 10 AND 眼部对焦功能 = '是' AND WiFi功能 = '是'",
+      "lantancy": "3.163s"
+    },
+    {
+      "id": "216",
+      "query": "帮我找一下尼康的微单相机，2020年以后上市的，传感器要全画幅，自动对焦点数不少于200个，支持蓝牙和WiFi，续航要在300张以上，还要有USB Type-C接口的，有哪些可选？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号 FROM digital_camera WHERE 品牌 = 'Nikon' AND 产品类型 = '微单相机' AND 上市年份 > 2020 AND 传感器尺寸 LIKE '%全画幅%' AND 自动对焦点数 >= 200 AND 蓝牙功能 = '是' AND WiFi功能 = '是' AND 续航张数_张 >= 300 AND USB接口类型 LIKE '%Type-C%'",
+      "lantancy": "4.510s"
+    },
+    {
+      "id": "217",
+      "query": "帮我筛选一下卡片相机里面，传感器是1英寸的，光学变焦至少3倍，有WiFi功能，支持触摸屏操作，机身重量不超过300克，而且续航在250张以上的，都有什么型号？",
+      "predicted_sql": "SELECT 型号 FROM digital_camera WHERE 产品类型 = '卡片相机' AND 传感器尺寸 = '1英寸' AND 光学变焦倍数_倍 >= 3 AND WiFi功能 = '是' AND 触摸屏 = '是' AND 机身重量_g <= 300 AND 续航张数_张 >= 250",
+      "lantancy": "3.181s"
+    },
+    {
+      "id": "218",
+      "query": "哪些电动车是2024年上市的，使用锂离子电池，并且有现货？",
+      "predicted_sql": "SELECT * FROM electric_vehicle WHERE 上市年份 = 2024 AND 电池类型 = '锂离子电池' AND 是否现货 = '是'",
+      "lantancy": "2.536s"
+    },
+    {
+      "id": "219",
+      "query": "帮我看看有没有电池是三元锂电池、充电时间6小时以内、支持APP互联、而且整车质保至少3年的电动车？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号 FROM electric_vehicle WHERE 电池类型 = '三元锂电池' AND CAST(充电时间_h AS REAL) <= 6 AND 是否支持APP互联 = '是' AND 整车质保年限_年 >= 3",
+      "lantancy": "3.058s"
+    },
+    {
+      "id": "220",
+      "query": "想买一辆铝合金车架、后轮驱动、防水等级IP67、充电时间6小时以内、有后视镜、价格不超过两万的电动车，哪些有现货？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 是否现货 FROM electric_vehicle WHERE 车架材质 = '航空铝合金' AND 驱动方式 = '后轮驱动' AND 防水等级 = 'IP67' AND CAST(充电时间_h AS REAL) <= 6 AND 是否配备后视镜 = '是' AND 价格_元 <= 20000 AND 是否现货 = '是'",
+      "lantancy": "4.485s"
+    },
+    {
+      "id": "221",
+      "query": "我想找续航200公里以上、三元锂电池、有GPS定位、支持以旧换新、整车重量不超过2500公斤的电动车，最好是2023年以后上市的，有哪些选择？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 续航里程_km, 价格_元 FROM electric_vehicle WHERE 续航里程_km > 200 AND 电池类型 = '三元锂电池' AND 是否配备GPS定位 = '是' AND 是否支持以旧换新 = '是' AND 整车重量_kg <= 2500 AND 上市年份 >= 2023",
+      "lantancy": "3.588s"
+    },
+    {
+      "id": "222",
+      "query": "续航里程超过100公里且价格在5000元以下的电动车，它们的型号和电池容量分别是多少？",
+      "predicted_sql": "SELECT 型号, 电池容量_Ah FROM electric_vehicle WHERE 续航里程_km > 100 AND 价格_元 < 5000",
+      "lantancy": "2.233s"
+    },
+    {
+      "id": "223",
+      "query": "车架材质是铝合金而且有三个档位的电动车，它们的品牌、型号和最高时速分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 最高时速_km_h FROM electric_vehicle WHERE 车架材质 = '铝合金' AND 档位数量 = 3",
+      "lantancy": "2.143s"
+    },
+    {
+      "id": "224",
+      "query": "车架材质是铝合金并且前制动方式为液压碟刹的电动车，座椅高度和爬坡角度分别是多少？",
+      "predicted_sql": "SELECT 座椅高度_mm, 爬坡角度_度 FROM electric_vehicle WHERE 车架材质 = '铝合金' AND 前制动方式 = '液压碟刹'",
+      "lantancy": "1.654s"
+    },
+    {
+      "id": "225",
+      "query": "防水等级达到IPX5的电动车里，哪些有3档可以切换？告诉我它们的品牌、型号和最高时速",
+      "predicted_sql": "SELECT 品牌, 型号, 最高时速_km_h FROM electric_vehicle WHERE 防水等级 = 'IPX5' AND 档位数量 = 3",
+      "lantancy": "2.102s"
+    },
+    {
+      "id": "226",
+      "query": "后轮驱动且配备了GPS定位的电动车，价格和整车质保年限分别是多少？",
+      "predicted_sql": "SELECT 价格_元, 整车质保年限_年 FROM electric_vehicle WHERE 驱动方式 = '后轮驱动' AND 是否配备GPS定位 = '是'",
+      "lantancy": "2.191s"
+    },
+    {
+      "id": "227",
+      "query": "续航里程超过100公里且支持以旧换新的电动车，它们的型号、电池类型和充电时间分别是什么？",
+      "predicted_sql": "SELECT 型号, 电池类型, 充电时间_h FROM electric_vehicle WHERE 续航里程_km > 100 AND 是否支持以旧换新 = '是'",
+      "lantancy": "1.723s"
+    },
+    {
+      "id": "228",
+      "query": "电机品牌是博世的电动车，它们的续航里程和价格各是多少？",
+      "predicted_sql": "SELECT 续航里程_km, 价格_元 FROM electric_vehicle WHERE 电机品牌 = '博世'",
+      "lantancy": "1.664s"
+    },
+    {
+      "id": "229",
+      "query": "零跑猎豹C31 GT这款电摩各方面表现如何？帮我把所有参数信息都查出来看看",
+      "predicted_sql": "SELECT * FROM electric_vehicle WHERE 品牌 = '零跑' AND 型号 = '猎豹C31 GT'",
+      "lantancy": "1.667s"
+    },
+    {
+      "id": "230",
+      "query": "我在网上看到绿源LN-X5好像挺火的，能帮我把这款车的详细参数和配置信息全部调出来看看吗？",
+      "predicted_sql": "SELECT * FROM electric_vehicle WHERE 型号 = 'LN-X5'",
+      "lantancy": "2.381s"
+    },
+    {
+      "id": "231",
+      "query": "最近想看看台铃TL-C750这款车，能不能帮我把它的所有配置参数都拉出来，我要对比一下再决定买不买",
+      "predicted_sql": "SELECT * FROM air_conditioner WHERE 品牌 = '台铃' AND 型号 = 'TL-C750'",
+      "lantancy": "7.624s"
+    },
+    {
+      "id": "232",
+      "query": "零跑猎豹C21这款车我挺感兴趣的，能把它的所有参数规格都给我看看吗？",
+      "predicted_sql": "SELECT * FROM electric_vehicle WHERE 型号 = '猎豹C21'",
+      "lantancy": "1.788s"
+    },
+    {
+      "id": "233",
+      "query": "帮我查一下大众ID. Aero 650这款电动车的全部信息，我想全面了解一下再考虑要不要买",
+      "predicted_sql": "SELECT * FROM electric_vehicle WHERE 品牌 = '大众' AND 型号 = 'ID. Aero 650'",
+      "lantancy": "2.678s"
+    },
+    {
+      "id": "234",
+      "query": "绿源劲途Max的防水等级是什么？",
+      "predicted_sql": "SELECT 防水等级 FROM electric_vehicle WHERE 型号 = '绿源劲途Max'",
+      "lantancy": "1.681s"
+    },
+    {
+      "id": "235",
+      "query": "天鹰T3用的是什么类型的电池？",
+      "predicted_sql": "SELECT 电池类型 FROM electric_vehicle WHERE 型号 = '天鹰T3'",
+      "lantancy": "1.728s"
+    },
+    {
+      "id": "236",
+      "query": "雷诺Zoe Riviera R135这款车的整车重量是多少公斤？",
+      "predicted_sql": "SELECT 整车重量_kg FROM electric_vehicle WHERE 型号 = '雷诺Zoe Riviera R135'",
+      "lantancy": "1.799s"
+    },
+    {
+      "id": "237",
+      "query": "骑士K8这款车的防水等级是什么？",
+      "predicted_sql": "SELECT 防水等级 FROM electric_vehicle WHERE 型号 = '骑士K8'",
+      "lantancy": "2.115s"
+    },
+    {
+      "id": "238",
+      "query": "零跑猎鹰03这款车的爬坡角度能达到多少度？",
+      "predicted_sql": "SELECT 爬坡角度_度 FROM electric_vehicle WHERE 型号 LIKE '%零跑猎鹰03%'",
+      "lantancy": "2.036s"
+    },
+    {
+      "id": "239",
+      "query": "雷诺Captur E-Tech 160 Plug-in Hybrid的储物箱有多大容积？",
+      "predicted_sql": "SELECT 储物箱容积_L FROM electric_vehicle WHERE 型号 = 'Captur E-Tech 160 Plug-in Hybrid'",
+      "lantancy": "2.163s"
+    },
+    {
+      "id": "240",
+      "query": "小刀HD-800用的是什么电机类型？",
+      "predicted_sql": "SELECT 电机类型 FROM electric_vehicle WHERE 型号 = '小刀HD-800'",
+      "lantancy": "1.697s"
+    },
+    {
+      "id": "241",
+      "query": "领航Max这款电动车充电需要多长时间？",
+      "predicted_sql": "SELECT 型号, 充电时间_h FROM electric_vehicle WHERE 型号 = '领航Max'",
+      "lantancy": "1.848s"
+    },
+    {
+      "id": "242",
+      "query": "松吉YD-X3这款车的防水等级是多少？",
+      "predicted_sql": "SELECT 防水等级 FROM electric_vehicle WHERE 型号 = 'YD-X3'",
+      "lantancy": "2.675s"
+    },
+    {
+      "id": "243",
+      "query": "绿源冠能S1这款车的防水等级、工作温度范围、驱动方式和价格分别是什么？",
+      "predicted_sql": "SELECT 防水等级, 工作温度范围_℃, 驱动方式, 价格_元 FROM electric_vehicle WHERE 型号 = '冠能S1'",
+      "lantancy": "2.685s"
+    },
+    {
+      "id": "244",
+      "query": "比德文豹6这款车的车架材质、轮毂材质、脚踏板材质和把手类型都是什么？",
+      "predicted_sql": "SELECT 车架材质, 轮毂材质, 脚踏板材质, 把手类型 FROM electric_vehicle WHERE 型号 = '比德文豹6'",
+      "lantancy": "1.938s"
+    },
+    {
+      "id": "245",
+      "query": "小牛SQi-Max这款车的续航里程、最高时速、档位数量和储物箱容积各是多少？",
+      "predicted_sql": "SELECT 续航里程_km, 最高时速_km_h, 档位数量, 储物箱容积_L FROM electric_vehicle WHERE 品牌 = '小牛' AND 型号 = 'SQi-Max'",
+      "lantancy": "1.972s"
+    },
+    {
+      "id": "246",
+      "query": "我想对比一下比德文豹Ultra、九号D20C和雅迪星跃S1这三款车，看看它们的电池类型、电池容量、续航里程、充电时间和价格，哪款性价比更高？按价格从低到高排",
+      "predicted_sql": "SELECT 型号, 品牌, 电池类型, 电池容量_Ah, 续航里程_km, 充电时间_h, 价格_元 FROM electric_vehicle WHERE 型号 IN ('豹Ultra', 'D20C', '星跃S1') AND 品牌 IN ('比德文', '九号', '雅迪') ORDER BY 价格_元 ASC",
+      "lantancy": "4.430s"
+    },
+    {
+      "id": "247",
+      "query": "帮我看看雅迪追风Elite、比德文雷霆S2和特斯拉Model Y Dual Motor AWD这三款车在电机类型、电机品牌、额定功率和峰值功率上有什么差异，顺便按峰值功率从大到小排个序",
+      "predicted_sql": "SELECT 型号, 品牌, 电机类型, 电机品牌, 额定功率_W, 峰值功率_W FROM electric_vehicle WHERE 型号 IN ('追风Elite', '雷霆S2', 'Model Y Dual Motor AWD') ORDER BY 峰值功率_W DESC",
+      "lantancy": "3.640s"
+    },
+    {
+      "id": "248",
+      "query": "帮我比较一下九号M40L和小刀XD-Elite1这两款车，重点看整车重量、最大载重、额定功率、峰值功率和爬坡角度，我想知道哪款动力更强，按峰值功率从高到低排",
+      "predicted_sql": "SELECT 型号, 品牌, 整车重量_kg, 最大载重_kg, 额定功率_W, 峰值功率_W, 爬坡角度_度 FROM electric_vehicle WHERE 型号 IN ('M40L', 'XD-Elite1') AND 品牌 IN ('九号', '小刀') ORDER BY 峰值功率_W DESC",
+      "lantancy": "2.705s"
+    },
+    {
+      "id": "249",
+      "query": "有哪些电动车是2024年上市的？帮我列出品牌、系列、型号和价格",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 价格_元 FROM electric_vehicle WHERE 上市年份 = 2024",
+      "lantancy": "2.024s"
+    },
+    {
+      "id": "250",
+      "query": "哪些电动车支持三电机全轮驱动？帮我看看品牌、型号、续航里程和最高时速",
+      "predicted_sql": "SELECT 品牌, 型号, 续航里程_km, 最高时速_km_h FROM electric_vehicle WHERE 驱动方式 = '三电机全轮驱动'",
+      "lantancy": "3.385s"
+    },
+    {
+      "id": "251",
+      "query": "车架材质是高强度钢铝混合车身的电动车都有哪些？给我看看品牌、系列、型号和整车重量",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 整车重量_kg FROM electric_vehicle WHERE 车架材质 = '高强度钢铝混合车身'",
+      "lantancy": "1.877s"
+    },
+    {
+      "id": "252",
+      "query": "哪些电动车的原产地是德国？请告诉我品牌、型号、上市年份和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 上市年份, 价格_元 FROM electric_vehicle WHERE 原产地 = '德国'",
+      "lantancy": "2.241s"
+    },
+    {
+      "id": "253",
+      "query": "哪些电动车的电池质保年限是2年？我想看看它们的品牌、型号、电池类型和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 电池类型, 价格_元 FROM electric_vehicle WHERE 电池质保年限_年 = 2",
+      "lantancy": "1.987s"
+    },
+    {
+      "id": "254",
+      "query": "哪些电动车用的是FOC正弦波控制器？列出品牌、系列、型号和价格",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 价格_元 FROM electric_vehicle WHERE 控制器类型 = 'FOC正弦波'",
+      "lantancy": "1.761s"
+    },
+    {
+      "id": "255",
+      "query": "哪些电动车支持倒车功能？我想看看品牌、型号、续航里程和最高时速",
+      "predicted_sql": "SELECT 品牌, 型号, 续航里程_km, 最高时速_km_h FROM electric_vehicle WHERE 是否支持倒车 = '是'",
+      "lantancy": "1.861s"
+    },
+    {
+      "id": "256",
+      "query": "整车重量不超过50公斤并且支持APP互联的电动车，它们的品牌、型号、续航里程和最高时速分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 续航里程_km, 最高时速_km_h FROM electric_vehicle WHERE 整车重量_kg <= 50 AND 是否支持APP互联 = '是'",
+      "lantancy": "2.262s"
+    },
+    {
+      "id": "257",
+      "query": "车架材质是航空铝合金的电动车有哪些，它们的减震类型、防水等级和价格分别是多少？",
+      "predicted_sql": "SELECT 型号, 减震类型, 防水等级, 价格_元 FROM electric_vehicle WHERE 车架材质 = '航空铝合金'",
+      "lantancy": "3.596s"
+    },
+    {
+      "id": "258",
+      "query": "额定电压72V、峰值功率在3000W以上的电动车，它们的品牌、型号、电机类型、电机品牌、最高时速和续航里程分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 电机类型, 电机品牌, 最高时速_km_h, 续航里程_km FROM electric_vehicle WHERE 额定电压_V = 72 AND CAST(峰值功率_W AS REAL) > 3000",
+      "lantancy": "3.365s"
+    },
+    {
+      "id": "259",
+      "query": "防水等级达到IP67并且支持倒车功能的电动车，它们的品牌、型号、最高时速、档位数量、驱动方式和原产地分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 最高时速_km_h, 档位数量, 驱动方式, 原产地 FROM electric_vehicle WHERE 防水等级 LIKE '%IP67%' AND 是否支持倒车 = '是'",
+      "lantancy": "3.425s"
+    },
+    {
+      "id": "260",
+      "query": "电机品牌是博世的电动车里，整车质保年限在3年及以上的，它们的品牌、型号、额定功率、峰值功率、电机类型、续航里程和价格分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 额定功率_W, 峰值功率_W, 电机类型, 续航里程_km, 价格_元 FROM electric_vehicle WHERE 电机品牌 = '博世' AND 整车质保年限_年 >= 3",
+      "lantancy": "2.513s"
+    },
+    {
+      "id": "261",
+      "query": "额定电压72V、电池容量40Ah的电动车，充电时间、轮胎规格、轮胎类型、控制器类型和工作温度范围分别是什么？",
+      "predicted_sql": "SELECT 充电时间_h, 轮胎规格, 轮胎类型, 控制器类型, 工作温度范围_℃ FROM electric_vehicle WHERE 额定电压_V = 72 AND 电池容量_Ah = '40Ah'",
+      "lantancy": "2.338s"
+    },
+    {
+      "id": "262",
+      "query": "车架材质是航空级铝合金的电动车，它们的品牌、型号、整车重量、最高时速、价格和适用人群分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 整车重量_kg, 最高时速_km_h, 价格_元, 适用人群 FROM electric_vehicle WHERE 车架材质 = '航空级铝合金'",
+      "lantancy": "2.828s"
+    },
+    {
+      "id": "263",
+      "query": "整车重量不超过60公斤并且使用锂离子电池的电动车，它们的品牌、型号、续航里程、充电时间、电池容量和价格分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 续航里程_km, 充电时间_h, 电池容量_Ah, 价格_元 FROM electric_vehicle WHERE 整车重量_kg <= 60 AND 电池类型 = '锂离子电池'",
+      "lantancy": "2.486s"
+    },
+    {
+      "id": "264",
+      "query": "2024年上市的、支持APP互联并且配备GPS定位的电动车，它们的品牌、型号、系列、显示屏尺寸、防盗方式和售后服务政策分别是怎样的？",
+      "predicted_sql": "SELECT 品牌, 型号, 系列, 显示屏尺寸_寸, 防盗方式, 售后服务政策 FROM electric_vehicle WHERE 上市年份 = 2024 AND 是否支持APP互联 = '是' AND 是否配备GPS定位 = '是'",
+      "lantancy": "1.555s"
+    },
+    {
+      "id": "265",
+      "query": "哪些电动车整车最重？列出前3款的品牌、型号、整车重量和最大载重",
+      "predicted_sql": "SELECT 品牌, 型号, 整车重量_kg, 最大载重_kg FROM electric_vehicle ORDER BY 整车重量_kg DESC LIMIT 3",
+      "lantancy": "1.856s"
+    },
+    {
+      "id": "266",
+      "query": "爬坡角度最大的前5款电动车有哪些，列出品牌、型号、爬坡角度和驱动方式？",
+      "predicted_sql": "SELECT 品牌, 型号, 爬坡角度_度, 驱动方式 FROM electric_vehicle ORDER BY 爬坡角度_度 DESC LIMIT 5",
+      "lantancy": "1.753s"
+    },
+    {
+      "id": "267",
+      "query": "价格最便宜的前6款电动车有哪些，列出品牌、型号、价格、续航里程和电池类型？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 续航里程_km, 电池类型 FROM electric_vehicle ORDER BY 价格_元 ASC LIMIT 6",
+      "lantancy": "2.238s"
+    },
+    {
+      "id": "268",
+      "query": "充电时间最短的前5款电动车有哪些，列出品牌、型号、充电时间、续航里程和电池容量？",
+      "predicted_sql": "SELECT 品牌, 型号, 充电时间_h, 续航里程_km, 电池容量_Ah FROM electric_vehicle ORDER BY CAST(充电时间_h AS REAL) ASC LIMIT 5",
+      "lantancy": "2.900s"
+    },
+    {
+      "id": "269",
+      "query": "额定功率最大的前4款电动车是哪些，列出品牌、系列、型号、额定功率、峰值功率和电机类型？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 额定功率_W, 峰值功率_W, 电机类型 FROM electric_vehicle ORDER BY CAST(额定功率_W AS REAL) DESC LIMIT 4",
+      "lantancy": "2.371s"
+    },
+    {
+      "id": "270",
+      "query": "库存数量最少的前5款电动车分别是什么，显示品牌、型号、库存数量、价格和是否现货？",
+      "predicted_sql": "SELECT 品牌, 型号, 库存数量, 价格_元, 是否现货 FROM electric_vehicle ORDER BY CAST(库存数量 AS REAL) ASC LIMIT 5",
+      "lantancy": "2.063s"
+    },
+    {
+      "id": "271",
+      "query": "整车重量最轻的前3款电动车是哪些，显示品牌、系列、型号、整车重量和车架材质？",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 整车重量_kg, 车架材质 FROM electric_vehicle ORDER BY CAST(整车重量_kg AS REAL) ASC LIMIT 3",
+      "lantancy": "2.410s"
+    },
+    {
+      "id": "272",
+      "query": "充电时间最短的电动车是哪款，它的电池类型和电池容量分别是什么？",
+      "predicted_sql": "SELECT 型号, 电池类型, 电池容量_Ah FROM electric_vehicle ORDER BY CAST(充电时间_h AS REAL) ASC LIMIT 1",
+      "lantancy": "3.019s"
+    },
+    {
+      "id": "273",
+      "query": "整车最重的电动车是哪款，它的车架材质是什么，轴距多少？",
+      "predicted_sql": "SELECT 型号, 车架材质, 轴距_mm FROM electric_vehicle ORDER BY 整车重量_kg DESC LIMIT 1",
+      "lantancy": "2.865s"
+    },
+    {
+      "id": "274",
+      "query": "哪款电动车的爬坡角度最大？告诉我它的品牌、型号、爬坡角度以及驱动方式",
+      "predicted_sql": "SELECT 品牌, 型号, 爬坡角度_度, 驱动方式 FROM electric_vehicle ORDER BY CAST(爬坡角度_度 AS REAL) DESC LIMIT 1",
+      "lantancy": "1.839s"
+    },
+    {
+      "id": "275",
+      "query": "续航里程最远的电动车卖多少钱，是哪年上市的，质保几年？",
+      "predicted_sql": "SELECT 型号, 价格_元, 上市年份, 整车质保年限_年 FROM electric_vehicle ORDER BY 续航里程_km DESC LIMIT 1",
+      "lantancy": "4.674s"
+    },
+    {
+      "id": "276",
+      "query": "峰值功率最大的电动车是哪款，价格多少，电机用的什么品牌，电池是什么类型的？",
+      "predicted_sql": "SELECT 型号, 价格_元, 电机品牌, 电池类型 FROM electric_vehicle ORDER BY CAST(峰值功率_W AS REAL) DESC LIMIT 1",
+      "lantancy": "1.626s"
+    },
+    {
+      "id": "277",
+      "query": "充电时间最短的电动车是哪款？我想知道它的品牌、续航里程、电池类型和价格",
+      "predicted_sql": "SELECT 品牌, 续航里程_km, 电池类型, 价格_元 FROM electric_vehicle ORDER BY CAST(充电时间_h AS REAL) ASC LIMIT 1",
+      "lantancy": "1.621s"
+    },
+    {
+      "id": "278",
+      "query": "储物箱容积最大的电动车是哪款？它的品牌、座椅类型、防水等级和原产地分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 座椅类型, 防水等级, 原产地 FROM electric_vehicle ORDER BY 储物箱容积_L DESC LIMIT 1",
+      "lantancy": "1.824s"
+    },
+    {
+      "id": "279",
+      "query": "整车重量最轻的电动车是哪款？它的车架材质、轮胎类型、减震类型和续航里程分别是多少？",
+      "predicted_sql": "SELECT 型号, 车架材质, 轮胎类型, 减震类型, 续航里程_km FROM electric_vehicle ORDER BY 整车重量_kg ASC LIMIT 1",
+      "lantancy": "1.722s"
+    },
+    {
+      "id": "280",
+      "query": "储物箱容积在10到20升之间、整车重量不超过100公斤并且配备了GPS定位的电动车，帮我查一下品牌、型号、储物箱容积、整车重量和续航里程？",
+      "predicted_sql": "SELECT 品牌, 型号, 储物箱容积_L, 整车重量_kg, 续航里程_km FROM electric_vehicle WHERE 储物箱容积_L BETWEEN 10 AND 20 AND 整车重量_kg <= 100 AND 是否配备GPS定位 = '是'",
+      "lantancy": "2.293s"
+    },
+    {
+      "id": "281",
+      "query": "轴距在1250到1350毫米之间、峰值功率不低于2500瓦而且有现货的电动车，帮我看看品牌、型号、轴距、峰值功率、续航里程和价格？",
+      "predicted_sql": "SELECT 品牌, 型号, 轴距_mm, 峰值功率_W, 续航里程_km, 价格_元 FROM electric_vehicle WHERE 轴距_mm BETWEEN 1250 AND 1350 AND 峰值功率_W >= 2500 AND 是否现货 = '是'",
+      "lantancy": "2.456s"
+    },
+    {
+      "id": "282",
+      "query": "整车重量在50到120公斤之间、爬坡角度不低于20度、支持APP互联的电动车，列出品牌、型号、整车重量、爬坡角度、电机类型和价格？",
+      "predicted_sql": "SELECT 品牌, 型号, 整车重量_kg, 爬坡角度_度, 电机类型, 价格_元 FROM electric_vehicle WHERE 整车重量_kg BETWEEN 50 AND 120 AND 爬坡角度_度 >= 20 AND 是否支持APP互联 = '是'",
+      "lantancy": "3.143s"
+    },
+    {
+      "id": "283",
+      "query": "上市年份在2022到2024年之间、显示屏尺寸不小于5寸、储物箱容积在30升以上的电动车，查一下品牌、型号、上市年份、显示屏尺寸、储物箱容积、续航里程和价格？",
+      "predicted_sql": "SELECT 品牌, 型号, 上市年份, 显示屏尺寸_寸, 储物箱容积_L, 续航里程_km, 价格_元 FROM electric_vehicle WHERE 上市年份 BETWEEN 2022 AND 2024 AND 显示屏尺寸_寸 >= 5.0 AND 储物箱容积_L >= 30.0",
+      "lantancy": "3.519s"
+    },
+    {
+      "id": "284",
+      "query": "电池质保年限在2到5年之间、额定电压不低于60伏、车架材质是铝合金的电动车，帮我查一下品牌、型号、电池质保年限、额定电压、续航里程、最高时速和价格？",
+      "predicted_sql": "SELECT 品牌, 型号, 电池质保年限_年, 额定电压_V, 续航里程_km, 最高时速_km_h, 价格_元 FROM electric_vehicle WHERE 电池质保年限_年 BETWEEN 2 AND 5 AND 额定电压_V >= 60 AND 车架材质 = '铝合金'",
+      "lantancy": "2.842s"
+    },
+    {
+      "id": "285",
+      "query": "充电时间在4到8小时之间、续航里程在60到150公里范围内、座椅高度不超过800毫米的电动车，帮我看看品牌、型号、充电时间、续航里程、座椅高度、电池容量和价格？",
+      "predicted_sql": "SELECT 品牌, 型号, 充电时间_h, 续航里程_km, 座椅高度_mm, 电池容量_Ah, 价格_元 FROM electric_vehicle WHERE CAST(充电时间_h AS REAL) BETWEEN 4 AND 8 AND 续航里程_km BETWEEN 60 AND 150 AND 座椅高度_mm <= 800",
+      "lantancy": "2.887s"
+    },
+    {
+      "id": "286",
+      "query": "峰值功率在1500到3000瓦之间、轴距大于1250毫米、配备GPS定位的电动车有哪些，想看品牌、型号、峰值功率、轴距、最高时速、电机品牌和价格？",
+      "predicted_sql": "SELECT 品牌, 型号, 峰值功率_W, 轴距_mm, 最高时速_km_h, 电机品牌, 价格_元 FROM electric_vehicle WHERE 峰值功率_W BETWEEN 1500 AND 3000 AND 轴距_mm > 1250 AND 是否配备GPS定位 = '是'",
+      "lantancy": "2.566s"
+    },
+    {
+      "id": "287",
+      "query": "帮我找一下2023年以后上市的、整车重量不超过60公斤、支持APP互联和GPS定位、续航里程在70公里以上的电动车，列出品牌、系列、型号、续航里程和价格",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 续航里程_km, 价格_元 FROM electric_vehicle WHERE 上市年份 > 2023 AND 整车重量_kg <= 60 AND 是否支持APP互联 = '是' AND 是否配备GPS定位 = '是' AND 续航里程_km > 70",
+      "lantancy": "2.832s"
+    },
+    {
+      "id": "288",
+      "query": "帮我筛选一下铝合金车架、LCD仪表盘、支持APP互联、有USB充电口、续航里程80公里以上、整车重量不超过35公斤、整车质保至少2年的电动车，显示品牌、系列、型号、续航里程、整车重量和价格",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 续航里程_km, 整车重量_kg, 价格_元 FROM electric_vehicle WHERE 车架材质 = '铝合金车架' AND 仪表盘类型 = 'LCD仪表盘' AND 是否支持APP互联 = '是' AND 是否配备USB充电口 = '是' AND 续航里程_km > 80 AND 整车重量_kg <= 35 AND 整车质保年限_年 >= 2",
+      "lantancy": "2.737s"
+    },
+    {
+      "id": "289",
+      "query": "我想找一款石墨烯锂电池、FOC控制器、防水等级IP67、有NFC感应防盗、支持APP互联、整车质保3年及以上、续航里程100公里以上、价格在4000到8000元之间的电动车，请列出品牌、系列、型号、续航里程、充电时间和价格",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 续航里程_km, 充电时间_h, 价格_元 FROM electric_vehicle WHERE 电池类型 = '石墨烯锂电池' AND 控制器类型 = 'FOC控制器' AND 防水等级 = 'IP67' AND 防盗方式 = 'NFC感应防盗' AND 是否支持APP互联 = '是' AND 整车质保年限_年 >= 3 AND 续航里程_km > 100 AND 价格_元 BETWEEN 4000 AND 8000",
+      "lantancy": "2.073s"
+    },
+    {
+      "id": "290",
+      "query": "我想找一款2024年上市的、铝合金车架、前后都是液压碟刹、带震动报警和遥控锁车防盗、支持以旧换新、整车质保3年以上、续航不低于100公里、最高时速不超过55公里每小时而且有现货的电动车，帮我列出品牌、型号、续航里程、最高时速、电池类型和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 续航里程_km, 最高时速_km_h, 电池类型, 价格_元 FROM electric_vehicle WHERE 上市年份 = 2024 AND 车架材质 = '铝合金' AND 前制动方式 = '液压碟刹' AND 后制动方式 = '液压碟刹' AND 防盗方式 LIKE '%震动报警%' AND 防盗方式 LIKE '%遥控锁车%' AND 是否支持以旧换新 = '是' AND 整车质保年限_年 >= 3 AND 续航里程_km >= 100 AND 最高时速_km_h <= 55 AND 是否现货 = '是'",
+      "lantancy": "7.246s"
+    },
+    {
+      "id": "291",
+      "query": "帮我查一下有没有博世电机、真空防爆胎、配备GPS定位、支持APP互联、爬坡角度不低于20度、额定功率800W以上、价格在3000到10000元之间而且有现货的电动车，我要看品牌、型号、额定功率、续航里程、爬坡角度和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 额定功率_W, 续航里程_km, 爬坡角度_度, 价格_元 FROM electric_vehicle WHERE 电机品牌 = '博世' AND 轮胎类型 = '真空防爆胎' AND 是否配备GPS定位 = '是' AND 是否支持APP互联 = '是' AND 爬坡角度_度 >= 20 AND 额定功率_W > 800 AND 价格_元 BETWEEN 3000 AND 10000 AND 是否现货 = '是'",
+      "lantancy": "4.558s"
+    },
+    {
+      "id": "292",
+      "query": "帮我找找有没有适合游戏玩家用的、支持低延迟模式、蓝牙5.0以上版本的入耳式耳机？",
+      "predicted_sql": "SELECT 品牌, 型号, 蓝牙版本, 低延迟模式, 价格_元 FROM headphones WHERE 耳机类型 = '入耳式' AND 低延迟模式 = '是' AND CAST(蓝牙版本 AS REAL) >= 5.0 AND 适用场景 LIKE '%游戏%'",
+      "lantancy": "9.718s"
+    },
+    {
+      "id": "293",
+      "query": "有哪些支持空间音频、带环境声模式、充电盒续航超过24小时的在售入耳式蓝牙耳机？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 充电盒续航时长_h FROM headphones WHERE 空间音频支持 = '是' AND 环境声模式 = '是' AND 充电盒续航时长_h > 24 AND 产品状态 = '在售' AND 耳机类型 = '入耳式' AND 连接方式 = '蓝牙'",
+      "lantancy": "3.281s"
+    },
+    {
+      "id": "294",
+      "query": "有哪些颈挂式蓝牙耳机支持快充、续航在15小时以上、重量不超过35克，而且防水等级是IP55的？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 耳机续航时长_h, 快充支持, 耳机重量_g, 防水防尘等级 FROM headphones WHERE 耳机类型 = '颈挂式' AND 连接方式 LIKE '%蓝牙%' AND 快充支持 = '是' AND 耳机续航时长_h >= 15 AND 耳机重量_g <= 35 AND 防水防尘等级 = 'IP55'",
+      "lantancy": "3.576s"
+    },
+    {
+      "id": "295",
+      "query": "我想找支持空间音频、有游戏模式、蓝牙5.3版本的入耳式耳机，要求信噪比在95dB以上、耳机重量不超过7克，目前在售的有哪些型号？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 信噪比_dB, 耳机重量_g FROM headphones WHERE 空间音频支持 = '是' AND 游戏模式 = '是' AND 蓝牙版本 = '5.3' AND 耳机类型 = '入耳式' AND 信噪比_dB > 95 AND 耳机重量_g <= 7 AND 产品状态 = '在售'",
+      "lantancy": "2.381s"
+    },
+    {
+      "id": "296",
+      "query": "我想找一款头戴式蓝牙耳机，要求有主动降噪、降噪深度35dB以上、支持aptX编解码、可折叠设计，而且重量控制在300克以内、目前还在售的，有哪些选择？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 降噪深度_dB, 耳机重量_g FROM headphones WHERE 佩戴方式 = '头戴' AND 连接方式 = '蓝牙' AND 主动降噪 = '是' AND 降噪深度_dB > 35 AND 支持编解码格式 LIKE '%aptX%' AND 折叠设计 = '是' AND 耳机重量_g < 300 AND 产品状态 = '在售'",
+      "lantancy": "5.153s"
+    },
+    {
+      "id": "297",
+      "query": "帮我看看有没有2020年以后发布的、支持无线充电、带环境声模式的入耳式蓝牙耳机，要求充电盒续航不低于20小时、支持APP调节均衡器、目前还在售的都有哪些？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 充电盒续航时长_h FROM headphones WHERE 发布年份 > 2020 AND 无线充电支持 = '是' AND 环境声模式 = '是' AND 耳机类型 = '入耳式' AND 连接方式 LIKE '%蓝牙%' AND 充电盒续航时长_h >= 20 AND APP支持 = '是' AND 均衡器调节 = '是' AND 产品状态 = '在售'",
+      "lantancy": "3.854s"
+    },
+    {
+      "id": "298",
+      "query": "支持主动降噪的入耳式耳机里，续航时长超过6小时的都有哪些型号，它们的价格和蓝牙版本分别是多少？",
+      "predicted_sql": "SELECT 型号, 价格_元, 蓝牙版本 FROM headphones WHERE 主动降噪 = '是' AND 耳机类型 = '入耳式' AND CAST(耳机续航时长_h AS REAL) > 6",
+      "lantancy": "3.584s"
+    },
+    {
+      "id": "299",
+      "query": "蓝牙5.3版本的耳机中，有APP支持并且支持空间音频的，它们的品牌、型号、价格和连接方式分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 连接方式 FROM headphones WHERE 蓝牙版本 = '5.3' AND APP支持 = '是' AND 空间音频支持 = '是'",
+      "lantancy": "1.866s"
+    },
+    {
+      "id": "300",
+      "query": "价格在1000到2000元之间的头戴式耳机，它们的品牌、型号和蓝牙版本分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 蓝牙版本 FROM headphones WHERE 价格_元 BETWEEN 1000 AND 2000 AND 佩戴方式 = '头戴式'",
+      "lantancy": "2.201s"
+    },
+    {
+      "id": "301",
+      "query": "价格在500到1500之间的蓝牙入耳式耳机，支持快充的那些，快充时间和充电时长各是多少？",
+      "predicted_sql": "SELECT 快充时间_min, 充电时长_h FROM headphones WHERE 价格_元 BETWEEN 500 AND 1500 AND 耳机类型 = '入耳式' AND 连接方式 = '蓝牙' AND 快充支持 = '是'",
+      "lantancy": "4.027s"
+    },
+    {
+      "id": "302",
+      "query": "支持空间音频的头戴式耳机中，有折叠设计的那些，耳垫材质和头梁材质分别是什么？",
+      "predicted_sql": "SELECT 耳垫材质, 头梁材质 FROM headphones WHERE 空间音频支持 = '是' AND 耳机类型 = '头戴式' AND 折叠设计 = '是'",
+      "lantancy": "2.068s"
+    },
+    {
+      "id": "303",
+      "query": "重量低于10克的蓝牙入耳式耳机里，支持无线充电的那些，它们的品牌、型号、防水等级和支持的编解码格式分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 防水防尘等级, 支持编解码格式 FROM headphones WHERE 耳机重量_g < 10 AND 连接方式 = '蓝牙' AND 耳机类型 = '入耳式' AND 无线充电支持 = '是'",
+      "lantancy": "3.160s"
+    },
+    {
+      "id": "304",
+      "query": "目前在售的主动降噪头戴式耳机中，蓝牙版本是5.0及以上的，它们的品牌、型号、降噪深度和耳机续航时长分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 降噪深度_dB, 耳机续航时长_h FROM headphones WHERE 产品状态 = '在售' AND 主动降噪 = '是' AND 耳机类型 = '头戴式' AND 蓝牙版本 >= '5.0'",
+      "lantancy": "7.189s"
+    },
+    {
+      "id": "305",
+      "query": "适合游戏玩家用的、有低延迟模式的耳机，它们各自的驱动单元类型、驱动单元直径和频响范围是怎样的？",
+      "predicted_sql": "SELECT 驱动单元类型, 驱动单元直径_mm, 频响范围_Hz FROM headphones WHERE 适用人群 = '游戏玩家' AND 低延迟模式 = '是'",
+      "lantancy": "1.363s"
+    },
+    {
+      "id": "306",
+      "query": "2024年发布的、支持多点连接（连接数量大于1）的蓝牙耳机，它们的品牌、型号、蓝牙版本和支持的编解码格式分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 蓝牙版本, 支持编解码格式 FROM headphones WHERE 发布年份 = 2024 AND 多点连接数量 > 1 AND 连接方式 LIKE '%蓝牙%'",
+      "lantancy": "2.775s"
+    },
+    {
+      "id": "307",
+      "query": "漫步者Halley Ultra这款耳机的配置和参数都有哪些？",
+      "predicted_sql": "SELECT * FROM headphones WHERE 品牌 = '漫步者' AND 型号 = 'Halley Ultra'",
+      "lantancy": "1.605s"
+    },
+    {
+      "id": "308",
+      "query": "帮我看看铁三角ATH-GL5 Limited这款耳机怎么样，把所有参数都列出来",
+      "predicted_sql": "SELECT * FROM headphones WHERE 型号 = 'ATH-GL5 Limited'",
+      "lantancy": "1.679s"
+    },
+    {
+      "id": "309",
+      "query": "JBL Tour 800NC的完整规格信息能给我看一下吗",
+      "predicted_sql": "SELECT * FROM headphones WHERE 型号 = 'Tour 800NC'",
+      "lantancy": "1.666s"
+    },
+    {
+      "id": "310",
+      "query": "帮我查一下Bose Sport Headphones这款耳机的全部信息，我想详细了解下它的配置",
+      "predicted_sql": "SELECT * FROM headphones WHERE 品牌 = 'Bose' AND 型号 = 'Sport Headphones'",
+      "lantancy": "1.715s"
+    },
+    {
+      "id": "311",
+      "query": "铁三角ATH-LS100BT这款蓝牙耳机怎么样，给我看看它的所有规格参数吧",
+      "predicted_sql": "SELECT * FROM headphones WHERE 品牌 = '铁三角' AND 型号 = 'ATH-LS100BT'",
+      "lantancy": "1.792s"
+    },
+    {
+      "id": "312",
+      "query": "森海塞尔GSP 301这款游戏耳机的详细配置是怎样的，能帮我查查吗",
+      "predicted_sql": "SELECT * FROM headphones WHERE 型号 = 'GSP 301'",
+      "lantancy": "2.081s"
+    },
+    {
+      "id": "313",
+      "query": "森海塞尔Momentum 3 Wireless的蓝牙版本是多少？",
+      "predicted_sql": "SELECT 蓝牙版本 FROM headphones WHERE 品牌='森海塞尔' AND 型号='Momentum 3 Wireless'",
+      "lantancy": "1.921s"
+    },
+    {
+      "id": "314",
+      "query": "铁三角ATH-SQ505的耳垫材质是什么材料的？",
+      "predicted_sql": "SELECT 耳垫材质 FROM headphones WHERE 品牌='铁三角' AND 型号='ATH-SQ505'",
+      "lantancy": "1.686s"
+    },
+    {
+      "id": "315",
+      "query": "Sony H5 Sport支持的编解码格式有哪些？",
+      "predicted_sql": "SELECT 支持编解码格式 FROM headphones WHERE 品牌='Sony' AND 型号='H5 Sport'",
+      "lantancy": "2.112s"
+    },
+    {
+      "id": "316",
+      "query": "N90Q这款耳机的电池容量有多大？",
+      "predicted_sql": "SELECT 电池容量_mAh FROM headphones WHERE 型号 = 'N90Q'",
+      "lantancy": "2.102s"
+    },
+    {
+      "id": "317",
+      "query": "Momentum 3 Wireless支持哪些编解码格式？",
+      "predicted_sql": "SELECT 支持编解码格式 FROM headphones WHERE 型号 = 'Momentum 3 Wireless'",
+      "lantancy": "1.558s"
+    },
+    {
+      "id": "318",
+      "query": "Thor Pro的充电需要多长时间？",
+      "predicted_sql": "SELECT 电池容量Wh FROM computer_join_main WHERE 型号名称 LIKE '%Thor Pro%'",
+      "lantancy": "13.171s"
+    },
+    {
+      "id": "319",
+      "query": "Buds Z3 Pro的降噪深度能达到多少分贝？",
+      "predicted_sql": "SELECT 降噪深度_dB FROM headphones WHERE 型号 = 'Buds Z3 Pro'",
+      "lantancy": "1.720s"
+    },
+    {
+      "id": "320",
+      "query": "想了解一下Jabra Elite 85t这款耳机，它的耳机类型、麦克风数量、支持的编解码格式、是否支持无线充电以及保修期是多少？",
+      "predicted_sql": "SELECT 耳机类型, 麦克风数量, 支持编解码格式, 无线充电支持, 保修期_月 FROM headphones WHERE 型号 = 'Elite 85t'",
+      "lantancy": "2.582s"
+    },
+    {
+      "id": "321",
+      "query": "森海塞尔GSP 671的连接方式、声场类型、麦克风类型、耳机续航时长和耳机重量分别是怎样的？",
+      "predicted_sql": "SELECT 连接方式, 声场类型, 麦克风类型, 耳机续航时长_h, 耳机重量_g FROM headphones WHERE 品牌='森海塞尔' AND 型号='GSP 671'",
+      "lantancy": "1.971s"
+    },
+    {
+      "id": "322",
+      "query": "Beats Powerbeats 4这款耳机的驱动单元直径、充电接口类型、快充时间、防水防尘等级、适用场景和耳机续航时长分别是多少？",
+      "predicted_sql": "SELECT 驱动单元直径_mm, 充电接口类型, 快充时间_min, 防水防尘等级, 适用场景, 耳机续航时长_h FROM headphones WHERE 型号 = 'Powerbeats 4'",
+      "lantancy": "2.418s"
+    },
+    {
+      "id": "323",
+      "query": "帮我查一下Bose ProFlight ANR Plus的麦克风数量、麦克风类型、麦克风频响范围、麦克风灵敏度以及通话降噪情况？",
+      "predicted_sql": "SELECT 麦克风数量, 麦克风类型, 麦克风频响范围_Hz, 麦克风灵敏度_dBV, 通话降噪 FROM headphones WHERE 型号 = 'ProFlight ANR Plus'",
+      "lantancy": "2.223s"
+    },
+    {
+      "id": "324",
+      "query": "森海塞尔ACCENTUM Lite的蓝牙版本、支持编解码格式、多点连接数量、耳机续航时长和充电时长分别是多少？",
+      "predicted_sql": "SELECT 蓝牙版本, 支持编解码格式, 多点连接数量, 耳机续航时长_h, 充电时长_h FROM headphones WHERE 品牌 = '森海塞尔' AND 型号 = 'ACCENTUM Lite'",
+      "lantancy": "2.275s"
+    },
+    {
+      "id": "325",
+      "query": "我想对比一下JBL Tune 710BT、小米骨传导Sport和Beats Flex Active这三款耳机，看看它们的价格、耳机类型、佩戴方式、耳机续航时长和防水防尘等级分别是怎样的",
+      "predicted_sql": "SELECT 价格_元, 耳机类型, 佩戴方式, 耳机续航时长_h, 防水防尘等级 FROM headphones WHERE 型号 IN ('Tune 710BT', '骨传导Sport', 'Flex Active')",
+      "lantancy": "5.767s"
+    },
+    {
+      "id": "326",
+      "query": "Beats Studio ANC、Jabra Coach 100和一加Bullets Wireless 2 Lite这三款耳机在电池容量、耳机续航时长、无线充电支持、耳机重量和连接方式上各有什么不同",
+      "predicted_sql": "SELECT 型号, 品牌, 电池容量_mAh, 耳机续航时长_h, 无线充电支持, 耳机重量_g, 连接方式 FROM headphones WHERE 型号 IN ('Studio ANC', 'Coach 100', 'Bullets Wireless 2 Lite')",
+      "lantancy": "2.564s"
+    },
+    {
+      "id": "327",
+      "query": "帮我横向对比一下Sony MDR-7590、AKG Y500和Beats X Wireless，我想看看它们的价格、连接方式、蓝牙版本、线缆材质、充电接口类型和保修期",
+      "predicted_sql": "SELECT 型号, 品牌, 价格_元, 连接方式, 蓝牙版本, 线缆材质, 充电接口类型, 保修期_月 FROM headphones WHERE 型号 IN ('MDR-7590', 'Y500', 'Beats X Wireless')",
+      "lantancy": "2.300s"
+    },
+    {
+      "id": "328",
+      "query": "想对比一下森海塞尔ADAPT 761、Jabra Drive Max和Beats Fit Pro Wireless，主要关注价格、主动降噪、降噪深度、蓝牙版本、多点连接数量和耳机续航时长这几项",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 主动降噪, 降噪深度_dB, 蓝牙版本, 多点连接数量, 耳机续航时长_h FROM headphones WHERE 型号 IN ('ADAPT 761', 'Drive Max', 'Fit Pro Wireless')",
+      "lantancy": "4.758s"
+    },
+    {
+      "id": "329",
+      "query": "森海塞尔Momentum 3 Wireless和Beats Solo Pro Wireless在主动降噪、降噪深度、蓝牙版本、支持编解码格式、耳机续航时长这几项上有什么区别？",
+      "predicted_sql": "SELECT 型号, 主动降噪, 降噪深度_dB, 蓝牙版本, 支持编解码格式, 耳机续航时长_h FROM headphones WHERE 型号 IN ('Momentum 3 Wireless', 'Solo Pro Wireless')",
+      "lantancy": "2.984s"
+    },
+    {
+      "id": "330",
+      "query": "有哪些耳机的耳垫材质是蛋白皮的？帮我看看品牌、型号和佩戴方式",
+      "predicted_sql": "SELECT 品牌, 型号, 佩戴方式 FROM headphones WHERE 耳垫材质 = '蛋白皮'",
+      "lantancy": "2.603s"
+    },
+    {
+      "id": "331",
+      "query": "头梁材质是铝合金的耳机有哪些？列出品牌、型号和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元 FROM headphones WHERE 头梁材质 = '铝合金'",
+      "lantancy": "2.594s"
+    },
+    {
+      "id": "332",
+      "query": "耳垫材质是记忆海绵的耳机有哪些？告诉我品牌、型号和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元 FROM headphones WHERE 耳垫材质 = '记忆海绵'",
+      "lantancy": "1.970s"
+    },
+    {
+      "id": "333",
+      "query": "哪些耳机支持无线充电？我想看看它们的品牌、型号、价格和续航时长",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 耳机续航时长_h FROM headphones WHERE 无线充电支持 = '是'",
+      "lantancy": "2.187s"
+    },
+    {
+      "id": "334",
+      "query": "有哪些耳机支持空间音频？给我看看品牌、型号和连接方式",
+      "predicted_sql": "SELECT 品牌, 型号, 连接方式 FROM headphones WHERE 空间音频支持 = '是'",
+      "lantancy": "1.969s"
+    },
+    {
+      "id": "335",
+      "query": "哪些耳机的阻抗是64Ω？列出品牌、型号和适用场景",
+      "predicted_sql": "SELECT 品牌, 型号, 适用场景 FROM headphones WHERE 阻抗_Ω = 64",
+      "lantancy": "1.633s"
+    },
+    {
+      "id": "336",
+      "query": "价格在1000元以下、支持触控操作的入耳式耳机，它们的品牌、型号、蓝牙版本和防水防尘等级分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 蓝牙版本, 防水防尘等级 FROM headphones WHERE 价格_元 < 1000 AND 触控操作 = '是' AND 耳机类型 = '入耳式'",
+      "lantancy": "2.181s"
+    },
+    {
+      "id": "337",
+      "query": "2020年之后发布的、支持多点连接（连接数量大于1）的颈挂式蓝牙耳机，它们的品牌、型号、蓝牙版本、耳机续航时长和快充支持情况是怎样的？",
+      "predicted_sql": "SELECT 品牌, 型号, 蓝牙版本, 耳机续航时长_h, 快充支持 FROM headphones WHERE 发布年份 > 2020 AND 多点连接数量 > 1 AND 耳机类型 = '颈挂式' AND 连接方式 = '蓝牙'",
+      "lantancy": "3.879s"
+    },
+    {
+      "id": "338",
+      "query": "有游戏模式并且支持低延迟模式的入耳式耳机，它们的品牌、型号、蓝牙版本、连接方式、延迟模式和防水防尘等级分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 蓝牙版本, 连接方式, 低延迟模式 AS 延迟模式, 防水防尘等级 FROM headphones WHERE 游戏模式 = '是' AND 低延迟模式 = '是' AND 耳机类型 = '入耳式'",
+      "lantancy": "3.002s"
+    },
+    {
+      "id": "339",
+      "query": "蓝牙5.3版本、支持LDAC编解码并且有主动降噪的耳机，它们的品牌、型号、价格、降噪深度、耳机续航时长和充电接口类型分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 降噪深度_dB, 耳机续航时长_h, 充电接口类型 FROM headphones WHERE 蓝牙版本 = '5.3' AND 支持编解码格式 LIKE '%LDAC%' AND 主动降噪 = '是'",
+      "lantancy": "2.174s"
+    },
+    {
+      "id": "340",
+      "query": "重量不超过5克、带有无线充电功能的入耳式耳机，它们的品牌、型号、电池容量、充电盒重量和防水防尘等级分别是什么？",
+      "predicted_sql": "SELECT 品牌, 型号, 电池容量_mAh, 充电盒重量_g, 防水防尘等级 FROM headphones WHERE 耳机重量_g <= 5 AND 无线充电支持 = '是' AND 耳机类型 = '入耳式'",
+      "lantancy": "3.855s"
+    },
+    {
+      "id": "341",
+      "query": "2023年发布的头戴式耳机里，哪些支持空间音频？想了解它们的品牌、型号、价格、驱动单元直径和耳垫材质。",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 驱动单元直径_mm, 耳垫材质 FROM headphones WHERE 发布年份 = 2023 AND 耳机类型 = '头戴式' AND 空间音频支持 = '是'",
+      "lantancy": "2.738s"
+    },
+    {
+      "id": "342",
+      "query": "支持多点连接2台设备以上、有环境声模式的蓝牙耳机，它们的品牌、型号、主动降噪、降噪深度、耳机续航时长和蓝牙版本是怎样的？",
+      "predicted_sql": "SELECT 品牌, 型号, 主动降噪, 降噪深度_dB, 耳机续航时长_h, 蓝牙版本 FROM headphones WHERE 多点连接数量 > 2 AND 环境声模式 = '是' AND 连接方式 LIKE '%蓝牙%'",
+      "lantancy": "2.355s"
+    },
+    {
+      "id": "343",
+      "query": "价格在1000到2000元之间、有通话降噪功能的蓝牙5.0及以上版本耳机，它们的品牌、型号、耳机类型、驱动单元类型、耳机续航时长和主动降噪情况是怎样的？",
+      "predicted_sql": "SELECT 品牌, 型号, 耳机类型, 驱动单元类型, 耳机续航时长_h, 主动降噪 FROM headphones WHERE 价格_元 BETWEEN 1000 AND 2000 AND 通话降噪 = '是' AND CAST(蓝牙版本 AS DECIMAL(3,1)) >= 5.0",
+      "lantancy": "5.187s"
+    },
+    {
+      "id": "344",
+      "query": "哪些头戴式耳机的降噪深度最强？列出降噪最深的8款，显示品牌、型号和降噪深度",
+      "predicted_sql": "SELECT 品牌, 型号, 降噪深度_dB FROM headphones WHERE 耳机类型 = '头戴式' AND 降噪深度_dB IS NOT NULL ORDER BY CAST(降噪深度_dB AS REAL) DESC LIMIT 8",
+      "lantancy": "2.460s"
+    },
+    {
+      "id": "345",
+      "query": "电池容量最大的6款蓝牙耳机是哪些？列出品牌、型号、电池容量和续航时长",
+      "predicted_sql": "SELECT 品牌, 型号, 电池容量_mAh, 耳机续航时长_h FROM headphones WHERE 连接方式 = '蓝牙' ORDER BY 电池容量_mAh DESC LIMIT 6",
+      "lantancy": "2.538s"
+    },
+    {
+      "id": "346",
+      "query": "支持多点连接2台设备的蓝牙耳机中，续航时间最长的前6款是哪些？请列出品牌、型号、耳机续航时长和蓝牙版本",
+      "predicted_sql": "SELECT 品牌, 型号, 耳机续航时长_h, 蓝牙版本 FROM headphones WHERE 多点连接数量 = 2 AND 连接方式 LIKE '%蓝牙%' ORDER BY 耳机续航时长_h DESC LIMIT 6",
+      "lantancy": "2.956s"
+    },
+    {
+      "id": "347",
+      "query": "有主动降噪功能的入耳式耳机里，哪5款降噪深度最深？显示品牌、型号、降噪深度、价格和主动降噪",
+      "predicted_sql": "SELECT 品牌, 型号, 降噪深度_dB, 价格_元, 主动降噪 FROM headphones WHERE 耳机类型 = '入耳式' AND 主动降噪 = '是' AND 降噪深度_dB > 0 ORDER BY 降噪深度_dB DESC LIMIT 5",
+      "lantancy": "3.041s"
+    },
+    {
+      "id": "348",
+      "query": "2020年以后发布的支持APP的耳机中，哪8款电池容量最大？请列出品牌、型号、电池容量、耳机续航时长和发布年份",
+      "predicted_sql": "SELECT 品牌, 型号, 电池容量_mAh, 耳机续航时长_h, 发布年份 FROM headphones WHERE 发布年份 > 2020 AND APP支持 = '是' ORDER BY 电池容量_mAh DESC LIMIT 8",
+      "lantancy": "3.840s"
+    },
+    {
+      "id": "349",
+      "query": "灵敏度最高的7款动圈耳机有哪些？请给出品牌、型号、灵敏度、阻抗和驱动单元直径",
+      "predicted_sql": "SELECT 品牌, 型号, 灵敏度_dBSPL, 阻抗_Ω, 驱动单元直径_mm FROM headphones WHERE 驱动单元类型 = '动圈' ORDER BY 灵敏度_dBSPL DESC LIMIT 7",
+      "lantancy": "2.804s"
+    },
+    {
+      "id": "350",
+      "query": "价格最贵的头戴式耳机是哪个品牌的什么型号，发布于哪一年，阻抗和灵敏度各是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 发布年份, 阻抗_Ω, 灵敏度_dBSPL FROM headphones WHERE 耳机类型 = '头戴式' AND 价格_元 = (SELECT MAX(价格_元) FROM headphones WHERE 耳机类型 = '头戴式')",
+      "lantancy": "2.882s"
+    },
+    {
+      "id": "351",
+      "query": "驱动单元直径最小的头戴式有线耳机是哪个？我想知道它的品牌、型号、驱动单元直径和阻抗",
+      "predicted_sql": "SELECT 品牌, 型号, 驱动单元直径_mm, 阻抗_Ω FROM headphones WHERE 耳机类型 = '头戴式' AND 连接方式 = '有线' ORDER BY 驱动单元直径_mm ASC LIMIT 1",
+      "lantancy": "2.936s"
+    },
+    {
+      "id": "352",
+      "query": "续航时间最长的入耳式蓝牙耳机是哪款？我想了解它的品牌、型号、耳机续航时长和充电盒续航时长",
+      "predicted_sql": "SELECT 品牌, 型号, 耳机续航时长_h, 充电盒续航时长_h FROM headphones WHERE 佩戴方式 = '入耳式' AND 连接方式 LIKE '%蓝牙%' ORDER BY CAST(耳机续航时长_h AS REAL) DESC LIMIT 1",
+      "lantancy": "2.902s"
+    },
+    {
+      "id": "353",
+      "query": "2020年到2023年之间发布的、续航时长超过30小时的头戴式蓝牙耳机有哪些？给我看看品牌、型号、价格和续航时长",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 耳机续航时长_h FROM headphones WHERE 发布年份 BETWEEN 2020 AND 2023 AND 耳机续航时长_h > 30 AND 耳机类型 = '头戴式' AND 连接方式 LIKE '%蓝牙%'",
+      "lantancy": "2.221s"
+    },
+    {
+      "id": "354",
+      "query": "蓝牙版本在5.0及以上、无线传输距离在10到30米之间并且支持主动降噪的耳机有哪些？请列出品牌、型号、蓝牙版本、无线传输距离和降噪深度",
+      "predicted_sql": "SELECT 品牌, 型号, 蓝牙版本, 无线传输距离_m, 降噪深度_dB FROM headphones WHERE 蓝牙版本 >= '5.0' AND 无线传输距离_m BETWEEN 10 AND 30 AND 主动降噪 = '是'",
+      "lantancy": "3.722s"
+    },
+    {
+      "id": "355",
+      "query": "有没有驱动单元直径在40到53毫米之间、信噪比75到100之间的头戴式耳机？我想看看它们的品牌、型号、驱动单元直径、信噪比、阻抗和连接方式",
+      "predicted_sql": "SELECT 品牌, 型号, 驱动单元直径_mm, 信噪比_dB, 阻抗_Ω, 连接方式 FROM headphones WHERE 驱动单元直径_mm BETWEEN 40 AND 53 AND 信噪比_dB BETWEEN 75 AND 100 AND 耳机类型 = '头戴式'",
+      "lantancy": "4.647s"
+    },
+    {
+      "id": "356",
+      "query": "想找充电时长在1到2小时之间、充电盒重量30到50克、并且支持无线充电的入耳式耳机，帮我列出品牌、型号、充电时长、充电盒重量、无线充电支持和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 充电时长_h, 充电盒重量_g, 无线充电支持, 价格_元 FROM headphones WHERE 充电时长_h BETWEEN 1 AND 2 AND 充电盒重量_g BETWEEN 30 AND 50 AND 无线充电支持 = '是' AND 耳机类型 = '入耳式'",
+      "lantancy": "2.841s"
+    },
+    {
+      "id": "357",
+      "query": "帮我找一下灵敏度在100到107之间、阻抗16到40欧姆、降噪深度25dB以上的在售耳机，显示品牌、型号、灵敏度、阻抗、降噪深度、价格和耳机类型",
+      "predicted_sql": "SELECT 品牌, 型号, 灵敏度_dBSPL, 阻抗_Ω, 降噪深度_dB, 价格_元, 耳机类型 FROM headphones WHERE 灵敏度_dBSPL BETWEEN 100 AND 107 AND 阻抗_Ω BETWEEN 16 AND 40 AND 降噪深度_dB > 25 AND 产品状态 = '在售'",
+      "lantancy": "2.885s"
+    },
+    {
+      "id": "358",
+      "query": "充电盒重量在30到50克之间、快充时间不超过15分钟、充电盒续航时长在20到35小时的入耳式耳机有哪些？请列出品牌、型号、充电盒重量、快充时间、充电盒续航时长、防水防尘等级和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 充电盒重量_g, 快充时间_min, 充电盒续航时长_h, 防水防尘等级, 价格_元 FROM headphones WHERE 充电盒重量_g BETWEEN 30 AND 50 AND CAST(快充时间_min AS REAL) <= 15 AND 充电盒续航时长_h BETWEEN 20 AND 35 AND 耳机类型 = '入耳式'",
+      "lantancy": "2.883s"
+    },
+    {
+      "id": "359",
+      "query": "总谐波失真率在0.03%到0.1%之间、最大输入功率50毫瓦以上、驱动单元直径40毫米及以上的头戴式耳机都有哪些？我想看品牌、型号、总谐波失真率、最大输入功率、驱动单元直径、频响范围和价格",
+      "predicted_sql": "SELECT `品牌`, `型号`, `总谐波失真率_%`, `最大输入功率_mW`, `驱动单元直径_mm`, `频响范围_Hz`, `价格_元` FROM `headphones` WHERE CAST(`总谐波失真率_%` AS REAL) BETWEEN 0.03 AND 0.1 AND CAST(`最大输入功率_mW` AS REAL) > 50 AND CAST(`驱动单元直径_mm` AS REAL) >= 40 AND `耳机类型` = '头戴式'",
+      "lantancy": "14.544s"
+    },
+    {
+      "id": "360",
+      "query": "灵敏度在100到110之间、阻抗16到32欧姆、无线传输距离10米以上的支持主动降噪的耳机有哪些？请给出品牌、型号、灵敏度、阻抗、无线传输距离、降噪深度和耳机续航时长",
+      "predicted_sql": "SELECT 品牌, 型号, 灵敏度_dBSPL, 阻抗_Ω, 无线传输距离_m, 降噪深度_dB, 耳机续航时长_h FROM headphones WHERE CAST(灵敏度_dBSPL AS REAL) BETWEEN 100 AND 110 AND CAST(阻抗_Ω AS REAL) BETWEEN 16 AND 32 AND CAST(无线传输距离_m AS REAL) > 10 AND 主动降噪 = '是'",
+      "lantancy": "4.031s"
+    },
+    {
+      "id": "361",
+      "query": "2020年到2022年之间发布的、价格在200到1500元、耳机续航时长在8小时以上的蓝牙耳机有哪些？请列出品牌、型号、发布年份、价格、耳机续航时长、蓝牙版本和主动降噪",
+      "predicted_sql": "SELECT 品牌, 型号, 发布年份, 价格_元, 耳机续航时长_h, 蓝牙版本, 主动降噪 FROM headphones WHERE 发布年份 BETWEEN 2020 AND 2022 AND 价格_元 BETWEEN 200 AND 1500 AND 耳机续航时长_h > 8 AND 连接方式 LIKE '%蓝牙%'",
+      "lantancy": "3.466s"
+    },
+    {
+      "id": "362",
+      "query": "帮我找一下2020年之后发布的、支持无线充电、有环境声模式的头戴式耳机都有哪些，要看品牌型号和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元 FROM headphones WHERE 发布年份 > 2020 AND 无线充电支持 = '是' AND 环境声模式 = '是' AND 耳机类型 = '头戴式'",
+      "lantancy": "9.114s"
+    },
+    {
+      "id": "363",
+      "query": "想找续航8小时以上、重量不超过6克、有通话降噪功能、支持APP的蓝牙入耳式耳机，列出品牌型号价格和续航时长",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 耳机续航时长_h FROM headphones WHERE 耳机类型 = '入耳式' AND 连接方式 = '蓝牙' AND 耳机续航时长_h > 8 AND 耳机重量_g <= 6 AND 通话降噪 = '是' AND APP支持 = '是'",
+      "lantancy": "3.230s"
+    },
+    {
+      "id": "364",
+      "query": "帮我筛选一下支持LDAC编解码、有Hi-Res认证、降噪深度在30dB以上、并且充电盒续航超过20小时的耳机，我要看品牌、型号、价格和降噪深度",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 降噪深度_dB FROM headphones WHERE 支持编解码格式 LIKE '%LDAC%' AND Hi_Res认证 = '是' AND 降噪深度_dB > 30 AND 充电盒续航时长_h > 20",
+      "lantancy": "2.024s"
+    },
+    {
+      "id": "365",
+      "query": "有没有支持LDAC编解码、主动降噪深度在30dB以上、耳机续航不低于20小时、可以折叠、并且有APP支持的头戴式耳机？列出品牌、型号、价格、降噪深度和续航时长",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 降噪深度_dB, 耳机续航时长_h FROM headphones WHERE 支持编解码格式 LIKE '%LDAC%' AND 主动降噪 = '是' AND 降噪深度_dB > 30 AND 耳机续航时长_h >= 20 AND 折叠设计 = '是' AND APP支持 = '是' AND 耳机类型 = '头戴式'",
+      "lantancy": "2.453s"
+    },
+    {
+      "id": "366",
+      "query": "我想找适合商务人士用的、支持多点连接至少2个设备、耳机续航超过30小时、有通话降噪、麦克风数量不少于6个的在售蓝牙耳机，帮我列出品牌、型号、价格、耳机续航和麦克风数量",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 耳机续航时长_h, 麦克风数量 FROM headphones WHERE 适用人群 = '商务人士' AND 多点连接数量 >= 2 AND 耳机续航时长_h > 30 AND 通话降噪 = '是' AND 麦克风数量 >= 6 AND 产品状态 = '在售' AND 连接方式 LIKE '%蓝牙%'",
+      "lantancy": "2.050s"
+    },
+    {
+      "id": "367",
+      "query": "我想找重量不超过10克、充电盒续航至少20小时、支持无线充电、有触控操作、蓝牙版本5.2及以上、支持LDAC编解码的在售入耳式蓝牙耳机，列出品牌、型号、价格、耳机续航和充电盒续航",
+      "predicted_sql": "SELECT 品牌, 型号, 价格_元, 耳机续航时长_h, 充电盒续航时长_h FROM headphones WHERE 耳机重量_g <= 10 AND 充电盒续航时长_h >= 20 AND 无线充电支持 = '是' AND 触控操作 = '是' AND CAST(蓝牙版本 AS REAL) >= 5.2 AND 支持编解码格式 LIKE '%LDAC%' AND 产品状态 = '在售' AND 耳机类型 = '入耳式' AND 连接方式 = '蓝牙'",
+      "lantancy": "6.373s"
+    },
+    {
+      "id": "368",
+      "query": "有哪些支持触控屏且重量不超过1.5公斤的笔记本电脑？帮我列出型号、品牌和价格",
+      "predicted_sql": "SELECT m.型号名称 AS 型号, m.品牌名称 AS 品牌, m.官方指导价 AS 价格 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.屏幕是否触控 = '是' AND m.机身重量kg <= 1.5",
+      "lantancy": "14.857s"
+    },
+    {
+      "id": "369",
+      "query": "帮我找一下Intel处理器、屏幕刷新率120Hz以上、带独立显卡的笔记本，显示型号、系列、独立显卡型号和价格",
+      "predicted_sql": "SELECT m.型号名称, m.系列名称, c.独显型号, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.处理器品牌 = 'Intel' AND m.屏幕刷新率Hz >= 120 AND c.独显型号 IS NOT NULL AND c.独显型号 != ''",
+      "lantancy": "7.068s"
+    },
+    {
+      "id": "370",
+      "query": "想买一台OLED屏幕、电池容量在70Wh以上、支持快充的轻薄本，有什么推荐的吗？列出品牌、型号、电池容量和续航时间",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 电池容量Wh, NULL AS 续航时间 FROM computer_join_main WHERE 屏幕面板类型 = 'OLED' AND 电池容量Wh >= 70 AND 电源适配器功率W >= 65 AND 产品定位 = '轻薄本'",
+      "lantancy": "17.813s"
+    },
+    {
+      "id": "371",
+      "query": "我想找一台机身材质是镁铝合金、支持军规认证、屏幕亮度不低于500nits的笔记本，列出品牌、型号、整机重量和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.机身重量kg, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE c.机身材质 = '镁铝合金' AND m.产品定位 LIKE '%军规%' AND c.屏幕亮度nit >= 500",
+      "lantancy": "14.280s"
+    },
+    {
+      "id": "372",
+      "query": "帮我找一下32GB内存、有雷电接口、屏幕分辨率是2560×1600的笔记本电脑，列出品牌、型号、系列和价格",
+      "predicted_sql": "SELECT m.`品牌名称`, m.`型号名称`, m.`系列名称`, MIN(p.`日常销售价`) AS `价格` FROM `computer_join_main` m JOIN `computer_join_config` c ON m.`SKU_ID` = c.`SKU_ID` JOIN `computer_join_price` p ON m.`SKU_ID` = p.`SKU_ID` WHERE c.`内存总容量GB` = 32 AND m.`雷电接口数量` > 0 AND m.`屏幕分辨率` = '2560×1600' GROUP BY m.`品牌名称`, m.`型号名称`, m.`系列名称`",
+      "lantancy": "13.843s"
+    },
+    {
+      "id": "373",
+      "query": "有没有DDR5内存、硬盘容量1TB、支持硬盘扩展的游戏本？把品牌、型号、处理器型号、独立显卡型号和价格列出来",
+      "predicted_sql": "SELECT m.品牌名称 AS 品牌, m.型号名称 AS 型号, m.处理器型号, m.显卡型号 AS 独立显卡型号, m.官方指导价 AS 价格 FROM computer_join_main m WHERE m.内存类型 = 'DDR5' AND m.标配硬盘容量GB >= 1000 AND m.扩展硬盘槽数量 > 0 AND m.产品定位 = '游戏本' AND m.显卡类型 = '独立显卡'",
+      "lantancy": "15.105s"
+    },
+    {
+      "id": "374",
+      "query": "帮我找一下处理器核心数至少8核、屏幕刷新率144Hz以上、整机重量不超过2.5kg的笔记本，列出品牌、型号、处理器型号、独立显卡型号和屏幕刷新率",
+      "predicted_sql": "SELECT main.品牌名称 AS 品牌, main.型号名称 AS 型号, main.处理器型号, main.显卡型号 AS 独立显卡型号, main.屏幕刷新率Hz AS 屏幕刷新率 FROM computer_join_main main JOIN computer_join_config cfg ON main.SKU_ID = cfg.SKU_ID WHERE cfg.CPU核心数 >= 8 AND main.屏幕刷新率Hz >= 144 AND main.机身重量kg <= 2.5",
+      "lantancy": "5.308s"
+    },
+    {
+      "id": "375",
+      "query": "哪些笔记本是铝合金机身、支持杜比音效、有背光键盘而且机身厚度不超过16mm的？给我看看品牌、型号、整机重量和价格",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 机身重量kg, 官方指导价 FROM computer_join_main WHERE 外壳材质 LIKE '%铝合金%' AND 产品标题 LIKE '%杜比%' AND 背光键盘标识 = '是' AND 机身厚度mm <= 16",
+      "lantancy": "10.857s"
+    },
+    {
+      "id": "376",
+      "query": "我想找Intel处理器、OLED屏幕、支持快充、并且有指纹识别的轻薄本，重量要在1.5kg以内，帮我列出品牌、型号、屏幕尺寸、续航时间和价格",
+      "predicted_sql": "SELECT m.品牌名称 AS 品牌, m.型号名称 AS 型号, m.屏幕尺寸英寸 AS 屏幕尺寸, m.电池容量Wh AS 续航时间, p.日常销售价 AS 价格 FROM computer_join_main m JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.处理器品牌 = 'Intel' AND m.屏幕面板类型 = 'OLED' AND m.指纹识别标识 = '是' AND m.机身重量kg <= 1.5",
+      "lantancy": "12.435s"
+    },
+    {
+      "id": "377",
+      "query": "帮我看看有没有雷电接口至少2个、屏幕亮度500nits以上、支持红外人脸识别的笔记本，列出品牌、型号、屏幕面板类型、处理器型号和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.屏幕面板类型, m.处理器型号, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.雷电接口数量 >= 2 AND c.屏幕亮度nit >= 500 AND c.红外摄像头标识 = '是'",
+      "lantancy": "3.523s"
+    },
+    {
+      "id": "378",
+      "query": "有哪些笔记本是双风扇散热、内存32GB、支持硬盘扩展而且有SD卡槽的？我想看品牌、型号、独立显卡型号、硬盘容量和价格",
+      "predicted_sql": "SELECT m.`品牌名称`, m.`型号名称`, m.`显卡型号`, m.`标配硬盘容量GB`, p.`日常销售价` FROM `computer_join_main` m JOIN `computer_join_config` c ON m.`SKU_ID` = c.`SKU_ID` JOIN `computer_join_price` p ON m.`SKU_ID` = p.`SKU_ID` WHERE c.`散热风扇数量` = 2 AND c.`内存总容量GB` = 32 AND m.`扩展硬盘槽数量` > 0 AND m.`显卡类型` = '独立显卡'",
+      "lantancy": "15.656s"
+    },
+    {
+      "id": "379",
+      "query": "我需要一台处理器核心数至少12核、屏幕刷新率120Hz以上、有HDMI接口、价格在两万以内的游戏本，帮我列出品牌、型号、独立显卡型号、屏幕刷新率和整机重量",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.独显型号, m.屏幕刷新率Hz, m.机身重量kg FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE c.CPU核心数 >= 12 AND m.屏幕刷新率Hz > 120 AND m.HDMI接口数量 > 0 AND p.日常销售价 < 20000",
+      "lantancy": "7.398s"
+    },
+    {
+      "id": "380",
+      "query": "想找一台Windows 11系统、触控屏、续航时间超过12小时、并且支持5G网络的笔记本，帮我看看有哪些，列出品牌、型号、屏幕尺寸、电池容量和价格",
+      "predicted_sql": "SELECT DISTINCT m.品牌名称, m.型号名称, m.屏幕尺寸英寸, m.电池容量Wh, p.官方指导价 FROM computer_join_main m LEFT JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.操作系统 LIKE '%Windows 11%' AND m.触控类型 = '触控' AND CAST(m.电池容量Wh AS REAL) > 12",
+      "lantancy": "19.596s"
+    },
+    {
+      "id": "381",
+      "query": "帮我找找有没有铝合金机身、背光键盘、支持杜比音效、屏幕色域达到DCI-P3 100%的笔记本，要求机身厚度不超过18mm，列出品牌、型号、屏幕尺寸、独立显卡型号和价格",
+      "predicted_sql": "SELECT main.品牌名称, main.型号名称, main.屏幕尺寸英寸, main.显卡型号, price.日常销售价 FROM computer_join_main main JOIN computer_join_config config ON main.SKU_ID = config.SKU_ID JOIN computer_join_price price ON main.SKU_ID = price.SKU_ID WHERE main.外壳材质 = '铝合金' AND main.背光键盘标识 = '是' AND config.屏幕色域 = 'DCI-P3 100%' AND main.机身厚度mm <= 18 AND main.显卡类型 = '独立显卡'",
+      "lantancy": "14.373s"
+    },
+    {
+      "id": "382",
+      "query": "我想找AMD处理器、DDR5内存、屏幕分辨率2560×1600、整机重量不超过2公斤的轻薄本，有指纹识别的，列出品牌、型号、处理器型号、续航时间和价格",
+      "predicted_sql": "SELECT cjm.品牌名称 AS 品牌, cjm.型号名称 AS 型号, cjm.处理器型号 AS 处理器型号, cjm.电池容量Wh AS 续航时间, cjp.日常销售价 AS 价格 FROM computer_join_main cjm JOIN computer_join_price cjp ON cjm.SKU_ID = cjp.SKU_ID WHERE cjm.处理器品牌 = 'AMD' AND cjm.内存类型 = 'DDR5' AND cjm.屏幕分辨率 = '2560×1600' AND cjm.机身重量kg <= 2.0 AND cjm.指纹识别标识 = '是'",
+      "lantancy": "11.616s"
+    },
+    {
+      "id": "383",
+      "query": "屏幕刷新率在120Hz以上、带独立显卡的笔记本，它们的型号、价格和独立显卡型号分别是什么？",
+      "predicted_sql": "SELECT DISTINCT m.型号名称, p.日常销售价 AS 价格, c.独显型号 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.屏幕刷新率Hz > 120 AND m.显卡类型 = '独立显卡' AND c.独显型号 IS NOT NULL",
+      "lantancy": "5.043s"
+    },
+    {
+      "id": "384",
+      "query": "电池容量超过90Wh并且续航时间大于15小时的笔记本，它们的品牌、型号、电池容量和续航时间是多少？",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 电池容量Wh AS 电池容量, 电池容量Wh AS 续航时间 FROM computer_join_main WHERE CAST(电池容量Wh AS REAL) > 90",
+      "lantancy": "16.125s"
+    },
+    {
+      "id": "385",
+      "query": "重量不到1公斤而且支持触控屏的笔记本，它们的品牌、型号、整机重量和屏幕尺寸分别是多少？",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 机身重量kg, 屏幕尺寸英寸 FROM computer_join_main WHERE 机身重量kg < 1 AND 触控类型 = '是'",
+      "lantancy": "3.811s"
+    },
+    {
+      "id": "386",
+      "query": "搭载AMD处理器、屏幕面板是OLED的笔记本，它们的型号、屏幕尺寸、屏幕亮度和屏幕色域分别是什么？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, c.屏幕亮度nit, c.屏幕色域 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.处理器品牌 = 'AMD' AND m.屏幕面板类型 = 'OLED'",
+      "lantancy": "2.567s"
+    },
+    {
+      "id": "387",
+      "query": "有雷电接口且支持快充的笔记本，它们的品牌、型号、充电功率和雷电接口数量分别是多少？",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 电源适配器功率W, 雷电接口数量 FROM computer_join_main WHERE 雷电接口数量 > 0",
+      "lantancy": "9.538s"
+    },
+    {
+      "id": "388",
+      "query": "内存64GB以上、硬盘容量至少1TB的笔记本，它们的操作系统、处理器型号和续航时间分别是多少？",
+      "predicted_sql": "SELECT 操作系统, 处理器型号, 电池容量Wh FROM computer_join_main WHERE 标配内存GB >= 64 AND 标配硬盘容量GB >= 1024",
+      "lantancy": "3.285s"
+    },
+    {
+      "id": "389",
+      "query": "屏幕刷新率达到144Hz以上、机身厚度不超过20mm的笔记本，散热方式和风扇数量分别是怎样的？",
+      "predicted_sql": "SELECT c.散热风扇数量 AS 风扇数量, c.热管数量 AS 散热方式 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.屏幕刷新率Hz >= 144 AND m.机身厚度mm <= 20",
+      "lantancy": "22.963s"
+    },
+    {
+      "id": "390",
+      "query": "电池容量超过70Wh并且机身材质是镁铝合金的笔记本，它们的品牌、型号、续航时间和整机重量分别是多少？",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 电池容量Wh, 机身重量kg FROM computer_join_main WHERE CAST(电池容量Wh AS REAL) > 70 AND 外壳材质 = '镁铝合金'",
+      "lantancy": "10.548s"
+    },
+    {
+      "id": "391",
+      "query": "处理器核心数在12核以上、带有独立显卡且支持杜比音效的笔记本，它们的型号、独立显卡型号、显存容量和TDP功耗分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.独显型号, c.独显显存容量GB, m.电源适配器功率W AS TDP功耗 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.CPU核心数 > 12 AND c.独显型号 IS NOT NULL AND c.声卡型号 LIKE '%杜比%'",
+      "lantancy": "18.364s"
+    },
+    {
+      "id": "392",
+      "query": "屏幕亮度500nits以上、支持触控屏的笔记本，它们的型号、屏幕尺寸、屏幕面板类型和价格分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, m.屏幕面板类型, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID AND m.SKU_ID = p.SKU_ID WHERE c.屏幕亮度nit >= 500 AND c.屏幕是否触控 = '是'",
+      "lantancy": "4.215s"
+    },
+    {
+      "id": "393",
+      "query": "哪些笔记本支持雷电接口且有SD卡槽？帮我看看它们的品牌、型号、价格和无线网卡标准。",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 官方指导价, 无线网卡型号 FROM computer_join_main WHERE 雷电接口数量 > 0",
+      "lantancy": "33.221s"
+    },
+    {
+      "id": "394",
+      "query": "内存类型是LPDDR5、硬盘容量1TB及以上的笔记本，处理器型号和处理器睿频频率分别是多少？",
+      "predicted_sql": "SELECT m.处理器型号, c.CPU最高睿频GHz FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.内存类型 = 'LPDDR5' AND CAST(m.标配硬盘容量GB AS SIGNED) >= 1024",
+      "lantancy": "8.758s"
+    },
+    {
+      "id": "395",
+      "query": "屏幕刷新率达到120Hz以上、散热方式是双风扇散热并且整机重量不超过2kg的笔记本，它们的品牌、型号、屏幕面板类型和续航时间分别是多少？",
+      "predicted_sql": "SELECT m.品牌名称 AS 品牌, m.型号名称 AS 型号, m.屏幕面板类型, c.电池容量Wh AS 续航时间 FROM computer_join_main m INNER JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.屏幕刷新率Hz >= 120 AND c.散热风扇数量 = 2 AND m.机身重量kg <= 2",
+      "lantancy": "18.127s"
+    },
+    {
+      "id": "396",
+      "query": "机身材质是铝合金、支持快充并且电池容量在70Wh以上的笔记本，充电功率和续航时间各是多少？",
+      "predicted_sql": "SELECT 适配器功率W, 电池容量Wh FROM computer_join_config WHERE 机身材质 = '铝合金' AND CAST(电池容量Wh AS REAL) >= 70",
+      "lantancy": "32.710s"
+    },
+    {
+      "id": "397",
+      "query": "处理器核心数在12核以上、内存频率达到6400MHz的笔记本，它们的型号、操作系统和机身厚度分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.操作系统, m.机身厚度mm FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.CPU核心数 > 12 AND c.内存频率MHz = 6400",
+      "lantancy": "4.864s"
+    },
+    {
+      "id": "398",
+      "query": "帮我查一下华硕G14 GA402RK这款笔记本的详细配置",
+      "predicted_sql": "SELECT m.型号名称, c.* FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = 'G14 GA402RK'",
+      "lantancy": "4.701s"
+    },
+    {
+      "id": "399",
+      "query": "我想了解一下LG gram Pro 17Z90SP-G.ADB9C这款笔记本，各方面参数都给我看看",
+      "predicted_sql": "SELECT m.*, c.* FROM computer_join_main m LEFT JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = 'LG gram Pro 17Z90SP-G.ADB9C'",
+      "lantancy": "5.161s"
+    },
+    {
+      "id": "400",
+      "query": "Surface Go 1 8GB/128GB这款平板笔记本怎么样？把所有参数都列出来吧",
+      "predicted_sql": "SELECT * FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.产品标题 LIKE 'Surface Go 1 8GB/128GB%'",
+      "lantancy": "10.299s"
+    },
+    {
+      "id": "401",
+      "query": "机械革命幻影15Pro这台游戏本整体情况怎么样？帮我看看全部信息",
+      "predicted_sql": "SELECT * FROM computer_join_main WHERE 品牌名称 = '机械革命' AND 型号名称 = '幻影15Pro'",
+      "lantancy": "3.912s"
+    },
+    {
+      "id": "402",
+      "query": "想入手三星Galaxy Book3 360 NP730QFG-KB2KR，能帮我看看这款本子的完整规格参数吗？",
+      "predicted_sql": "SELECT m.*, c.* FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'Galaxy Book3 360 NP730QFG-KB2KR'",
+      "lantancy": "8.128s"
+    },
+    {
+      "id": "403",
+      "query": "我看中了一款商品编码是MECHREVO-CR-X2-BLK-001的笔记本，能把它的所有参数信息调出来给我看看吗？",
+      "predicted_sql": "SELECT * FROM computer_join_main WHERE 型号编码 = 'MECHREVO-CR-X2-BLK-001'",
+      "lantancy": "3.493s"
+    },
+    {
+      "id": "404",
+      "query": "帮我查一下华为MateBook B3-640这款笔记本的所有详细配置",
+      "predicted_sql": "SELECT m.型号名称, c.* FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = 'MateBook B3-640'",
+      "lantancy": "3.618s"
+    },
+    {
+      "id": "405",
+      "query": "我想了解一下宏碁Swift Go SFG14-73这款轻薄本，能给我展示它的全部参数吗？",
+      "predicted_sql": "SELECT * FROM computer_join_main WHERE 型号名称 = 'Swift Go SFG14-73'",
+      "lantancy": "11.810s"
+    },
+    {
+      "id": "406",
+      "query": "戴尔Nitro V这个系列有没有什么笔记本？把详细参数都列出来给我看看",
+      "predicted_sql": "SELECT * FROM computer_join_main WHERE 品牌名称 = '戴尔' AND 系列名称 = 'Nitro V'",
+      "lantancy": "6.325s"
+    },
+    {
+      "id": "407",
+      "query": "我最近在考虑买华硕ExpertBook B1402CBA，能不能帮我把这款笔记本的所有配置信息都拉出来看看？",
+      "predicted_sql": "SELECT computer_join_config.* FROM computer_join_config JOIN computer_join_main ON computer_join_config.SKU_ID = computer_join_main.SKU_ID WHERE computer_join_main.品牌名称='华硕' AND computer_join_main.系列名称='ExpertBook' AND computer_join_main.型号名称='B1402CBA'",
+      "lantancy": "16.622s"
+    },
+    {
+      "id": "408",
+      "query": "三星Galaxy Book Flex 15 NP950QCG这款笔记本怎么样？帮我看看它的完整配置",
+      "predicted_sql": "SELECT c.* FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'Galaxy Book Flex 15 NP950QCG'",
+      "lantancy": "5.114s"
+    },
+    {
+      "id": "409",
+      "query": "我看中了LG gram Pro 360这个系列的笔记本，能帮我把它的所有参数信息都调出来吗？",
+      "predicted_sql": "SELECT * FROM computer_join_main WHERE 品牌名称 = 'LG' AND 系列名称 = 'gram Pro 360'",
+      "lantancy": "2.967s"
+    },
+    {
+      "id": "410",
+      "query": "商品编码是RB15-2023-I5-8G-256G的笔记本是哪款？把它的所有信息都展示出来",
+      "predicted_sql": "SELECT * FROM desktop_computer WHERE 商品编码 = 'RB15-2023-I5-8G-256G'",
+      "lantancy": "3.023s"
+    },
+    {
+      "id": "411",
+      "query": "帮我查一下联想ThinkPad T15p Gen 1这款笔记本的全部参数，想了解一下这机器",
+      "predicted_sql": "SELECT m.*, c.* FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.产品标题 = '联想ThinkPad T15p Gen 1'",
+      "lantancy": "14.759s"
+    },
+    {
+      "id": "412",
+      "query": "想入手一台荣耀MagicBook Flip 11 SE，能帮我查查这款机器的详细配置吗？",
+      "predicted_sql": "SELECT m.*, c.* FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'MagicBook Flip 11 SE'",
+      "lantancy": "2.437s"
+    },
+    {
+      "id": "413",
+      "query": "戴尔G15 5510的充电功率是多少瓦？",
+      "predicted_sql": "SELECT 电源适配器功率W FROM computer_join_main WHERE 型号名称 = 'G15 5510'",
+      "lantancy": "2.461s"
+    },
+    {
+      "id": "414",
+      "query": "荣耀MagicBook Max 15 Pro 2024的整机重量是多少公斤？",
+      "predicted_sql": "SELECT 机身重量kg FROM computer_join_main WHERE 型号名称 = 'MagicBook Max 15 Pro 2024'",
+      "lantancy": "2.032s"
+    },
+    {
+      "id": "415",
+      "query": "华硕FX707ZM的屏幕刷新率是多少？",
+      "predicted_sql": "SELECT 屏幕刷新率Hz FROM computer_join_main WHERE 型号名称 = 'FX707ZM'",
+      "lantancy": "1.853s"
+    },
+    {
+      "id": "416",
+      "query": "微软Surface Book 3 13.5英寸 i5用的是什么处理器？",
+      "predicted_sql": "SELECT 处理器型号 FROM computer_join_main WHERE 产品标题 LIKE '%微软Surface Book 3 13.5英寸 i5%' LIMIT 1",
+      "lantancy": "2.700s"
+    },
+    {
+      "id": "417",
+      "query": "三星NP730QDA-KB1CN的机身厚度是多少毫米？",
+      "predicted_sql": "SELECT 机身厚度mm FROM computer_join_main WHERE 型号名称 = 'NP730QDA-KB1CN'",
+      "lantancy": "2.129s"
+    },
+    {
+      "id": "418",
+      "query": "荣耀MagicBook Flip 11 2024是什么操作系统？",
+      "predicted_sql": "SELECT m.操作系统 FROM computer_join_main m WHERE m.型号名称 = 'MagicBook Flip 11 2024'",
+      "lantancy": "3.413s"
+    },
+    {
+      "id": "419",
+      "query": "小米游戏本2020款增强版的电池容量有多大？",
+      "predicted_sql": "SELECT 电池容量Wh FROM computer_join_main WHERE 型号名称 LIKE '%小米游戏本2020款增强版%'",
+      "lantancy": "2.686s"
+    },
+    {
+      "id": "420",
+      "query": "LG 16T90R这款笔记本支持触控屏吗？",
+      "predicted_sql": "SELECT m.型号名称, c.屏幕是否触控 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = 'LG 16T90R'",
+      "lantancy": "3.910s"
+    },
+    {
+      "id": "421",
+      "query": "华硕G733QS的屏幕刷新率是多少？",
+      "predicted_sql": "SELECT 型号名称, 屏幕刷新率Hz FROM computer_join_main WHERE 型号名称 = 'G733QS'",
+      "lantancy": "4.886s"
+    },
+    {
+      "id": "422",
+      "query": "戴尔Latitude 5540这款笔记本用的什么散热方式？",
+      "predicted_sql": "SELECT 散热器类型 FROM desktop_computer WHERE 品牌 = '戴尔' AND 型号 = 'Latitude 5540'",
+      "lantancy": "6.960s"
+    },
+    {
+      "id": "423",
+      "query": "三星NP730QFG-KA2US这款笔记本有几个雷电接口？",
+      "predicted_sql": "SELECT 雷电接口数量 FROM computer_join_main WHERE 型号名称 = 'NP730QFG-KA2US'",
+      "lantancy": "2.057s"
+    },
+    {
+      "id": "424",
+      "query": "荣耀MagicBook Nova 14的整机重量是多少公斤？",
+      "predicted_sql": "SELECT 机身重量kg FROM computer_join_main WHERE 型号名称 = 'MagicBook Nova 14'",
+      "lantancy": "2.810s"
+    },
+    {
+      "id": "425",
+      "query": "联想天逸14的电池容量有多大？",
+      "predicted_sql": "SELECT c.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 LIKE '%天逸14%' LIMIT 1",
+      "lantancy": "5.383s"
+    },
+    {
+      "id": "426",
+      "query": "外星人Alienware 17 R1的机身厚度是多少毫米？",
+      "predicted_sql": "SELECT 机身厚度mm FROM computer_join_main WHERE 型号名称 = 'Alienware 17 R1'",
+      "lantancy": "1.822s"
+    },
+    {
+      "id": "427",
+      "query": "华硕C434TA的屏幕亮度有多少nits？",
+      "predicted_sql": "SELECT c.屏幕亮度nit FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '华硕' AND m.型号名称 LIKE '%C434TA%'",
+      "lantancy": "7.183s"
+    },
+    {
+      "id": "428",
+      "query": "雷蛇Blade 16 (2024)这款笔记本的处理器型号、独立显卡型号、内存容量、屏幕刷新率和电池容量分别是多少？",
+      "predicted_sql": "SELECT m.处理器型号, m.显卡型号, c.内存总容量GB, m.屏幕刷新率Hz, c.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'Blade 16 (2024)'",
+      "lantancy": "4.130s"
+    },
+    {
+      "id": "429",
+      "query": "联想GeekPro 2023 i9-13900H这台笔记本的价格、整机重量、屏幕尺寸、散热方式以及适用人群是什么？",
+      "predicted_sql": "SELECT m.屏幕尺寸英寸, m.机身重量kg, m.目标人群, p.官方指导价, c.散热风扇数量 FROM computer_join_main m JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.产品标题 LIKE '%联想GeekPro 2023 i9-13900H%'",
+      "lantancy": "17.487s"
+    },
+    {
+      "id": "430",
+      "query": "苹果MacBook Studio M2 Max 16英寸 32GB 1TB这款机器的屏幕分辨率、屏幕面板类型、屏幕色域、屏幕亮度以及充电功率各是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕分辨率, m.屏幕面板类型, c.屏幕色域, c.屏幕亮度nit, c.适配器功率W FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'MacBook Studio M2 Max 16英寸 32GB 1TB'",
+      "lantancy": "4.486s"
+    },
+    {
+      "id": "431",
+      "query": "帮我查一下外星人AW13R3-7345SLV的处理器核心数、内存类型、硬盘容量、显存容量和机身材质",
+      "predicted_sql": "SELECT cjc.CPU核心数, cjm.内存类型, cjm.标配硬盘容量GB, cjc.独显显存容量GB, cjc.机身材质 FROM computer_join_main cjm JOIN computer_join_config cjc ON cjm.SKU_ID = cjc.SKU_ID WHERE cjm.型号名称 = 'AW13R3-7345SLV'",
+      "lantancy": "10.475s"
+    },
+    {
+      "id": "432",
+      "query": "想了解一下联想扬天T14这款笔记本的操作系统、续航时间、机身厚度、无线网卡标准和是否支持军规认证",
+      "predicted_sql": "SELECT 操作系统, 电池容量Wh AS 续航时间, 机身厚度mm, 无线网卡型号 FROM computer_join_main WHERE 品牌名称 = '联想' AND 型号名称 = '扬天T14'",
+      "lantancy": "7.523s"
+    },
+    {
+      "id": "433",
+      "query": "戴尔G15 5510这款笔记本的处理器基础频率、处理器睿频频率、风扇数量、TDP功耗以及包装净重分别是多少？",
+      "predicted_sql": "SELECT m.机身重量kg AS 包装净重, c.CPU基准频率GHz AS 处理器基础频率, c.CPU最高睿频GHz AS 处理器睿频频率, c.散热风扇数量 AS 风扇数量, m.电源适配器功率W AS TDP功耗 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '戴尔' AND m.型号名称 = 'G15 5510' LIMIT 1",
+      "lantancy": "7.731s"
+    },
+    {
+      "id": "434",
+      "query": "华硕FX519IH这款笔记本的电池容量、屏幕刷新率、内存频率、键盘类型和蓝牙版本分别是什么？",
+      "predicted_sql": "SELECT m.电池容量Wh, m.屏幕刷新率Hz, c.内存频率MHz, m.键盘类型, m.蓝牙版本 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'FX519IH'",
+      "lantancy": "3.034s"
+    },
+    {
+      "id": "435",
+      "query": "机械革命极光Ultra X这台笔记本的独立显卡型号、显存类型、屏幕尺寸、屏幕刷新率和散热方式能告诉我吗？",
+      "predicted_sql": "SELECT m.显卡型号, c.独显显存类型, m.屏幕尺寸英寸, m.屏幕刷新率Hz FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 = '极光Ultra X' AND m.品牌名称 = '机械革命'",
+      "lantancy": "5.248s"
+    },
+    {
+      "id": "436",
+      "query": "雷蛇RZ09-0078这款笔记本的屏幕面板类型、屏幕亮度、处理器缓存、充电功率和雷电接口数量分别是怎样的？",
+      "predicted_sql": "SELECT m.屏幕面板类型, c.屏幕亮度nit, m.电源适配器功率W, m.雷电接口数量 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号编码 = 'RZ09-0078'",
+      "lantancy": "31.897s"
+    },
+    {
+      "id": "437",
+      "query": "帮我查一下华硕S13 GV301RC这款笔记本的整机重量、机身材质、屏幕色域、内存类型和是否支持硬盘扩展",
+      "predicted_sql": "SELECT m.机身重量kg, m.外壳材质, c.屏幕色域, m.内存类型, CASE WHEN c.硬盘位2类型 IS NOT NULL THEN '是' ELSE '否' END AS 是否支持硬盘扩展 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '华硕' AND m.型号名称 = 'GV301RC'",
+      "lantancy": "16.040s"
+    },
+    {
+      "id": "438",
+      "query": "联想天逸Ultra5这款笔记本的屏幕分辨率、屏幕面板类型、处理器核心数、续航时间和机身厚度是多少？",
+      "predicted_sql": "SELECT m.屏幕分辨率, m.屏幕面板类型, c.CPU核心数 AS 处理器核心数, m.电池容量Wh AS 续航时间, m.机身厚度mm FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '联想' AND m.型号名称 LIKE '%天逸Ultra5%' LIMIT 1",
+      "lantancy": "11.209s"
+    },
+    {
+      "id": "439",
+      "query": "想了解一下戴尔XPS 15 9510这款笔记本，它的处理器型号、独立显卡型号、屏幕分辨率、电池容量和整机重量各是多少？",
+      "predicted_sql": "SELECT m.处理器型号, m.显卡型号, m.屏幕分辨率, c.电池容量Wh, m.机身重量kg FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '戴尔' AND m.型号名称 = 'XPS 15 9510'",
+      "lantancy": "2.731s"
+    },
+    {
+      "id": "440",
+      "query": "麻烦帮我看看外星人M15 R1 (2019)这款笔记本的价格、内存容量、内存频率、键盘类型以及是否支持快充",
+      "predicted_sql": "SELECT m.型号名称, p.日常销售价 AS 价格, c.内存总容量GB, c.内存频率MHz, m.键盘类型 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.型号名称 = 'Alienware M15 R1 (2019)' AND p.业务日期 = (SELECT MAX(p2.业务日期) FROM computer_join_price p2 WHERE p2.SKU_ID = m.SKU_ID)",
+      "lantancy": "13.245s"
+    },
+    {
+      "id": "441",
+      "query": "宏碁Spin 7 SP714-51GT的散热方式、风扇数量、电池容量、是否触控屏以及蓝牙版本分别是什么？",
+      "predicted_sql": "SELECT config.散热风扇数量, config.电池容量Wh, config.屏幕是否触控, main.蓝牙版本 FROM computer_join_main main JOIN computer_join_config config ON main.SKU_ID = config.SKU_ID WHERE main.型号名称 = 'SP714-51GT' AND main.品牌名称 = '宏碁'",
+      "lantancy": "33.791s"
+    },
+    {
+      "id": "442",
+      "query": "我想看看惠普HP 470 G10这台笔记本的处理器基础频率、处理器睿频频率、屏幕尺寸、无线网卡标准和USB_A接口数量",
+      "predicted_sql": "SELECT m.屏幕尺寸英寸, m.无线网卡型号 AS 无线网卡标准, m.USB_A接口数量, c.CPU基准频率GHz AS 处理器基础频率, c.CPU最高睿频GHz AS 处理器睿频频率 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.品牌名称 = '惠普' AND m.型号名称 = 'HP 470 G10'",
+      "lantancy": "7.993s"
+    },
+    {
+      "id": "443",
+      "query": "对比一下宏碁Swift Edge SFE14-43和机械革命钛钻15 Max的屏幕尺寸、屏幕分辨率、屏幕面板类型和屏幕亮度",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, m.屏幕分辨率, m.屏幕面板类型, c.屏幕亮度nit FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('宏碁Swift Edge SFE14-43', '机械革命钛钻15 Max')",
+      "lantancy": "4.279s"
+    },
+    {
+      "id": "444",
+      "query": "帮我比较一下雷蛇Blade Edge 14 Ultra Slim、机械革命无界16 2023和联想X1 Extreme Gen 5这三款笔记本的处理器型号、独立显卡型号、内存容量和价格",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号, c.独显型号, c.内存总容量GB, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('雷蛇Blade Edge 14 Ultra Slim', '机械革命无界16 2023', '联想X1 Extreme Gen 5')",
+      "lantancy": "11.947s"
+    },
+    {
+      "id": "445",
+      "query": "把Surface Pro 8 Core i5 128GB、MacBook Air 13 (2018)和MagicBook Plus 16 5G放在一起比较，看看它们的处理器核心数、内存类型、硬盘容量、机身材质和散热方式有什么不同",
+      "predicted_sql": "SELECT m.型号名称, c.CPU核心数 AS 处理器核心数, m.内存类型, m.标配硬盘容量GB AS 硬盘容量, m.外壳材质 AS 机身材质, c.散热风扇数量 AS 散热方式 FROM computer_join_main m INNER JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 IN ('Surface Pro 8 Core i5 128GB', 'MacBook Air 13 (2018)', 'MagicBook Plus 16 5G')",
+      "lantancy": "13.337s"
+    },
+    {
+      "id": "446",
+      "query": "我想看看RedmiBook Pro 15、幻影16Air和LG 17T90R-K.ADB7U1这三款在充电功率、是否支持快充、电池容量和续航时间上的差异",
+      "predicted_sql": "SELECT 产品标题, `电源适配器功率W` AS `充电功率`, `电池容量Wh` AS `电池容量` FROM `computer_join_main` WHERE 产品标题 LIKE '%RedmiBook Pro 15%' OR 产品标题 LIKE '%幻影16Air%' OR 产品标题 LIKE '%LG 17T90R-K.ADB7U1%'",
+      "lantancy": "36.944s"
+    },
+    {
+      "id": "447",
+      "query": "Surface Studio Laptop Studio 2、G15 5515和MacBook Plus 13 (2021)这三款笔记本的处理器基础频率、处理器睿频频率、TDP功耗和屏幕刷新率各是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.CPU基准频率GHz, c.CPU最高睿频GHz, c.适配器功率W AS TDP功耗, m.屏幕刷新率Hz FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('Surface Studio Laptop Studio 2', 'G15 5515', 'MacBook Plus 13 (2021)')",
+      "lantancy": "9.852s"
+    },
+    {
+      "id": "448",
+      "query": "想了解一下外星人R8、华硕G834JY和LG 16Z90SA-G.AD75C这三台笔记本，分别多重、多厚、电池多大、续航多久，还有各自卖多少钱",
+      "predicted_sql": "SELECT 型号名称, 机身重量kg, 机身厚度mm, 电池容量Wh, 官方指导价 FROM computer_join_main WHERE 型号名称 IN ('外星人R8', '华硕G834JY', 'LG 16Z90SA-G.AD75C')",
+      "lantancy": "4.575s"
+    },
+    {
+      "id": "449",
+      "query": "帮我对比一下XPS 15 9500、ThinkBook 14 G7和Air 14 2023款，看看它们的屏幕尺寸、屏幕面板类型、屏幕色域、屏幕亮度以及是否触控屏这几项有啥区别",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, m.屏幕面板类型, c.屏幕色域, c.屏幕亮度nit, c.屏幕是否触控 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('XPS 15 9500', 'ThinkBook 14 G7', 'Air 14 2023款')",
+      "lantancy": "7.276s"
+    },
+    {
+      "id": "450",
+      "query": "Galaxy Book3 Pro 14、BAZ-WX9G和MacBook Plus 15 (2020)这三款笔记本在无线网卡标准、蓝牙版本、USB_C接口数量、雷电接口数量和摄像头像素方面各自表现如何？",
+      "predicted_sql": "SELECT m.型号名称, c.`WiFi标准`, m.蓝牙版本, m.USB_C接口数量, m.雷电接口数量, m.摄像头像素 FROM computer_join_main m LEFT JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('Galaxy Book3 Pro 14', 'BAZ-WX9G', 'MacBook Plus 15 (2020)')",
+      "lantancy": "21.317s"
+    },
+    {
+      "id": "451",
+      "query": "把NP750XED-KA2CN、X14 R2-RTX4060和ZBook Firefly 14 G11放在一起比比，看看处理器型号、处理器核心数、内存容量、硬盘容量、独立显卡型号和价格",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号 AS 处理器型号, c.CPU核心数 AS 处理器核心数, c.内存总容量GB, c.硬盘位1容量GB AS 硬盘容量, c.独显型号, p.日常销售价 FROM computer_join_main m INNER JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID INNER JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.型号名称 IN ('NP750XED-KA2CN', 'X14 R2-RTX4060', 'ZBook Firefly 14 G11')",
+      "lantancy": "28.798s"
+    },
+    {
+      "id": "452",
+      "query": "帮我看看MagicBook Art 16 Ultra、Alienware 15 R7和NP730QED-KB1DE这三款的散热方式、风扇数量、机身材质、机身厚度和整机重量，哪个散热更好便携性更强？",
+      "predicted_sql": "SELECT m.型号名称, c.散热风扇数量, c.机身材质, m.机身厚度mm, m.机身重量kg FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('MagicBook Art 16 Ultra', 'Alienware 15 R7', 'NP730QED-KB1DE')",
+      "lantancy": "11.099s"
+    },
+    {
+      "id": "453",
+      "query": "我想横向比较一下R9000X、MacBook Studio M3 Max 16英寸 128GB 4TB和ProBook 445 G10，看看它们的处理器型号、处理器核心数、处理器睿频频率、内存容量、内存类型、屏幕刷新率和TDP功耗分别是什么情况",
+      "predicted_sql": "SELECT m.型号名称, c.配置名称, c.CPU型号 AS 处理器型号, c.CPU核心数 AS 处理器核心数, c.CPU最高睿频GHz AS 处理器睿频频率, c.内存总容量GB AS 内存容量, m.内存类型, m.屏幕刷新率Hz AS 屏幕刷新率, m.电源适配器功率W AS TDP功耗 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE (m.型号名称 = 'R9000X' OR m.型号名称 = 'ProBook 445 G10' OR c.配置名称 = 'MacBook Studio M3 Max 16英寸 128GB 4TB')",
+      "lantancy": "9.023s"
+    },
+    {
+      "id": "454",
+      "query": "我想对比一下K6500ZC、Yoga 6 Gen 9和NP960XFH-XB1DE这三款笔记本，看看它们的电池容量、续航时间、充电功率、是否支持快充以及价格各是多少",
+      "predicted_sql": "SELECT m.型号名称, m.电池容量Wh, m.电源适配器功率W, p.日常销售价 FROM computer_join_main m INNER JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.型号名称 IN ('K6500ZC', 'Yoga 6 Gen 9', 'NP960XFH-XB1DE')",
+      "lantancy": "18.378s"
+    },
+    {
+      "id": "455",
+      "query": "XPS 13 Plus 9320、SFG14-52和Blade Stealth 13 (2021) GTX 1650 Ti Max-Q这三款笔记本的屏幕尺寸、屏幕分辨率、屏幕面板类型、屏幕色域、屏幕亮度和屏幕刷新率分别是多少？想看看哪个屏幕素质最好",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, m.屏幕分辨率, m.屏幕面板类型, c.屏幕色域, c.屏幕亮度nit, m.屏幕刷新率Hz FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('XPS 13 Plus 9320', 'SFG14-52', 'Blade Stealth 13 (2021) GTX 1650 Ti Max-Q')",
+      "lantancy": "4.014s"
+    },
+    {
+      "id": "456",
+      "query": "把Spin 5 SP515-51GN、FX518IR和Surface Book 3 15英寸 i7放在一起比比，看看处理器型号、独立显卡型号、显存容量、显存类型、内存容量和价格，想知道哪个性价比更高",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号 AS 处理器型号, c.独显型号 AS 独立显卡型号, c.独显显存容量GB AS 显存容量, c.独显显存类型 AS 显存类型, c.内存总容量GB AS 内存容量, p.日常销售价 AS 价格 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID LEFT JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID AND p.业务日期 = (SELECT MAX(业务日期) FROM computer_join_price p2 WHERE p2.SKU_ID = m.SKU_ID) WHERE m.型号名称 IN ('Spin 5 SP515-51GN', 'FX518IR', 'Surface Book 3 15英寸 i7')",
+      "lantancy": "30.802s"
+    },
+    {
+      "id": "457",
+      "query": "帮我对比一下FX507VI、Vostro 3400和Alienware m16 R1这三台笔记本的整机重量、机身厚度、机身材质、散热方式、风扇数量和TDP功耗，想看看谁更便携散热又好",
+      "predicted_sql": "SELECT m.型号名称, m.机身重量kg, m.机身厚度mm, c.机身材质, c.散热风扇数量, c.热管数量 FROM computer_join_main m INNER JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 IN ('FX507VI', 'Vostro 3400', 'Alienware m16 R1')",
+      "lantancy": "13.524s"
+    },
+    {
+      "id": "458",
+      "query": "哪些笔记本电脑的电池容量达到了86Wh？请列出品牌、型号和系列",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 系列名称 FROM computer_join_main WHERE 电池容量Wh = 86",
+      "lantancy": "2.378s"
+    },
+    {
+      "id": "459",
+      "query": "有哪些笔记本是用OLED屏幕面板的？帮我看看它们的品牌、型号和屏幕尺寸",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 屏幕尺寸英寸 FROM computer_join_main WHERE 屏幕面板类型 = 'OLED'",
+      "lantancy": "2.576s"
+    },
+    {
+      "id": "460",
+      "query": "哪些笔记本电脑支持军规认证？给我看看它们的品牌、型号、价格和机身材质",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, p.官方指导价, m.外壳材质 FROM computer_join_main m JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.外壳材质 LIKE '%军规%'",
+      "lantancy": "6.558s"
+    },
+    {
+      "id": "461",
+      "query": "哪些笔记本电脑的屏幕刷新率达到165Hz？我想看看它们的品牌、型号、屏幕尺寸和价格",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 屏幕尺寸英寸, 官方指导价 FROM computer_join_main WHERE 屏幕刷新率Hz = 165",
+      "lantancy": "2.258s"
+    },
+    {
+      "id": "462",
+      "query": "处理器缓存是24MB的笔记本都有哪些？帮我列出品牌、系列、型号和处理器型号",
+      "predicted_sql": "SELECT 品牌, 系列, 型号, 处理器型号 FROM desktop_computer WHERE 处理器缓存_MB = 24.0",
+      "lantancy": "10.374s"
+    },
+    {
+      "id": "463",
+      "query": "整机重量不超过1.4公斤的笔记本有哪些？我想看看品牌、型号、重量和续航时间",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 机身重量kg, 电池容量Wh FROM computer_join_main WHERE CAST(机身重量kg AS REAL) <= 1.4",
+      "lantancy": "3.200s"
+    },
+    {
+      "id": "464",
+      "query": "哪些笔记本电脑是在韩国产的？列出品牌、系列、型号和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.系列名称, m.型号名称, p.官方指导价 FROM computer_join_main m JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.产地国家 = '韩国'",
+      "lantancy": "3.676s"
+    },
+    {
+      "id": "465",
+      "query": "搭载OLED屏幕面板的笔记本有哪些？帮我列出品牌、型号、屏幕尺寸、屏幕色域和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.屏幕尺寸英寸, c.屏幕色域, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.屏幕面板类型 = 'OLED'",
+      "lantancy": "6.027s"
+    },
+    {
+      "id": "466",
+      "query": "有哪些笔记本是支持军规认证的？帮我看看品牌、型号、机身材质和整机重量",
+      "predicted_sql": "SELECT 品牌名称 AS 品牌, 型号名称 AS 型号, 外壳材质 AS 机身材质, 机身重量kg AS 整机重量 FROM computer_join_main WHERE 产品标题 LIKE '%军规%' OR 产品副标题 LIKE '%军规%'",
+      "lantancy": "15.900s"
+    },
+    {
+      "id": "467",
+      "query": "哪些笔记本的屏幕刷新率达到了120Hz？请列出品牌、系列、型号、屏幕尺寸和屏幕分辨率",
+      "predicted_sql": "SELECT 品牌名称, 系列名称, 型号名称, 屏幕尺寸英寸, 屏幕分辨率 FROM computer_join_main WHERE 屏幕刷新率Hz >= 120",
+      "lantancy": "1.923s"
+    },
+    {
+      "id": "468",
+      "query": "处理器缓存达到24MB的笔记本都有哪些？给我看看品牌、型号、处理器型号和价格",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 0 AS 价格 FROM desktop_computer WHERE CAST(处理器缓存_MB AS REAL) >= 24.0",
+      "lantancy": "18.929s"
+    },
+    {
+      "id": "469",
+      "query": "内存类型是LPDDR5并且硬盘容量为1024GB的笔记本有哪些？请给出品牌、系列、型号和操作系统",
+      "predicted_sql": "SELECT 品牌名称, 系列名称, 型号名称, 操作系统 FROM computer_join_main WHERE 内存类型 = 'LPDDR5' AND CAST(标配硬盘容量GB AS REAL) = 1024.0",
+      "lantancy": "8.941s"
+    },
+    {
+      "id": "470",
+      "query": "有没有配备雷电接口数量为2个的笔记本？帮我列出品牌、型号、处理器型号和价格",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 处理器型号, 官方指导价 FROM computer_join_main WHERE 雷电接口数量 = 2",
+      "lantancy": "4.742s"
+    },
+    {
+      "id": "471",
+      "query": "屏幕面板类型是OLED的笔记本有哪些？我想看看它们的品牌、型号、屏幕尺寸、屏幕分辨率和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.屏幕尺寸英寸, m.屏幕分辨率, p.官方指导价 FROM computer_join_main m JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.屏幕面板类型 = 'OLED'",
+      "lantancy": "3.937s"
+    },
+    {
+      "id": "472",
+      "query": "机身材质是镁铝合金的笔记本都有哪些？帮我列出品牌、系列、型号、整机重量和价格",
+      "predicted_sql": "SELECT 品牌名称, 系列名称, 型号名称, 机身重量kg, 官方指导价 FROM computer_join_main WHERE 外壳材质 = '镁铝合金'",
+      "lantancy": "3.925s"
+    },
+    {
+      "id": "473",
+      "query": "屏幕刷新率达到165Hz的笔记本电脑，它们的电池容量和续航时间分别是多少？",
+      "predicted_sql": "SELECT m.电池容量Wh AS 电池容量, m.电池容量Wh AS 续航时间 FROM computer_join_main m WHERE m.屏幕刷新率Hz = 165",
+      "lantancy": "11.913s"
+    },
+    {
+      "id": "474",
+      "query": "搭载OLED屏幕面板的笔记本有哪些，它们的屏幕亮度、色域和价格分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.屏幕亮度nit, c.屏幕色域, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID AND m.SKU_ID = p.SKU_ID WHERE m.屏幕面板类型 = 'OLED'",
+      "lantancy": "4.086s"
+    },
+    {
+      "id": "475",
+      "query": "处理器核心数在12核以上且支持快充的笔记本，它们的型号、整机重量、机身厚度和充电功率分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.机身重量kg, m.机身厚度mm, m.电源适配器功率W FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.CPU核心数 > 12",
+      "lantancy": "15.772s"
+    },
+    {
+      "id": "476",
+      "query": "内存类型是LPDDR5且硬盘容量为1024GB的笔记本电脑，它们的品牌、型号、处理器型号、屏幕尺寸和价格分别是什么？",
+      "predicted_sql": "SELECT 品牌名称 AS 品牌, 型号名称 AS 型号, 处理器型号, 屏幕尺寸英寸 AS 屏幕尺寸, 官方指导价 AS 价格 FROM computer_join_main WHERE 内存类型 = 'LPDDR5' AND 标配硬盘容量GB = 1024",
+      "lantancy": "4.834s"
+    },
+    {
+      "id": "477",
+      "query": "搭载NVIDIA RTX 4060独显且屏幕分辨率为2560×1600的笔记本，它们的散热方式、风扇数量、TDP功耗和整机重量分别是怎样的？",
+      "predicted_sql": "SELECT m.机身重量kg, c.散热风扇数量 FROM computer_join_main m INNER JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.显卡型号 = 'NVIDIA RTX 4060' AND m.屏幕分辨率 = '2560×1600'",
+      "lantancy": "17.471s"
+    },
+    {
+      "id": "478",
+      "query": "采用镁铝合金机身材质并且支持雷电接口的笔记本电脑，它们的型号、屏幕尺寸、键盘类型和操作系统分别是什么？",
+      "predicted_sql": "SELECT 型号名称 AS 型号, 屏幕尺寸英寸 AS 屏幕尺寸, 键盘类型, 操作系统 FROM computer_join_main WHERE 外壳材质 = '镁铝合金' AND 雷电接口数量 > 0",
+      "lantancy": "3.713s"
+    },
+    {
+      "id": "479",
+      "query": "电池容量超过70Wh并且屏幕刷新率达到120Hz的笔记本，它们的品牌、型号、续航时间、屏幕面板类型和屏幕色域分别是什么？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.电池容量Wh AS 续航时间, m.屏幕面板类型, c.屏幕色域 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.电池容量Wh > 70 AND m.屏幕刷新率Hz >= 120",
+      "lantancy": "13.014s"
+    },
+    {
+      "id": "480",
+      "query": "处理器品牌是Intel并且屏幕亮度在350nits以上的笔记本电脑，它们的型号、系列、内存容量、硬盘容量和续航时间各是多少？",
+      "predicted_sql": "SELECT m.系列名称, m.型号名称, c.内存总容量GB, c.硬盘位1容量GB, m.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.处理器品牌 = 'Intel' AND c.屏幕亮度nit > 350",
+      "lantancy": "10.768s"
+    },
+    {
+      "id": "481",
+      "query": "支持指纹识别且配备OLED屏幕面板的笔记本电脑，它们的品牌、型号、屏幕色域、屏幕亮度、价格和整机重量分别是多少？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.屏幕色域, c.屏幕亮度nit, p.日常销售价 AS 价格, m.机身重量kg FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.指纹识别标识 = '是' AND m.屏幕面板类型 = 'OLED'",
+      "lantancy": "5.350s"
+    },
+    {
+      "id": "482",
+      "query": "处理器核心数在12核以上并且支持快充的笔记本电脑，它们的型号、处理器型号、充电功率、电池容量和机身厚度分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.处理器型号, c.适配器功率W AS 充电功率, m.电池容量Wh, m.机身厚度mm FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.CPU核心数 > 12",
+      "lantancy": "14.955s"
+    },
+    {
+      "id": "483",
+      "query": "屏幕尺寸是14英寸且内存类型为LPDDR5的笔记本电脑，它们的品牌、型号、价格、屏幕分辨率、整机重量和无线网卡标准分别是什么？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.官方指导价, m.屏幕分辨率, m.机身重量kg, c.WiFi标准 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.屏幕尺寸英寸 = 14 AND m.内存类型 = 'LPDDR5'",
+      "lantancy": "13.872s"
+    },
+    {
+      "id": "484",
+      "query": "整机重量不超过1.3kg并且有雷电接口的笔记本电脑，它们的品牌、型号、价格、机身材质、机身厚度和电池容量各是多少？",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 官方指导价, 外壳材质, 机身厚度mm, 电池容量Wh FROM computer_join_main WHERE 机身重量kg <= 1.3 AND 雷电接口数量 > 0",
+      "lantancy": "5.406s"
+    },
+    {
+      "id": "485",
+      "query": "屏幕刷新率达到120Hz并且支持杜比音效的笔记本，它们的品牌、型号、屏幕面板类型、屏幕色域、扬声器数量和价格分别是什么？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.屏幕面板类型, c.屏幕色域, m.扬声器数量, m.官方指导价 AS 价格 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.屏幕刷新率Hz >= 120 AND c.声卡型号 LIKE '%杜比%'",
+      "lantancy": "15.949s"
+    },
+    {
+      "id": "486",
+      "query": "硬盘容量1TB以上且配备NVIDIA独立显卡的笔记本电脑，它们的品牌、型号、独立显卡型号、显存容量、处理器型号和续航时间分别是多少？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.独显型号, c.独显显存容量GB, m.处理器型号, m.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.显卡品牌 = 'NVIDIA' AND (CAST(IFNULL(c.硬盘位1容量GB,0) AS REAL) + CAST(IFNULL(c.硬盘位2容量GB,0) AS REAL) > 1024)",
+      "lantancy": "10.628s"
+    },
+    {
+      "id": "487",
+      "query": "价格在5000到8000元之间、屏幕面板类型是OLED的笔记本电脑，它们的品牌、型号、屏幕尺寸、屏幕分辨率、屏幕亮度和电池容量分别是多少？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.屏幕尺寸英寸, m.屏幕分辨率, c.屏幕亮度nit, m.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.官方指导价 BETWEEN 5000 AND 8000 AND m.屏幕面板类型 = 'OLED'",
+      "lantancy": "5.243s"
+    },
+    {
+      "id": "488",
+      "query": "哪些笔记本的电池容量最大？列出电池容量排名前5的型号及其品牌、电池容量和续航时间",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 电池容量Wh FROM computer_join_main WHERE 电池容量Wh IS NOT NULL ORDER BY 电池容量Wh DESC LIMIT 5",
+      "lantancy": "9.095s"
+    },
+    {
+      "id": "489",
+      "query": "哪些笔记本最轻便？找出整机重量最轻的10款，显示型号、品牌、整机重量和机身厚度",
+      "predicted_sql": "SELECT 型号名称, 品牌名称, 机身重量kg, 机身厚度mm FROM computer_join_main ORDER BY CAST(机身重量kg AS REAL) ASC LIMIT 10",
+      "lantancy": "2.199s"
+    },
+    {
+      "id": "490",
+      "query": "处理器睿频频率最高的前3款笔记本是哪些？请给出型号、处理器型号、处理器睿频频率和价格",
+      "predicted_sql": "SELECT m.型号名称 AS 型号, c.CPU型号 AS 处理器型号, c.CPU最高睿频GHz AS 处理器睿频频率, p.官方指导价 AS 价格 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID ORDER BY c.CPU最高睿频GHz DESC LIMIT 3",
+      "lantancy": "4.822s"
+    },
+    {
+      "id": "491",
+      "query": "屏幕亮度最高的前5款笔记本有哪些？请列出型号、品牌、屏幕亮度、屏幕尺寸和屏幕面板类型",
+      "predicted_sql": "SELECT m.型号名称 AS 型号, m.品牌名称 AS 品牌, c.屏幕亮度nit AS 屏幕亮度, m.屏幕尺寸英寸 AS 屏幕尺寸, m.屏幕面板类型 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID ORDER BY c.屏幕亮度nit DESC LIMIT 5",
+      "lantancy": "3.266s"
+    },
+    {
+      "id": "492",
+      "query": "内存频率最高的前8款笔记本分别是哪些？请列出型号、品牌、内存容量、内存类型和内存频率",
+      "predicted_sql": "SELECT m.型号名称, m.品牌名称, c.内存总容量GB, m.内存类型, c.内存频率MHz FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID ORDER BY c.内存频率MHz DESC LIMIT 8",
+      "lantancy": "11.558s"
+    },
+    {
+      "id": "493",
+      "query": "充电功率最大的前6款笔记本是哪些？请列出型号、品牌、充电功率、是否支持快充和电池容量",
+      "predicted_sql": "SELECT 型号名称 AS 型号, 品牌名称 AS 品牌, 电源适配器功率W AS 充电功率, 电池容量Wh AS 电池容量 FROM computer_join_main ORDER BY 电源适配器功率W DESC LIMIT 6",
+      "lantancy": "8.266s"
+    },
+    {
+      "id": "494",
+      "query": "电池容量最大的前7款笔记本有哪些？请给出型号、品牌、电池容量、续航时间和整机重量",
+      "predicted_sql": "SELECT m.型号名称 AS 型号, m.品牌名称 AS 品牌, m.电池容量Wh AS 电池容量, m.机身重量kg AS 整机重量 FROM computer_join_main m ORDER BY CAST(m.电池容量Wh AS REAL) DESC LIMIT 7",
+      "lantancy": "8.334s"
+    },
+    {
+      "id": "495",
+      "query": "哪些笔记本最轻便？列出最轻的前10款，显示型号、品牌、整机重量、机身厚度和屏幕尺寸",
+      "predicted_sql": "SELECT 型号名称, 品牌名称, 机身重量kg, 机身厚度mm, 屏幕尺寸英寸 FROM computer_join_main ORDER BY 机身重量kg ASC LIMIT 10",
+      "lantancy": "3.440s"
+    },
+    {
+      "id": "496",
+      "query": "处理器缓存最大的前4款笔记本是什么？显示型号、品牌、处理器型号、处理器缓存和处理器核心数",
+      "predicted_sql": "SELECT 型号, 品牌, 处理器型号, 处理器缓存_MB, 处理器核心数 FROM desktop_computer ORDER BY 处理器缓存_MB DESC LIMIT 4",
+      "lantancy": "3.217s"
+    },
+    {
+      "id": "497",
+      "query": "屏幕亮度最高的前5款笔记本是哪些？请显示型号、品牌、屏幕亮度、屏幕面板类型和屏幕色域",
+      "predicted_sql": "SELECT m.型号名称, m.品牌名称, c.屏幕亮度nit, m.屏幕面板类型, c.屏幕色域 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID ORDER BY c.屏幕亮度nit DESC LIMIT 5",
+      "lantancy": "2.846s"
+    },
+    {
+      "id": "498",
+      "query": "续航时间最长的前8款笔记本分别是什么？请列出型号、品牌、续航时间、电池容量和操作系统",
+      "predicted_sql": "SELECT 型号名称 AS 型号, 品牌名称 AS 品牌, 电池容量Wh AS 续航时间, 电池容量Wh AS 电池容量, 操作系统 FROM computer_join_main ORDER BY 电池容量Wh DESC LIMIT 8",
+      "lantancy": "9.310s"
+    },
+    {
+      "id": "499",
+      "query": "价格最便宜的前6款笔记本是哪些？请列出型号、品牌、价格、内存容量和硬盘容量",
+      "predicted_sql": "SELECT 型号名称, 品牌名称, 官方指导价, 标配内存GB, 标配硬盘容量GB FROM computer_join_main ORDER BY 官方指导价 ASC LIMIT 6",
+      "lantancy": "4.067s"
+    },
+    {
+      "id": "500",
+      "query": "哪些笔记本最轻？帮我找出重量最轻的前10款，显示型号、品牌、整机重量、机身厚度和机身材质",
+      "predicted_sql": "SELECT m.型号名称, m.品牌名称, m.机身重量kg, m.机身厚度mm, m.外壳材质 FROM computer_join_main m ORDER BY CAST(m.机身重量kg AS REAL) ASC LIMIT 10",
+      "lantancy": "2.424s"
+    },
+    {
+      "id": "501",
+      "query": "处理器核心数最多的前4款笔记本是哪些？请显示型号、品牌、处理器型号、处理器核心数、处理器线程数和价格",
+      "predicted_sql": "SELECT m.型号名称 AS 型号, m.品牌名称 AS 品牌, m.处理器型号, c.CPU核心数 AS 处理器核心数, c.CPU线程数 AS 处理器线程数, MIN(p.日常销售价) AS 价格 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID GROUP BY m.SKU_ID, m.型号名称, m.品牌名称, m.处理器型号, c.CPU核心数, c.CPU线程数 ORDER BY c.CPU核心数 DESC LIMIT 4",
+      "lantancy": "7.336s"
+    },
+    {
+      "id": "502",
+      "query": "屏幕亮度最高的前5款笔记本是哪些？请列出型号、品牌、屏幕亮度、屏幕面板类型、屏幕尺寸和屏幕色域",
+      "predicted_sql": "SELECT m.型号名称, m.品牌名称, c.屏幕亮度nit, m.屏幕面板类型, m.屏幕尺寸英寸, c.屏幕色域 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID ORDER BY c.屏幕亮度nit DESC LIMIT 5",
+      "lantancy": "2.837s"
+    },
+    {
+      "id": "503",
+      "query": "电池容量最大的笔记本是哪款，电池容量是多少？",
+      "predicted_sql": "SELECT 产品标题, 电池容量Wh FROM computer_join_main ORDER BY 电池容量Wh DESC LIMIT 1",
+      "lantancy": "2.561s"
+    },
+    {
+      "id": "504",
+      "query": "最轻的笔记本电脑是哪个品牌的什么型号，重量多少？",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 机身重量kg FROM computer_join_main ORDER BY 机身重量kg ASC LIMIT 1",
+      "lantancy": "3.088s"
+    },
+    {
+      "id": "505",
+      "query": "屏幕亮度最高的笔记本是哪款，亮度达到了多少nits，价格是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.屏幕亮度nit, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID ORDER BY CAST(c.屏幕亮度nit AS REAL) DESC LIMIT 1",
+      "lantancy": "3.541s"
+    },
+    {
+      "id": "506",
+      "query": "处理器核心数最多的前3款笔记本分别是什么品牌和型号，核心数各是多少？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.CPU核心数 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID ORDER BY CAST(c.CPU核心数 AS UNSIGNED) DESC LIMIT 3",
+      "lantancy": "2.717s"
+    },
+    {
+      "id": "507",
+      "query": "续航时间最长的5款笔记本分别是什么型号，续航多久，电池容量和重量各是多少？",
+      "predicted_sql": "SELECT 型号名称, 电池容量Wh, 机身重量kg FROM computer_join_main ORDER BY 电池容量Wh DESC LIMIT 5",
+      "lantancy": "12.393s"
+    },
+    {
+      "id": "508",
+      "query": "哪款笔记本的处理器缓存最大，它用的是什么处理器，基础频率和睿频分别是多少？",
+      "predicted_sql": "SELECT 品牌, 型号, 处理器型号, 处理器基础频率_GHz, 处理器最大睿频_GHz FROM desktop_computer WHERE 处理器缓存_MB = (SELECT MAX(处理器缓存_MB) FROM desktop_computer)",
+      "lantancy": "12.053s"
+    },
+    {
+      "id": "509",
+      "query": "显存容量最大的笔记本是哪个品牌的什么型号，搭配的是什么独立显卡，价格多少钱？",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 显卡型号, 官方指导价 AS 价格 FROM computer_join_main WHERE 显存容量GB IS NOT NULL ORDER BY 显存容量GB DESC LIMIT 1",
+      "lantancy": "5.805s"
+    },
+    {
+      "id": "510",
+      "query": "屏幕亮度最高的笔记本是哪款，亮度是多少nits，屏幕尺寸和面板类型分别是什么？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.屏幕亮度nit, m.屏幕尺寸英寸, m.屏幕面板类型 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID ORDER BY CAST(c.屏幕亮度nit AS REAL) DESC LIMIT 1",
+      "lantancy": "4.760s"
+    },
+    {
+      "id": "511",
+      "query": "续航时间最长的笔记本电脑是哪个品牌哪个系列的，续航能达到多少小时，电池容量多大，整机重量是多少？",
+      "predicted_sql": "SELECT 品牌名称, 系列名称, 电池容量Wh, 机身重量kg FROM computer_join_main ORDER BY CAST(电池容量Wh AS REAL) DESC LIMIT 1",
+      "lantancy": "4.322s"
+    },
+    {
+      "id": "512",
+      "query": "处理器缓存最大的笔记本电脑是哪款，用的什么处理器，核心数和线程数各是多少，基础频率和睿频分别是多少GHz？",
+      "predicted_sql": "SELECT 型号, 处理器型号, 处理器核心数, 处理器线程数, 处理器基础频率_GHz, 处理器最大睿频_GHz FROM desktop_computer ORDER BY 处理器缓存_MB DESC LIMIT 1",
+      "lantancy": "12.573s"
+    },
+    {
+      "id": "513",
+      "query": "显存容量最大的笔记本是哪款，配的什么独立显卡，显存类型是什么，价格多少钱？",
+      "predicted_sql": "SELECT m.型号名称, c.独显型号, c.独显显存类型, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE c.独显显存容量GB IS NOT NULL ORDER BY c.独显显存容量GB DESC LIMIT 1",
+      "lantancy": "6.568s"
+    },
+    {
+      "id": "514",
+      "query": "屏幕亮度最高的笔记本电脑是哪一款，屏幕多大尺寸，分辨率和刷新率分别是多少，用的什么面板类型，色域覆盖怎么样？",
+      "predicted_sql": "SELECT m.产品标题 AS 笔记本名称, m.屏幕尺寸英寸, m.屏幕分辨率, m.屏幕刷新率Hz, m.屏幕面板类型, c.屏幕色域 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID ORDER BY c.屏幕亮度nit DESC LIMIT 1",
+      "lantancy": "6.761s"
+    },
+    {
+      "id": "515",
+      "query": "内存频率最高的笔记本是哪款，内存容量和内存类型分别是什么，最大能扩展到多少GB，有几个内存插槽？",
+      "predicted_sql": "SELECT m.产品标题, cfg.内存总容量GB, m.内存类型, m.最大内存GB, cfg.内存插槽数量 FROM computer_join_main m JOIN computer_join_config cfg ON m.SKU_ID = cfg.SKU_ID ORDER BY cfg.内存频率MHz DESC LIMIT 1",
+      "lantancy": "5.600s"
+    },
+    {
+      "id": "516",
+      "query": "TDP功耗最低的笔记本电脑是哪款，什么处理器，散热方式是什么，风扇有几个，整机重量多少？",
+      "predicted_sql": "SELECT m.产品标题, m.处理器型号, m.电源适配器功率W AS TDP近似功耗, c.散热风扇数量 AS 散热风扇数, m.机身重量kg FROM computer_join_main m LEFT JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID ORDER BY m.电源适配器功率W ASC LIMIT 1",
+      "lantancy": "14.564s"
+    },
+    {
+      "id": "517",
+      "query": "续航时间最长的笔记本电脑是哪款，什么品牌什么系列，电池容量多大，用的什么操作系统，适合什么人群用？",
+      "predicted_sql": "SELECT 品牌名称, 系列名称, 电池容量Wh, 操作系统, 目标人群 FROM computer_join_main ORDER BY 电池容量Wh DESC LIMIT 1",
+      "lantancy": "2.712s"
+    },
+    {
+      "id": "518",
+      "query": "2023年下半年上市的、电池容量在60到100Wh之间的笔记本有哪些？列出品牌、型号、电池容量和续航时间",
+      "predicted_sql": "SELECT 品牌名称 AS 品牌, 型号名称 AS 型号, 电池容量Wh AS 电池容量 FROM computer_join_main WHERE YEAR(上市日期)=2023 AND MONTH(上市日期) BETWEEN 7 AND 12 AND CAST(电池容量Wh AS REAL) BETWEEN 60 AND 100",
+      "lantancy": "12.794s"
+    },
+    {
+      "id": "519",
+      "query": "有没有重量在1.2到1.5公斤之间、屏幕亮度不低于350nits的轻薄笔记本？我想看看型号、品牌、重量、屏幕亮度和价格",
+      "predicted_sql": "SELECT m.型号名称, m.品牌名称, m.机身重量kg, c.屏幕亮度nit, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.机身重量kg BETWEEN 1.2 AND 1.5 AND c.屏幕亮度nit >= 350",
+      "lantancy": "12.418s"
+    },
+    {
+      "id": "520",
+      "query": "处理器核心数在12到16之间、屏幕刷新率120Hz及以上、价格不超过15000元的笔记本都有哪些？给我看看品牌、型号、处理器型号、屏幕刷新率和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.CPU型号, m.屏幕刷新率Hz, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE c.CPU核心数 BETWEEN 12 AND 16 AND m.屏幕刷新率Hz >= 120 AND p.日常销售价 <= 15000",
+      "lantancy": "5.099s"
+    },
+    {
+      "id": "521",
+      "query": "内存频率在5200到6400MHz之间、硬盘容量至少1TB、支持雷电接口（数量大于0）的笔记本有哪些？请列出品牌、型号、内存频率、硬盘容量、雷电接口数量和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.内存频率MHz, m.标配硬盘容量GB, m.雷电接口数量, MIN(p.日常销售价) AS 价格 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID LEFT JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE c.内存频率MHz BETWEEN 5200 AND 6400 AND m.标配硬盘容量GB >= 1024 AND m.雷电接口数量 > 0 GROUP BY m.品牌名称, m.型号名称, c.内存频率MHz, m.标配硬盘容量GB, m.雷电接口数量",
+      "lantancy": "14.576s"
+    },
+    {
+      "id": "522",
+      "query": "机身厚度在15到18毫米之间、屏幕尺寸13到14英寸、支持指纹识别的笔记本有哪些？请给出品牌、型号、机身厚度、屏幕尺寸、整机重量和操作系统",
+      "predicted_sql": "SELECT 品牌名称, 型号名称, 机身厚度mm, 屏幕尺寸英寸, 机身重量kg, 操作系统 FROM computer_join_main WHERE 机身厚度mm BETWEEN 15 AND 18 AND 屏幕尺寸英寸 BETWEEN 13 AND 14 AND 指纹识别标识 = '是'",
+      "lantancy": "2.776s"
+    },
+    {
+      "id": "523",
+      "query": "续航时间在10到15小时之间、充电功率在60W到100W之间、屏幕面板是OLED的笔记本有哪些？我想看品牌、型号、续航时间、充电功率、屏幕面板类型和电池容量",
+      "predicted_sql": "SELECT 品牌名称 AS 品牌, 型号名称 AS 型号, 电池容量Wh AS 续航时间, 电源适配器功率W AS 充电功率, 屏幕面板类型, 电池容量Wh AS 电池容量 FROM computer_join_main WHERE 电池容量Wh BETWEEN 10 AND 15 AND 电源适配器功率W BETWEEN 60 AND 100 AND 屏幕面板类型 LIKE '%OLED%'",
+      "lantancy": "55.025s"
+    },
+    {
+      "id": "524",
+      "query": "2023年下半年（7月到12月）上市的、电池容量在55到75Wh之间、处理器睿频频率不低于4.5GHz的笔记本有哪些？请列出品牌、型号、上市日期、电池容量、处理器型号和处理器睿频频率",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.上市日期, c.电池容量Wh, c.CPU型号, c.CPU最高睿频GHz FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.上市日期 BETWEEN '2023-07-01' AND '2023-12-31' AND CAST(c.电池容量Wh AS REAL) BETWEEN 55 AND 75 AND CAST(c.CPU最高睿频GHz AS REAL) >= 4.5",
+      "lantancy": "7.490s"
+    },
+    {
+      "id": "525",
+      "query": "显存容量在4到8GB之间、TDP功耗不超过45W、整机重量在1.5到2.0公斤之间的笔记本有哪些？我想看品牌、型号、独立显卡型号、显存容量、TDP功耗、整机重量和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.显卡型号, m.显存容量GB, c.适配器功率W, m.机身重量kg, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.显存容量GB BETWEEN 4 AND 8 AND CAST(c.适配器功率W AS SIGNED) <= 45 AND m.机身重量kg BETWEEN 1.5 AND 2.0",
+      "lantancy": "16.694s"
+    },
+    {
+      "id": "526",
+      "query": "处理器核心数在6到12之间、屏幕亮度不低于350nits、屏幕刷新率在90Hz以上的笔记本都有哪些？帮我列出品牌、型号、处理器型号、处理器核心数、屏幕亮度、屏幕刷新率和屏幕分辨率",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.处理器型号, c.CPU核心数, c.屏幕亮度nit, m.屏幕刷新率Hz, m.屏幕分辨率 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.CPU核心数 BETWEEN 6 AND 12 AND c.屏幕亮度nit >= 350 AND m.屏幕刷新率Hz >= 90",
+      "lantancy": "7.487s"
+    },
+    {
+      "id": "527",
+      "query": "内存频率在5000到6400MHz之间、硬盘容量不低于1024GB、整机重量不超过1.5kg的笔记本有哪些？请列出品牌、型号、内存类型、内存频率、硬盘容量、整机重量和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.内存类型, c.内存频率MHz, m.标配硬盘容量GB, m.机身重量kg, p.日常销售价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE c.内存频率MHz BETWEEN 5000 AND 6400 AND m.标配硬盘容量GB >= 1024 AND m.机身重量kg <= 1.5",
+      "lantancy": "18.201s"
+    },
+    {
+      "id": "528",
+      "query": "屏幕尺寸在13到14英寸之间、机身厚度不超过17mm、USB_C接口数量至少2个的笔记本有哪些？请给出品牌、型号、屏幕尺寸、机身厚度、USB_C接口数量、整机重量和机身材质",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.屏幕尺寸英寸, m.机身厚度mm, m.USB_C接口数量, m.机身重量kg, m.外壳材质 FROM computer_join_main m WHERE m.屏幕尺寸英寸 BETWEEN 13 AND 14 AND m.机身厚度mm <= 17 AND m.USB_C接口数量 >= 2",
+      "lantancy": "2.851s"
+    },
+    {
+      "id": "529",
+      "query": "续航时间在8到15小时之间、充电功率在60到140W之间、并且支持快充的笔记本有哪些？请列出品牌、型号、电池容量、续航时间、充电功率、操作系统和价格",
+      "predicted_sql": "SELECT 品牌名称 AS 品牌, 型号名称 AS 型号, 电池容量Wh AS 电池容量, 电池容量Wh AS 续航时间, 电源适配器功率W AS 充电功率, 操作系统, 官方指导价 AS 价格 FROM computer_join_main WHERE CAST(电池容量Wh AS REAL) BETWEEN 8 AND 15 AND CAST(电源适配器功率W AS REAL) BETWEEN 60 AND 140",
+      "lantancy": "41.065s"
+    },
+    {
+      "id": "530",
+      "query": "2023年下半年（7月到12月）上市的、处理器睿频频率在4.5GHz以上、电池容量在60到90Wh之间的笔记本有哪些？请列出品牌、型号、上市日期、处理器型号、处理器睿频频率、电池容量和续航时间",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.上市日期, c.CPU型号, c.CPU最高睿频GHz, c.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.上市日期 BETWEEN '2023-07-01' AND '2023-12-31' AND CAST(c.CPU最高睿频GHz AS REAL) > 4.5 AND CAST(c.电池容量Wh AS REAL) BETWEEN 60 AND 90",
+      "lantancy": "33.738s"
+    },
+    {
+      "id": "531",
+      "query": "TDP功耗在15到45W之间、处理器缓存在12到24MB之间、价格在8000到15000元的笔记本有哪些？请列出品牌、型号、处理器型号、TDP功耗、处理器缓存、价格和散热方式",
+      "predicted_sql": "SELECT m.品牌名称 AS 品牌, m.型号名称 AS 型号, m.处理器型号, c.适配器功率W AS TDP功耗, NULL AS 处理器缓存, m.官方指导价 AS 价格, NULL AS 散热方式 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.适配器功率W BETWEEN 15 AND 45 AND m.官方指导价 BETWEEN 8000 AND 15000",
+      "lantancy": "0.001s"
+    },
+    {
+      "id": "532",
+      "query": "屏幕亮度在400到600nits之间、屏幕刷新率不低于120Hz、显存容量在4到8GB的笔记本都有哪些？请列出品牌、型号、屏幕面板类型、屏幕亮度、屏幕刷新率、独立显卡型号、显存容量和价格",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.屏幕面板类型, c.屏幕亮度nit, m.屏幕刷新率Hz, c.独显型号, c.独显显存容量GB, p.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE CAST(c.屏幕亮度nit AS REAL) BETWEEN 400 AND 600 AND CAST(m.屏幕刷新率Hz AS INTEGER) >= 120 AND CAST(c.独显显存容量GB AS REAL) BETWEEN 4 AND 8",
+      "lantancy": "5.152s"
+    },
+    {
+      "id": "533",
+      "query": "有哪些笔记本电脑是16GB内存、SSD硬盘、支持快充、而且重量不超过1.5公斤的？",
+      "predicted_sql": "SELECT DISTINCT main.产品标题, main.品牌名称, main.型号名称 FROM computer_join_main main JOIN computer_join_config config ON main.SKU_ID = config.SKU_ID WHERE main.标配内存GB = 16 AND (config.硬盘位1类型 = 'SSD' OR config.硬盘位2类型 = 'SSD') AND main.机身重量kg <= 1.5",
+      "lantancy": "17.275s"
+    },
+    {
+      "id": "534",
+      "query": "帮我找一下Intel处理器、OLED屏幕、带雷电接口、支持杜比音效、而且屏幕刷新率至少120Hz的笔记本都有哪些？",
+      "predicted_sql": "SELECT * FROM computer_join_main WHERE 处理器品牌 = 'Intel' AND 屏幕面板类型 = 'OLED' AND 雷电接口数量 >= 1 AND 屏幕刷新率Hz >= 120",
+      "lantancy": "5.181s"
+    },
+    {
+      "id": "535",
+      "query": "想买一台苹果品牌、续航超过15小时、屏幕亮度不低于500nits、铝合金机身、并且有指纹识别的笔记本，有推荐的吗？",
+      "predicted_sql": "SELECT m.产品标题, m.型号名称, m.SKU编码, c.屏幕亮度nit, m.电池容量Wh, m.外壳材质, m.指纹识别标识 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '苹果' AND m.上市状态 = '在售' AND c.屏幕亮度nit >= 500 AND m.外壳材质 LIKE '%铝合金%' AND m.指纹识别标识 = '是' AND m.电池容量Wh >= 15",
+      "lantancy": "17.748s"
+    },
+    {
+      "id": "536",
+      "query": "我想找一台Windows 11 Pro系统、处理器核心数不少于10核、支持军规认证、有SD卡槽、而且保修3年的商务笔记本，有什么选择？",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题, c.CPU型号, c.CPU核心数, m.保修年限 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.操作系统 = 'Windows 11 Pro' AND c.CPU核心数 >= 10 AND m.保修年限 = 3 AND m.产品定位 = '商务'",
+      "lantancy": "15.866s"
+    },
+    {
+      "id": "537",
+      "query": "帮我筛选一下屏幕尺寸16英寸、分辨率2560×1600、DDR5内存、双风扇散热、并且价格在一万以下的笔记本有哪些？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, m.屏幕分辨率, m.内存类型, c.散热风扇数量, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.屏幕尺寸英寸 = 16 AND m.屏幕分辨率 = '2560×1600' AND m.内存类型 = 'DDR5' AND c.散热风扇数量 = 2 AND m.官方指导价 < 10000",
+      "lantancy": "5.552s"
+    },
+    {
+      "id": "538",
+      "query": "有没有AMD处理器、屏幕色域达到DCI-P3 100%、电池容量80Wh以上、带触控屏、并且支持硬盘扩展的笔记本？",
+      "predicted_sql": "SELECT m.产品标题, m.型号名称, c.CPU型号, c.屏幕色域, c.电池容量Wh, c.屏幕是否触控, m.扩展硬盘槽数量 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE c.CPU品牌 = 'AMD' AND c.屏幕色域 LIKE '%DCI-P3%' AND CAST(c.电池容量Wh AS REAL) > 80 AND c.屏幕是否触控 = '是' AND m.扩展硬盘槽数量 > 0",
+      "lantancy": "10.444s"
+    },
+    {
+      "id": "539",
+      "query": "我想找重量不超过1.5公斤、机身厚度在16mm以内、支持快充、有背光键盘、而且蓝牙版本5.2以上的轻薄笔记本，有哪些可以选？",
+      "predicted_sql": "SELECT 产品标题, 品牌名称, 系列名称, 型号名称, 机身重量kg, 机身厚度mm, 蓝牙版本, 背光键盘标识 FROM computer_join_main WHERE 机身重量kg <= 1.5 AND 机身厚度mm <= 16 AND 背光键盘标识 = '是' AND 蓝牙版本 >= 5.2",
+      "lantancy": "13.936s"
+    },
+    {
+      "id": "540",
+      "query": "我想找一台有OLED屏幕、刷新率120Hz以上、带雷电接口、支持杜比音效、而且硬盘至少1TB的笔记本，有什么推荐？",
+      "predicted_sql": "SELECT 型号名称, SKU编码, 产品标题, 屏幕刷新率Hz, 标配硬盘容量GB, 雷电接口数量 FROM computer_join_main WHERE 屏幕面板类型 = 'OLED' AND 屏幕刷新率Hz >= 120 AND 雷电接口数量 > 0 AND 标配硬盘容量GB >= 1000",
+      "lantancy": "12.597s"
+    },
+    {
+      "id": "541",
+      "query": "帮我找一下Intel处理器、内存至少32GB、有独立显卡、屏幕亮度不低于300nits、并且支持指纹识别的笔记本，价格从低到高排列",
+      "predicted_sql": "SELECT m.产品标题, m.SKU编码, c.独显型号, c.内存总容量GB, c.屏幕亮度nit, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.处理器品牌 = 'Intel' AND c.内存总容量GB >= 32 AND c.独显型号 IS NOT NULL AND c.屏幕亮度nit >= 300 AND m.指纹识别标识 = '是' ORDER BY m.官方指导价 ASC",
+      "lantancy": "11.098s"
+    },
+    {
+      "id": "542",
+      "query": "想买一台2024年上市的、铝合金机身、Wi-Fi 6E无线网卡、摄像头200万像素以上、保修两年及以上的笔记本，有哪些选择？",
+      "predicted_sql": "SELECT m.品牌名称, m.系列名称, m.型号名称, m.产品标题, m.摄像头像素, m.外壳材质, m.保修年限, m.上市日期 FROM computer_join_main m WHERE m.产品类型 = '笔记本电脑' AND m.上市日期 LIKE '2024%' AND m.外壳材质 LIKE '%铝合金%' AND m.无线网卡型号 LIKE '%Wi-Fi 6E%' AND CAST(SUBSTRING_INDEX(m.摄像头像素,'万',1) AS UNSIGNED) >= 200 AND m.保修年限 >= 2",
+      "lantancy": "9.988s"
+    },
+    {
+      "id": "543",
+      "query": "有没有16英寸以上屏幕、处理器核心数不少于12核、显存8GB、支持杜比音效、并且续航时间在8小时以上的游戏本？",
+      "predicted_sql": "SELECT m.产品标题, m.屏幕尺寸英寸, c.CPU核心数, m.显存容量GB, m.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.屏幕尺寸英寸 > 16.0 AND c.CPU核心数 >= 12 AND m.显存容量GB >= 8 AND m.产品定位 = '游戏本'",
+      "lantancy": "11.291s"
+    },
+    {
+      "id": "544",
+      "query": "帮我筛选一下AMD处理器、DDR5内存、屏幕刷新率至少120Hz、有SD卡槽、并且整机重量不超过2公斤的笔记本，按价格从高到低看看",
+      "predicted_sql": "SELECT m.型号名称, c.配置名称, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.处理器品牌 = 'AMD' AND m.内存类型 = 'DDR5' AND m.屏幕刷新率Hz >= 120 AND m.机身重量kg <= 2.0 ORDER BY m.官方指导价 DESC",
+      "lantancy": "20.623s"
+    },
+    {
+      "id": "545",
+      "query": "我想找一台触控屏、防眩光、背光键盘、支持快充、并且机身厚度在18mm以内的轻薄本，要求重量不超过1.5公斤，帮我列出来",
+      "predicted_sql": "SELECT 品牌名称, 系列名称, 型号名称, 触控类型, 背光键盘标识, 机身厚度mm, 机身重量kg FROM computer_join_main WHERE 触控类型 = '触控屏' AND 背光键盘标识 = '是' AND 机身厚度mm <= 18 AND 机身重量kg <= 1.5",
+      "lantancy": "10.902s"
+    },
+    {
+      "id": "546",
+      "query": "我需要一台OLED屏幕、色域达到DCI-P3 100%、电池容量75Wh以上、双风扇散热、有雷电接口的笔记本，要求硬盘至少1TB，帮我看看都有哪些",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题, m.屏幕面板类型, m.电池容量Wh, m.标配硬盘容量GB, c.屏幕色域, c.散热风扇数量, m.雷电接口数量 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.屏幕面板类型 = 'OLED' AND c.屏幕色域 = 'DCI-P3 100%' AND m.电池容量Wh >= 75 AND c.散热风扇数量 = 2 AND m.雷电接口数量 > 0 AND m.标配硬盘容量GB >= 1024",
+      "lantancy": "9.211s"
+    },
+    {
+      "id": "547",
+      "query": "帮我找一下Windows 11 Pro系统、Intel处理器、内存至少16GB、有指纹识别、支持军规认证、并且带雷电接口的商务笔记本，价格在1万以内的有哪些？",
+      "predicted_sql": "SELECT DISTINCT m.品牌名称, m.型号名称, m.SKU编码, m.处理器型号, c.内存总容量GB, m.雷电接口数量, p.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.操作系统 = 'Windows 11 Pro' AND m.处理器品牌 = 'Intel' AND c.内存总容量GB >= 16 AND m.指纹识别标识 = '是' AND m.产品定位 LIKE '%商务%' AND m.雷电接口数量 > 0 AND p.官方指导价 <= 10000",
+      "lantancy": "12.943s"
+    },
+    {
+      "id": "548",
+      "query": "我想找还在售的戴尔笔记本里，配置内存总容量至少64GB、并且在京东自营渠道出现过成交记录的有哪些？请按官方指导价从低到高列出型号名称、SKU编码、内存总容量GB和官方指导价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, c.内存总容量GB, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '戴尔' AND m.上市状态 = '在售' AND c.内存总容量GB >= 64 AND p.渠道名称 = '京东自营' ORDER BY m.官方指导价 ASC",
+      "lantancy": "3.116s"
+    },
+    {
+      "id": "549",
+      "query": "想买还在售的LG笔记本：屏幕刷新率至少240Hz，而且配置里的屏幕亮度不低于400nit的有哪些？请按官方指导价从低到高列出型号名称、SKU编码、屏幕刷新率Hz、屏幕亮度nit和官方指导价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, m.屏幕刷新率Hz, c.屏幕亮度nit, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = 'LG' AND m.上市状态 = '在售' AND m.屏幕刷新率Hz >= 240 AND c.屏幕亮度nit >= 400 ORDER BY m.官方指导价 ASC",
+      "lantancy": "5.414s"
+    },
+    {
+      "id": "550",
+      "query": "我想找还在售的惠普笔记本里，配置是锐龙9 8945HS、并且在“京东自营”渠道有过成交记录的型号有哪些？按官方指导价从高到低列出型号名称、SKU编码、CPU型号和官方指导价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, c.CPU型号, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.上市状态 = '在售' AND m.品牌名称 = '惠普' AND c.CPU型号 = '锐龙9 8945HS' AND p.渠道名称 = '京东自营' ORDER BY m.官方指导价 DESC",
+      "lantancy": "5.288s"
+    },
+    {
+      "id": "551",
+      "query": "想挑几款还在售的“苹果”笔记本：配置里屏幕亮度至少400nit，并且在“京东自营”渠道有过成交记录的有哪些？请按成交均价从低到高列出型号名称、SKU编码、屏幕亮度nit和成交均价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, c.屏幕亮度nit, p.成交均价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '苹果' AND m.上市状态 = '在售' AND c.屏幕亮度nit >= 400 AND p.渠道名称 = '京东自营' ORDER BY p.成交均价 ASC",
+      "lantancy": "3.990s"
+    },
+    {
+      "id": "552",
+      "query": "我想找还在售的“小米”笔记本里，配置的CPU线程数不少于20线程、并且在“线下零售”渠道有过成交记录的型号有哪些？请按成交均价从低到高列出型号名称、SKU编码、CPU线程数和成交均价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, c.CPU线程数, p.成交均价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '小米' AND m.上市状态 = '在售' AND c.CPU线程数 >= 20 AND p.渠道名称 = '线下零售' ORDER BY p.成交均价 ASC",
+      "lantancy": "3.073s"
+    },
+    {
+      "id": "553",
+      "query": "我想找目前还在售的“雷蛇”笔记本里，配置的屏幕亮度至少500nit、并且在“天猫旗舰店”渠道有过成交记录的型号有哪些？请按成交均价从低到高列出型号名称、SKU编码、屏幕亮度nit和成交均价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, c.屏幕亮度nit, p.成交均价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '雷蛇' AND m.上市状态 = '在售' AND c.屏幕亮度nit >= 500 AND p.渠道名称 = '天猫旗舰店' ORDER BY p.成交均价 ASC",
+      "lantancy": "3.196s"
+    },
+    {
+      "id": "554",
+      "query": "想看看目前还在售的戴尔笔记本里，有独立显卡且独显显存容量不少于8GB，并且在“京东自营”渠道有过成交记录的型号有哪些？请按成交均价从低到高列出型号名称、SKU编码、独显显存容量GB和成交均价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, c.独显显存容量GB, p.成交均价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '戴尔' AND m.上市状态 = '在售' AND c.独显显存容量GB >= 8 AND p.渠道名称 = '京东自营' ORDER BY p.成交均价 ASC",
+      "lantancy": "11.504s"
+    },
+    {
+      "id": "555",
+      "query": "我想挑目前还在售的“荣耀”笔记本，要求屏幕是高刷（配置里标记为是），并且在“京东自营”渠道有过成交记录的都有哪些？请按成交均价从低到高列出型号名称、SKU编码、屏幕是否高刷和成交均价。",
+      "predicted_sql": "SELECT m.型号名称, m.SKU编码, c.屏幕是否高刷, p.成交均价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '荣耀' AND m.上市状态 = '在售' AND c.屏幕是否高刷 = '是' AND p.渠道名称 = '京东自营' ORDER BY p.成交均价 ASC",
+      "lantancy": "3.064s"
+    },
+    {
+      "id": "556",
+      "query": "我想查一下京东自营渠道在2025-04-02这天，上市状态为“在售”的笔记本里，券后价最低的前5个SKU分别是什么？请给出品牌名称、产品标题、SKU编码和券后价。",
+      "predicted_sql": "SELECT m.品牌名称, m.产品标题, m.SKU编码, p.券后价 FROM computer_join_price p JOIN computer_join_main m ON p.笔记本ID = m.笔记本ID AND p.SKU_ID = m.SKU_ID WHERE p.渠道名称 = '京东自营' AND p.业务日期 = '2025-04-02' AND m.上市状态 = '在售' ORDER BY p.券后价 ASC LIMIT 5",
+      "lantancy": "3.316s"
+    },
+    {
+      "id": "557",
+      "query": "帮我找出在售的荣耀笔记本里，屏幕亮度不低于500nit并且支持Wi‑Fi 6E的SKU有哪些？请列出SKU编码、产品标题、屏幕亮度nit和WiFi标准。",
+      "predicted_sql": "SELECT m.SKU编码, m.产品标题, c.屏幕亮度nit, c.WiFi标准 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '荣耀' AND m.上市状态 = '在售' AND c.屏幕亮度nit >= 500 AND c.WiFi标准 = 'Wi-Fi 6E'",
+      "lantancy": "3.098s"
+    },
+    {
+      "id": "558",
+      "query": "我想看看京东自营渠道在2025-04-02这天券后价不超过3000元的笔记本有哪些？请把品牌名称、产品标题、SKU编码和券后价列出来，并按券后价从低到高排序。",
+      "predicted_sql": "SELECT m.品牌名称, m.产品标题, m.SKU编码, p.券后价 FROM computer_join_price p JOIN computer_join_main m ON p.SKU_ID = m.SKU_ID AND p.笔记本ID = m.笔记本ID WHERE p.渠道名称 = '京东自营' AND p.业务日期 = '2025-04-02' AND p.券后价 <= 3000 ORDER BY p.券后价 ASC",
+      "lantancy": "3.241s"
+    },
+    {
+      "id": "559",
+      "query": "帮我筛一下2025-04-03这天在京东自营卖的在售笔记本里，券后价不超过5000元并且内存总容量至少16GB的SKU有哪些？请返回品牌名称、SKU编码、产品标题、内存总容量GB和券后价，并按券后价从低到高排。",
+      "predicted_sql": "SELECT m.品牌名称, m.SKU编码, m.产品标题, c.内存总容量GB, p.券后价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON p.笔记本ID = m.笔记本ID AND p.SKU_ID = m.SKU_ID WHERE p.业务日期 = '2025-04-03' AND p.渠道名称 = '京东自营' AND m.上市状态 = '在售' AND p.券后价 <= 5000 AND CAST(c.内存总容量GB AS REAL) >= 16 ORDER BY p.券后价 ASC",
+      "lantancy": "2.838s"
+    },
+    {
+      "id": "560",
+      "query": "我想看看2025-04-07这天在天猫旗舰店卖的在售笔记本里，券后价不超过4500元且内存总容量至少32GB的有哪些？请给出品牌名称、SKU编码、产品标题、内存总容量GB和券后价，并按券后价从低到高排序。",
+      "predicted_sql": "SELECT m.品牌名称, m.SKU编码, m.产品标题, c.内存总容量GB, p.券后价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON c.笔记本ID = p.笔记本ID AND c.配置ID = p.配置ID WHERE m.上市状态 = '在售' AND p.业务日期 = '2025-04-07' AND p.渠道名称 = '天猫旗舰店' AND p.券后价 <= 4500 AND c.内存总容量GB >= 32 ORDER BY p.券后价 ASC",
+      "lantancy": "9.723s"
+    },
+    {
+      "id": "561",
+      "query": "我想找出在售的小米笔记本里，配置表显示内存总容量至少32GB、并且在2025-04-07这天天猫旗舰店的券后价不高于9000元的SKU有哪些？请列出SKU编码、产品标题、内存总容量GB和券后价，并按券后价从低到高排序。",
+      "predicted_sql": "SELECT m.SKU编码, m.产品标题, c.内存总容量GB, p.券后价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '小米' AND m.上市状态 = '在售' AND c.内存总容量GB >= 32 AND p.业务日期 = '2025-04-07' AND p.渠道名称 = '天猫旗舰店' AND p.券后价 <= 9000 ORDER BY p.券后价 ASC",
+      "lantancy": "3.570s"
+    },
+    {
+      "id": "562",
+      "query": "想查下2025-04-02这天在天猫旗舰店卖的宏碁在售笔记本里，配置内存总容量至少24GB且屏幕亮度不低于350nit的有哪些？请列出SKU编码、产品标题、内存总容量GB、屏幕亮度nit和券后价，并按券后价从低到高排序。",
+      "predicted_sql": "SELECT m.SKU编码, m.产品标题, c.内存总容量GB, c.屏幕亮度nit, p.券后价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON p.笔记本ID = m.笔记本ID AND p.配置ID = c.配置ID WHERE m.品牌名称 = '宏碁' AND m.上市状态 = '在售' AND p.业务日期 = '2025-04-02' AND p.渠道名称 = '天猫旗舰店' AND c.内存总容量GB >= 24 AND c.屏幕亮度nit >= 350 ORDER BY p.券后价 ASC",
+      "lantancy": "7.907s"
+    },
+    {
+      "id": "563",
+      "query": "戴尔 Studio 1557 这款笔记本的主要参数和配置是什么（包括屏幕尺寸、处理器型号、显卡型号、内存总容量、硬盘位1容量）？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, m.处理器型号, m.显卡型号, c.配置名称, c.内存总容量GB, c.硬盘位1容量GB FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'Studio 1557'",
+      "lantancy": "2.874s"
+    },
+    {
+      "id": "564",
+      "query": "帮我把“三星 NP950XCJ-K02US”这款笔记本的关键信息查出来：主表里的产品标题、上市状态和上市日期、屏幕尺寸与分辨率、处理器型号、显卡型号；再把它对应配置里的配置名称、CPU型号、内存总容量和硬盘位1容量也一起列出来。",
+      "predicted_sql": "SELECT m.产品标题, m.上市状态, m.上市日期, m.屏幕尺寸英寸, m.屏幕分辨率, m.处理器型号, m.显卡型号, c.配置名称, c.CPU型号, c.内存总容量GB, c.硬盘位1容量GB FROM computer_join_main m INNER JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.品牌名称 = '三星' AND m.型号名称 = 'NP950XCJ-K02US'",
+      "lantancy": "2.560s"
+    },
+    {
+      "id": "565",
+      "query": "帮我把“苹果 MacBook Pro 14英寸 M3”这款笔记本的基本信息和它当前有效的配置参数一起查出来：包括品牌、系列、型号、产品标题、产品类型、上市状态、上市日期、屏幕尺寸和分辨率、处理器型号、显卡型号，以及配置名称、CPU型号、内存总容量和硬盘位1容量。",
+      "predicted_sql": "SELECT m.品牌名称, m.系列名称, m.型号名称, m.产品标题, m.产品类型, m.上市状态, m.上市日期, m.屏幕尺寸英寸, m.屏幕分辨率, m.处理器型号, m.显卡型号, c.配置名称, c.CPU型号, c.内存总容量GB, c.硬盘位1容量GB FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'MacBook Pro 14英寸 M3' AND m.品牌名称 = '苹果'",
+      "lantancy": "2.625s"
+    },
+    {
+      "id": "566",
+      "query": "我想了解“联想 R9000X”这款笔记本的基本信息，以及它当前处于有效状态的配置都有哪些（配置名称、CPU型号、内存总容量和硬盘位1容量）？",
+      "predicted_sql": "SELECT m.品牌名称, m.系列名称, m.型号名称, m.产品标题, m.上市状态, m.上市日期, m.屏幕尺寸英寸, m.屏幕分辨率, m.处理器型号, m.显卡型号, c.配置名称, c.CPU型号, c.内存总容量GB, c.硬盘位1容量GB FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.品牌名称 = '联想' AND m.型号名称 = 'R9000X' AND c.配置状态 = '有效'",
+      "lantancy": "4.298s"
+    },
+    {
+      "id": "567",
+      "query": "帮我查一下“惠普 EliteBook 840 G10”这款笔记本的主要信息，以及它当前有效的配置参数（配置名称、CPU型号、内存总容量和硬盘位1容量）分别是多少？",
+      "predicted_sql": "SELECT m.*, c.配置名称, c.CPU型号, c.内存总容量GB, c.硬盘位1容量GB FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'EliteBook 840 G10'",
+      "lantancy": "5.373s"
+    },
+    {
+      "id": "568",
+      "query": "帮我查一下三星 Galaxy Book3 Ultra 16 这款笔记本的屏幕响应时间是多少毫秒？",
+      "predicted_sql": "SELECT m.型号名称, c.屏幕响应时间ms FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'Galaxy Book3 Ultra 16'",
+      "lantancy": "2.331s"
+    },
+    {
+      "id": "569",
+      "query": "三星 NP940XFG-KC1CN 这款笔记本的配置里，WiFi标准是什么？",
+      "predicted_sql": "SELECT m.型号名称, c.WiFi标准 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = 'NP940XFG-KC1CN'",
+      "lantancy": "1.989s"
+    },
+    {
+      "id": "570",
+      "query": "能查一下小米 X 14 Ultra 2023款 这款笔记本的配置里内存频率是多少MHz？",
+      "predicted_sql": "SELECT m.型号名称, c.内存频率MHz FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = '小米 X 14 Ultra 2023款'",
+      "lantancy": "1.645s"
+    },
+    {
+      "id": "571",
+      "query": "想查一下机械革命 曙光16Max 这款笔记本对应的配置里，WiFi 标准是什么？",
+      "predicted_sql": "SELECT m.型号名称, c.WiFi标准 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = '曙光16Max'",
+      "lantancy": "1.936s"
+    },
+    {
+      "id": "572",
+      "query": "华硕 G634JZ 这款笔记本的官方指导价是多少？",
+      "predicted_sql": "SELECT 官方指导价 FROM computer_join_main WHERE 型号名称 = 'G634JZ'",
+      "lantancy": "2.493s"
+    },
+    {
+      "id": "573",
+      "query": "戴尔 XPS 14 9440 这款笔记本在配置里标注的屏幕亮度是多少nit？",
+      "predicted_sql": "SELECT m.型号名称, c.屏幕亮度nit FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = 'XPS 14 9440'",
+      "lantancy": "2.448s"
+    },
+    {
+      "id": "574",
+      "query": "帮我查下 HP DragonFly G4 5G 这款笔记本的配置里，电池芯数是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.电池芯数 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 = 'HP DragonFly G4 5G'",
+      "lantancy": "3.017s"
+    },
+    {
+      "id": "575",
+      "query": "我想查一下荣耀 MagicBook 16s 2023 这款笔记本在配置表里标注的内存插槽数量是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.内存插槽数量 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'MagicBook 16s 2023'",
+      "lantancy": "2.261s"
+    },
+    {
+      "id": "576",
+      "query": "联想 小新Pro 16 2024 这款笔记本在配置里写的独显显存容量是多少GB？",
+      "predicted_sql": "SELECT c.独显显存容量GB FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.型号名称 = '小新Pro 16 2024'",
+      "lantancy": "3.449s"
+    },
+    {
+      "id": "577",
+      "query": "雷蛇 Blade 14 (2021) 这款笔记本的屏幕面板类型、显存容量、内存总容量，以及在天猫旗舰店最新一天的成交均价分别是多少？",
+      "predicted_sql": "SELECT m.屏幕面板类型, c.独显显存容量GB, c.内存总容量GB, p.成交均价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID AND m.SKU_ID = p.SKU_ID WHERE m.型号名称 = 'Blade 14 (2021)' AND p.渠道名称 = '天猫旗舰店' ORDER BY p.业务日期 DESC LIMIT 1",
+      "lantancy": "13.450s"
+    },
+    {
+      "id": "578",
+      "query": "荣耀 MagicBook Slim 16 Ultra 这款笔记本的屏幕面板类型、屏幕色域、屏幕亮度、CPU型号、内存总容量和电池容量分别是多少？",
+      "predicted_sql": "SELECT m.屏幕面板类型, c.屏幕色域, c.屏幕亮度nit, c.CPU型号, c.内存总容量GB, c.电池容量Wh FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 = 'MagicBook Slim 16 Ultra'",
+      "lantancy": "3.683s"
+    },
+    {
+      "id": "579",
+      "query": "雷蛇 Blade 15 Advanced (2022) 这款笔记本的CPU型号、内存总容量、硬盘位1容量，以及在天猫旗舰店最新一天的券后价和成交均价是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号, c.内存总容量GB, c.硬盘位1容量GB, p.券后价, p.成交均价, p.业务日期 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID AND m.SKU_ID = p.SKU_ID WHERE m.型号名称 = 'Blade 15 Advanced (2022)' AND p.渠道名称 = '天猫旗舰店' AND p.业务日期 = (SELECT MAX(p2.业务日期) FROM computer_join_price p2 WHERE p2.笔记本ID = m.笔记本ID AND p2.SKU_ID = m.SKU_ID AND p2.渠道名称 = '天猫旗舰店')",
+      "lantancy": "3.813s"
+    },
+    {
+      "id": "580",
+      "query": "戴尔 7400 这款笔记本的CPU型号、内存总容量、硬盘位1容量，以及在天猫旗舰店最新一天的活动销售价和当日销量分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号, c.内存总容量GB, c.硬盘位1容量GB, p.业务日期, p.活动销售价, p.当日销量 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.品牌名称 = '戴尔' AND m.型号名称 = '7400' AND p.渠道名称 = '天猫旗舰店' AND p.业务日期 = (SELECT MAX(p2.业务日期) FROM computer_join_price p2 WHERE p2.SKU_ID = m.SKU_ID AND p2.渠道名称 = '天猫旗舰店')",
+      "lantancy": "4.255s"
+    },
+    {
+      "id": "581",
+      "query": "惠普 OMEN Transcend 16-u0001TX 这款笔记本的屏幕面板类型、显卡型号、内存总容量是多少？另外它在天猫旗舰店最新一天的券后价和当日销量分别是多少？",
+      "predicted_sql": "SELECT m.屏幕面板类型, m.显卡型号, c.内存总容量GB, p.券后价, p.当日销量 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.SKU_ID = p.SKU_ID WHERE m.型号名称 = 'OMEN Transcend 16-u0001TX' AND m.品牌名称 = '惠普' AND p.渠道名称 = '天猫旗舰店' AND p.业务日期 = (SELECT MAX(p2.业务日期) FROM computer_join_price p2 WHERE p2.SKU_ID = m.SKU_ID AND p2.渠道名称 = '天猫旗舰店')",
+      "lantancy": "4.105s"
+    },
+    {
+      "id": "582",
+      "query": "雷蛇 Razer Book 13 4K (2022) 这款笔记本的屏幕尺寸、屏幕分辨率、CPU型号、内存总容量、硬盘位1容量是多少？另外在深圳线下门店最新一天的券后价和当日销量分别是多少？",
+      "predicted_sql": "SELECT m.屏幕尺寸英寸, m.屏幕分辨率, c.CPU型号, c.内存总容量GB, c.硬盘位1容量GB, p.券后价, p.当日销量 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID AND m.SKU_ID = p.SKU_ID WHERE m.型号名称 = 'Razer Book 13 4K (2022)' AND p.城市名称 = '深圳' AND p.渠道名称 = '线下门店' AND p.业务日期 = (SELECT MAX(p2.业务日期) FROM computer_join_price p2 WHERE p2.笔记本ID = m.笔记本ID AND p2.SKU_ID = m.SKU_ID AND p2.城市名称 = '深圳' AND p2.渠道名称 = '线下门店')",
+      "lantancy": "7.473s"
+    },
+    {
+      "id": "583",
+      "query": "苹果 MacBook Slim 14 M4 Pro 这款笔记本的屏幕尺寸、屏幕分辨率、CPU型号、内存总容量，以及在京东自营最新一天的券后价和当日销量分别是多少？",
+      "predicted_sql": "SELECT m.屏幕尺寸英寸, m.屏幕分辨率, m.处理器型号 AS CPU型号, c.内存总容量GB, p.券后价, p.当日销量 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID AND m.SKU_ID = p.SKU_ID WHERE m.型号名称 = 'MacBook Slim 14 M4 Pro' AND p.业务日期 = (SELECT MAX(p2.业务日期) FROM computer_join_price p2 WHERE p2.笔记本ID = m.笔记本ID AND p2.SKU_ID = m.SKU_ID AND p2.渠道名称 = '京东自营') AND p.渠道名称 = '京东自营'",
+      "lantancy": "4.767s"
+    },
+    {
+      "id": "584",
+      "query": "帮我对比一下“LG 14Z90RT-G.AA85C”和“HP DragonFly G4”这两款笔记本的CPU型号、显卡型号以及官方指导价分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号, c.独显型号 AS 显卡型号, MAX(p.官方指导价) AS 官方指导价 FROM computer_join_main m INNER JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID INNER JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID WHERE m.型号名称 IN ('LG 14Z90RT-G.AA85C', 'HP DragonFly G4') GROUP BY m.型号名称, c.CPU型号, c.独显型号",
+      "lantancy": "8.550s"
+    },
+    {
+      "id": "585",
+      "query": "帮我对比一下“MagicBook Pro 16 旗舰版”和“Yoga 7i Gen 9”这两款笔记本的机身重量、CPU核心数以及内存总容量分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.机身重量kg, c.CPU核心数, c.内存总容量GB FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('MagicBook Pro 16 旗舰版', 'Yoga 7i Gen 9')",
+      "lantancy": "2.650s"
+    },
+    {
+      "id": "586",
+      "query": "想对比一下“15Z90RT-K.AA55C”和“NP930XCJ-K01US”这两款笔记本的屏幕尺寸、机身重量，以及它们对应配置里的CPU型号分别是什么？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕尺寸英寸, m.机身重量kg, c.CPU型号 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 IN ('15Z90RT-K.AA55C','NP930XCJ-K01US')",
+      "lantancy": "2.580s"
+    },
+    {
+      "id": "587",
+      "query": "想对比一下“ProBook 640 G10”和“极智15 Air”这两款笔记本的屏幕面板类型、屏幕刷新率，以及它们对应配置里的内存总容量分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕面板类型, m.屏幕刷新率Hz, c.内存总容量GB FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID WHERE m.型号名称 IN ('ProBook 640 G10','极智15 Air')",
+      "lantancy": "3.055s"
+    },
+    {
+      "id": "588",
+      "query": "我想对比一下“RedmiBook Air 14 Ultra”和“16Z90RT-G.AA55C”这两款笔记本的电池容量、机身重量，以及它们对应配置里的适配器功率分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.电池容量Wh, m.机身重量kg, c.适配器功率W FROM computer_join_main m INNER JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 IN ('RedmiBook Air 14 Ultra', '16Z90RT-G.AA55C')",
+      "lantancy": "2.796s"
+    },
+    {
+      "id": "589",
+      "query": "帮我对比一下“X1 Carbon Gen 12”和“Blade 15 Base Edition”这两款笔记本的屏幕分辨率、机身重量，以及它们对应配置里的硬盘位1容量分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.屏幕分辨率, m.机身重量kg, c.硬盘位1容量GB FROM computer_join_main m INNER JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 IN ('X1 Carbon Gen 12', 'Blade 15 Base Edition')",
+      "lantancy": "2.624s"
+    },
+    {
+      "id": "590",
+      "query": "帮我对比一下“雷霆Turbo”和“Blade 15 Lite (2020)”这两款笔记本在 2025-04-05 当天的成交均价、当日销量，以及它们配置里的内存总容量分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, AVG(p.成交均价) AS 成交均价, SUM(p.当日销量) AS 当日销量, AVG(c.内存总容量GB) AS 内存总容量 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID AND m.SKU_ID = c.SKU_ID JOIN computer_join_price p ON m.笔记本ID = p.笔记本ID AND m.SKU_ID = p.SKU_ID WHERE m.型号名称 IN ('雷霆Turbo', 'Blade 15 Lite (2020)') AND p.业务日期 = '2025-04-05' GROUP BY m.型号名称",
+      "lantancy": "9.320s"
+    },
+    {
+      "id": "591",
+      "query": "帮我对比一下“NP730QFG-KC2FR”和“MagicBook V 16 Plus 2024”这两款笔记本的显卡型号、屏幕刷新率，以及它们配置里的内存总容量分别是多少？",
+      "predicted_sql": "SELECT m.型号名称, m.显卡型号, m.屏幕刷新率Hz, c.内存总容量GB FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.型号名称 IN ('NP730QFG-KC2FR', 'MagicBook V 16 Plus 2024')",
+      "lantancy": "3.997s"
+    },
+    {
+      "id": "592",
+      "query": "我想找出WiFi标准是“Wi-Fi 7”，而且内存总容量正好是64GB的笔记本都有哪几款？请按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.WiFi标准 = 'Wi-Fi 7' AND c.内存总容量GB = 64 ORDER BY m.官方指导价 DESC",
+      "lantancy": "3.023s"
+    },
+    {
+      "id": "593",
+      "query": "想筛选一下：独显型号是“GeForce RTX 4060”，并且WiFi标准为“Wi-Fi 6”的笔记本有哪些？请按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.独显型号 = 'GeForce RTX 4060' AND c.WiFi标准 = 'Wi-Fi 6' ORDER BY m.官方指导价 DESC",
+      "lantancy": "2.927s"
+    },
+    {
+      "id": "594",
+      "query": "我想找出屏幕面板供应商是“京东方”，并且内存总容量是64GB、WiFi标准为“Wi-Fi 7”的笔记本都有哪几款？请按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.屏幕面板供应商 = '京东方' AND c.内存总容量GB = 64 AND c.WiFi标准 = 'Wi-Fi 7' ORDER BY m.官方指导价 DESC",
+      "lantancy": "3.996s"
+    },
+    {
+      "id": "595",
+      "query": "我想找出配置里WiFi标准是“Wi-Fi 7”，并且屏幕面板供应商为“群创”的笔记本都有哪几款？请按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.WiFi标准 = 'Wi-Fi 7' AND c.屏幕面板供应商 = '群创' ORDER BY m.官方指导价 DESC",
+      "lantancy": "1.903s"
+    },
+    {
+      "id": "596",
+      "query": "我想挑一下配置里内存总容量是64GB、并且屏幕面板供应商为“三星显示”的笔记本都有哪几款？按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.内存总容量GB = 64 AND c.屏幕面板供应商 = '三星显示' ORDER BY m.官方指导价 DESC",
+      "lantancy": "2.324s"
+    },
+    {
+      "id": "597",
+      "query": "我想找出配置里屏幕面板供应商是“友达”，并且WiFi标准为“Wi-Fi 6”的笔记本有哪些？请按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, m.产品标题, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE c.屏幕面板供应商 = '友达' AND c.WiFi标准 = 'Wi-Fi 6' ORDER BY m.官方指导价 DESC",
+      "lantancy": "3.251s"
+    },
+    {
+      "id": "598",
+      "query": "想筛选一下：在售的华硕笔记本里，屏幕刷新率达到165Hz的型号有哪些？把型号名称、屏幕尺寸英寸和官方指导价列出来，并按官方指导价从高到低排序。",
+      "predicted_sql": "SELECT 型号名称, 屏幕尺寸英寸, 官方指导价 FROM computer_join_main WHERE 品牌名称 = '华硕' AND 上市状态 = '在售' AND 屏幕刷新率Hz >= 165 ORDER BY 官方指导价 DESC",
+      "lantancy": "2.478s"
+    },
+    {
+      "id": "599",
+      "query": "我想看看苹果目前在售、并且配置里写的是 Wi-Fi 6E 的笔记本都有哪些？把型号名称、CPU型号、内存总容量GB和官方指导价列出来，按内存总容量从高到低排。",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号, c.内存总容量GB, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.品牌名称 = '苹果' AND m.上市状态 = '在售' AND c.WiFi标准 = 'Wi-Fi 6E' ORDER BY c.内存总容量GB DESC",
+      "lantancy": "2.664s"
+    },
+    {
+      "id": "600",
+      "query": "想筛一下宏碁目前在售、屏幕刷新率是165Hz的笔记本都有哪些？把每个型号的型号名称、CPU型号、WiFi标准和官方指导价列出来，并按官方指导价从高到低排序。",
+      "predicted_sql": "SELECT m.型号名称, c.CPU型号, c.WiFi标准, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.笔记本ID = c.笔记本ID WHERE m.品牌名称 = '宏碁' AND m.上市状态 = '在售' AND m.屏幕刷新率Hz = 165 ORDER BY m.官方指导价 DESC",
+      "lantancy": "3.804s"
+    },
+    {
+      "id": "601",
+      "query": "我想看看目前在售、并且配置里支持Wi-Fi 7的笔记本有哪些？请把品牌名称、型号名称、CPU型号、内存总容量GB和机身重量kg列出来，并按机身重量从轻到重排序。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.CPU型号, c.内存总容量GB, m.机身重量kg FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.上市状态 = '在售' AND c.WiFi标准 = 'Wi-Fi 7' ORDER BY m.机身重量kg ASC",
+      "lantancy": "4.366s"
+    },
+    {
+      "id": "602",
+      "query": "我想找出目前在售、并且配置里CPU核心数不少于12核、内存总容量不低于32GB的笔记本有哪些？请列出品牌名称、型号名称、CPU型号、CPU核心数、内存总容量GB和官方指导价，并按官方指导价从低到高排序。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.CPU型号, c.CPU核心数, c.内存总容量GB, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.上市状态 = '在售' AND c.CPU核心数 >= 12 AND c.内存总容量GB >= 32 ORDER BY m.官方指导价 ASC",
+      "lantancy": "3.886s"
+    },
+    {
+      "id": "603",
+      "query": "我想找出目前在售、并且配置里电池容量Wh不少于80、同时WiFi标准是“Wi-Fi 7”的笔记本有哪些？请列出品牌名称、型号名称、CPU型号、电池容量Wh和机身重量kg，并按机身重量从轻到重排序。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.CPU型号, c.电池容量Wh, m.机身重量kg FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.上市状态 = '在售' AND c.电池容量Wh >= 80 AND c.WiFi标准 = 'Wi-Fi 7' ORDER BY m.机身重量kg ASC",
+      "lantancy": "3.380s"
+    },
+    {
+      "id": "604",
+      "query": "我想筛选出目前在售、并且配置里的电池容量Wh不少于80的笔记本，能帮我列出它们的品牌名称、型号名称、CPU型号、内存总容量GB和机身重量kg吗？按机身重量从轻到重排。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.CPU型号, c.内存总容量GB, m.机身重量kg FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.上市状态 = '在售' AND CAST(c.电池容量Wh AS REAL) >= 80 ORDER BY m.机身重量kg ASC",
+      "lantancy": "5.095s"
+    },
+    {
+      "id": "605",
+      "query": "我想筛选出目前在售、并且配置里内存总容量至少是64GB、同时屏幕亮度不低于500nit的笔记本。请列出品牌名称、型号名称、CPU型号、内存总容量GB、屏幕亮度nit和官方指导价，并按官方指导价从低到高排序。",
+      "predicted_sql": "SELECT m.品牌名称, m.型号名称, c.CPU型号, CAST(c.内存总容量GB AS REAL) AS 内存总容量GB, CAST(c.屏幕亮度nit AS REAL) AS 屏幕亮度nit, m.官方指导价 FROM computer_join_main m JOIN computer_join_config c ON m.SKU_ID = c.SKU_ID WHERE m.上市状态 = '在售' AND CAST(c.内存总容量GB AS REAL) >= 64 AND CAST(c.屏幕亮度nit AS REAL) >= 500 ORDER BY m.官方指导价 ASC",
+      "lantancy": "6.177s"
+    },
+    {
+      "id": "606",
+      "query": "在2025年4月的京东平台上，按单日当日销量从高到低排序，当日销量最高的前5条交易记录对应的是哪些笔记本？请返回业务日期、品牌名称、型号名称和当日销量。",
+      "predicted_sql": "SELECT p.业务日期, m.品牌名称, m.型号名称, p.当日销量 FROM computer_join_price p JOIN computer_join_main m ON p.SKU_ID = m.SKU_ID WHERE p.平台名称 = '京东' AND p.年 = 2025 AND p.月 = 4 ORDER BY p.当日销量 DESC LIMIT 5",
+      "lantancy": "1.685s"
+    },
+    {
+      "id": "607",
+      "query": "在2025年4月的天猫平台上，按单日当日销售额从高到低排序，当日销售额最高的前5条记录对应的是哪些笔记本？请返回业务日期、品牌名称、型号名称和当日销售额。",
+      "predicted_sql": "SELECT p.业务日期, m.品牌名称, m.型号名称, p.当日销售额 FROM computer_join_price p JOIN computer_join_main m ON p.笔记本ID = m.笔记本ID WHERE p.平台名称 = '天猫' AND p.年 = 2025 AND p.月 = 4 ORDER BY p.当日销售额 DESC LIMIT 5",
+      "lantancy": "4.643s"
+    },
+    {
+      "id": "608",
+      "query": "在2025年4月的京东平台上，按单日最低成交价从低到高排，最低成交价最低的前5条记录对应的笔记本是哪几款？请返回业务日期、品牌名称、型号名称和最低成交价。",
+      "predicted_sql": "SELECT p.业务日期, m.品牌名称, m.型号名称, p.最低成交价 FROM computer_join_price p JOIN computer_join_main m ON p.笔记本ID = m.笔记本ID WHERE p.平台名称 = '京东' AND p.年 = 2025 AND p.月 = 4 ORDER BY p.最低成交价 ASC LIMIT 5",
+      "lantancy": "2.116s"
+    },
+    {
+      "id": "609",
+      "query": "在2025年4月的线下门店平台里，按单日最高成交价从高到低排，最高成交价最高的前5条交易记录对应的笔记本有哪些？请返回业务日期、城市名称、品牌名称、型号名称和最高成交价。",
+      "predicted_sql": "SELECT p.业务日期, p.城市名称, m.品牌名称, m.型号名称, p.最高成交价 FROM computer_join_price p JOIN computer_join_main m ON p.SKU_ID = m.SKU_ID WHERE p.平台名称 = '线下门店' AND p.年 = 2025 AND p.月 = 4 ORDER BY p.最高成交价 DESC LIMIT 5",
+      "lantancy": "4.438s"
+    },
+    {
+      "id": "610",
+      "query": "在2025年4月的京东平台上，按单日库存周转天数从高到低排序，库存周转天数最高的前5条交易记录对应的是哪些笔记本？请返回业务日期、品牌名称、型号名称和库存周转天数。",
+      "predicted_sql": "SELECT p.业务日期, m.品牌名称, m.型号名称, p.库存周转天数 FROM computer_join_price p JOIN computer_join_main m ON p.笔记本ID = m.笔记本ID WHERE p.平台名称 = '京东' AND p.年 = 2025 AND p.月 = 4 ORDER BY p.库存周转天数 DESC LIMIT 5",
+      "lantancy": "2.112s"
+    },
+    {
+      "id": "611",
+      "query": "在2025年4月的京东平台上，按单日毛利额从高到低排序，毛利额最高的前5条交易记录对应的是哪些笔记本？请返回业务日期、品牌名称、型号名称和毛利额。",
+      "predicted_sql": "SELECT p.业务日期, m.品牌名称, m.型号名称, p.毛利额 FROM computer_join_price p JOIN computer_join_main m ON p.笔记本ID = m.笔记本ID WHERE p.平台名称 = '京东' AND p.年 = 2025 AND p.月 = 4 ORDER BY p.毛利额 DESC LIMIT 5",
+      "lantancy": "2.918s"
+    },
+    {
+      "id": "612",
+      "query": "在2025年4月的天猫平台上，按单日当日销量从高到低排序，当日销量最高的前5条记录对应的是哪些笔记本？请返回业务日期、品牌名称、型号名称和当日销量。",
+      "predicted_sql": "SELECT p.业务日期, m.品牌名称, m.型号名称, p.当日销量 FROM computer_join_price p JOIN computer_join_main m ON p.笔记本ID = m.笔记本ID WHERE p.平台名称 = '天猫' AND p.年 = 2025 AND p.月 = 4 ORDER BY p.当日销量 DESC LIMIT 5",
+      "lantancy": "1.971s"
+    }
+  ]
+}

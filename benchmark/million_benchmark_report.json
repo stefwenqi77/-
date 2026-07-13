@@ -1,0 +1,46 @@
+{
+  "row_count": 1000000,
+  "insert_seconds": 1.7183791999996174,
+  "index_seconds": 2.868102100001124,
+  "database_size_mb": 133.0,
+  "queries": {
+    "indexed_price_filter": {
+      "average_ms": 1.449980000325013,
+      "min_ms": 1.065000000380678,
+      "max_ms": 2.610900002764538,
+      "rows_returned": 1,
+      "query_plan": [
+        "SEARCH benchmark_products USING COVERING INDEX idx_benchmark_filter (category=? AND price>? AND price<?)"
+      ]
+    },
+    "multi_condition_filter": {
+      "average_ms": 183.80167999930563,
+      "min_ms": 170.36409999855096,
+      "max_ms": 192.80190000063158,
+      "rows_returned": 20,
+      "query_plan": [
+        "SEARCH benchmark_products USING INDEX idx_benchmark_category_price (category=? AND price>? AND price<?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    },
+    "sales_top20": {
+      "average_ms": 0.09307999862357974,
+      "min_ms": 0.05249999958323315,
+      "max_ms": 0.238199998420896,
+      "rows_returned": 20,
+      "query_plan": [
+        "SCAN benchmark_products USING INDEX idx_benchmark_sales"
+      ]
+    },
+    "brand_aggregation": {
+      "average_ms": 1851.0731399990618,
+      "min_ms": 1815.942900000664,
+      "max_ms": 1921.4020999970671,
+      "rows_returned": 40,
+      "query_plan": [
+        "SCAN benchmark_products USING INDEX idx_benchmark_brand",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    }
+  }
+}

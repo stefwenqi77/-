@@ -1,0 +1,85 @@
+product_table,model_name,release_date,color_options,weight,screen_size,warranty,connectivity,spec_note,image_url
+phone_info,iPhone 15,2023-09,黑色/蓝色/绿色/黄色/粉色,171g,6.1英寸,一年有限保修,5G/Wi-Fi 6/蓝牙5.3,公开规格页整理,static/images/phone_info_iPhone_15.jpg
+phone_info,iPhone 15 Pro,2023-09,黑色钛金属/白色钛金属/蓝色钛金属/原色钛金属,187g,6.1英寸,一年有限保修,5G/Wi-Fi 6E/蓝牙5.3,公开规格页整理,static/images/phone_info_iPhone_15_Pro.jpg
+phone_info,iPhone 15 Plus,2023-09,黑色/蓝色/绿色/黄色/粉色,201g,6.7英寸,一年有限保修,5G/Wi-Fi 6/蓝牙5.3,公开规格整理,static/images/phone_info_iPhone_15_Plus.jpg
+phone_info,iPhone 14,2022-09,午夜色/紫色/星光色/红色/蓝色/黄色,172g,6.1英寸,一年有限保修,5G/Wi-Fi 6/蓝牙5.3,公开规格整理,static/images/phone_info_iPhone_14.jpg
+phone_info,小米 14,2023-10,黑色/白色/绿色,193g,6.36英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格页整理,static/images/phone_info_小米_14.jpg
+phone_info,小米 14 Pro,2023-10,黑色/白色/岩石青/钛金属特别版,223g,6.73英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格整理,static/images/phone_info_小米_14_Pro.jpg
+phone_info,Redmi Note 13 Pro,2023-09,星沙白/时光蓝/子夜黑,187g,6.67英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格页整理,static/images/phone_info_Redmi_Note_13_Pro.jpg
+phone_info,Redmi K70,2023-12,墨羽/晴雪/竹月蓝/浅茄紫,209g,6.67英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.3,公开规格整理,static/images/phone_info_Redmi_K70.jpg
+phone_info,华为 Mate 60,2023-08,雅川青/白沙银/南糯紫/雅丹黑,209g,6.69英寸,一年有限保修,蜂窝网络/Wi-Fi/蓝牙,公开规格页整理,static/images/phone_info_华为_Mate_60.jpg
+phone_info,华为 Pura 70,2024-04,羽砂黑/雪域白/樱玫红/冰晶蓝,207g,6.6英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格整理,static/images/phone_info_华为_Pura_70.jpg
+phone_info,华为 nova 12,2024-01,12号色/曜金黑/樱语白,191g,6.7英寸,一年有限保修,4G/Wi-Fi/蓝牙5.2,公开规格整理,static/images/phone_info_华为_nova_12.jpg
+phone_info,荣耀 100,2023-12,莫奈紫/迷蝶蓝/月影白/亮黑色,183g,6.7英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格整理,static/images/phone_info_荣耀_100.jpg
+phone_info,荣耀 X50,2023-07,雨后初晴/勃朗蓝/典雅黑,185g,6.78英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格页整理,static/images/phone_info_荣耀_X50.jpg
+phone_info,荣耀 Magic6,2024-01,祁连雪/海湖青/绒黑色/麦浪绿/流云紫,206g,6.78英寸,一年有限保修,5G/Wi-Fi 7/蓝牙,公开规格整理,static/images/phone_info_荣耀_Magic6.jpg
+phone_info,OPPO Reno11,2023-11,月光宝石/萤石青/曜石黑,184g,6.7英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格整理,static/images/phone_info_OPPO_Reno11.jpg
+phone_info,OPPO Find X7,2024-01,星空黑/烟云紫/白日梦想家/海阔天空/大漠银月,206g,6.78英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格整理,static/images/phone_info_OPPO_Find_X7.jpg
+phone_info,OPPO A2 Pro,2023-09,大漠棕/浩瀚黑/暮云紫,183g,6.7英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格整理,static/images/phone_info_OPPO_A2_Pro.jpg
+phone_info,vivo X100,2023-11,辰夜黑/星迹蓝/白月光/落日橙,206g,6.78英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格整理,static/images/phone_info_vivo_X100.jpg
+phone_info,vivo S18,2023-12,玄黑/青澈/花似锦,185.8g,6.78英寸,一年有限保修,5G/Wi-Fi/蓝牙5.4,公开规格整理,static/images/phone_info_vivo_S18.jpg
+phone_info,iQOO Z9,2024-04,星芒白/曜夜黑/山野青,194.6g,6.78英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格页整理,static/images/phone_info_iQOO_Z9.jpg
+phone_info,iQOO Neo9,2023-12,格斗黑/航海蓝/红白魂,196g,6.78英寸,一年有限保修,5G/Wi-Fi/蓝牙5.3,公开规格整理,static/images/phone_info_iQOO_Neo9.jpg
+phone_info,三星 Galaxy S24,2024-01,秘矿紫/浅珀黄/水墨黑/雅岩灰,167g,6.2英寸,一年有限保修,5G/Wi-Fi 6E/蓝牙5.3,公开规格整理,static/images/phone_info_三星_Galaxy_S24.jpg
+phone_info,三星 Galaxy A55,2024-03,浅瓷蓝/深宇蓝/冰萤紫/柠柚黄,213g,6.6英寸,一年有限保修,5G/Wi-Fi/蓝牙5.3,公开规格整理,static/images/phone_info_三星_Galaxy_A55.jpg
+phone_info,一加 Ace 3,2024-01,鸣沙金/月海蓝/星辰黑,207g,6.78英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格页整理,static/images/phone_info_一加_Ace_3.jpg
+phone_info,一加 12,2023-12,留白/苍绿/岩黑,220g,6.82英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格整理,static/images/phone_info_一加_12.jpg
+phone_info,realme GT Neo6,2024-05,流银骑士/灵犀紫/苍野骇客,191g,6.78英寸,一年有限保修,5G/Wi-Fi/蓝牙5.4,公开规格整理,static/images/phone_info_realme_GT_Neo6.jpg
+phone_info,魅族 21,2023-11,无界黑/魅族白/锐意青/灵动紫,198g,6.55英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格整理,static/images/phone_info_魅族_21.jpg
+phone_info,努比亚 Z60 Ultra,2023-12,星曜/银河/星空典藏版,246g,6.8英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格整理,static/images/phone_info_努比亚_Z60_Ultra.jpg
+phone_info,Motorola Edge 50 Pro,2024-04,极致黑/奢华薰衣草/月光珍珠,186g,6.7英寸,一年有限保修,5G/Wi-Fi 6E/蓝牙5.3,公开规格整理,static/images/phone_info_Motorola_Edge_50_Pro.jpg
+phone_info,Nothing Phone 2,2023-07,白色/灰色,201g,6.7英寸,一年有限保修,5G/Wi-Fi 6/蓝牙5.3,公开规格整理,static/images/phone_info_Nothing_Phone_2.jpg
+laptop_info,联想 ThinkBook 14+,2024-02,银色,约1.5kg,14.5英寸,一年有限保修,Wi-Fi/蓝牙/USB-C/HDMI,公开规格页整理,static/images/laptop_info_联想_ThinkBook_14plus.jpg
+laptop_info,联想小新 Pro16,2024年1月,银灰/灰色,约1.91kg,16英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/USB-C(雷电4)/HDMI 2.0/USB-A/SD读卡器,公开规格整理,static/images/laptop_info_联想小新_Pro16.jpg
+laptop_info,联想拯救者 Y7000P,2024年1月,碳晶灰/黑色,约2.4kg,16英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/USB-C/HDMI 2.1/RJ45/USB-A,公开规格整理,static/images/laptop_info_联想拯救者_Y7000P.jpg
+laptop_info,MacBook Air M3,2024-03,午夜色/星光色/深空灰色/银色,约1.24kg,13.6英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/USB-C,公开规格页整理,static/images/laptop_info_MacBook_Air_M3.jpg
+laptop_info,MacBook Pro 14 M3,2023年11月,银色/深空灰色,约1.55kg,14.2英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/雷雳4(USB-C)/HDMI/SDXC/MagSafe 3,公开规格整理,static/images/laptop_MacBook_Pro_14_M3.jpg
+laptop_info,华硕无畏 Pro15,2024年3月,皓月银/蓝色,约1.5kg,15.6英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/USB-C(雷电4)/HDMI 2.1/USB-A,公开规格整理,static/images/laptop_info_华硕无畏_Pro15.jpg
+laptop_info,华硕天选 5,2024年1月,日蚀灰/魔幻青,约2.1kg,15.6英寸,一年有限保修,Wi-Fi 6E/蓝牙5.2/USB4/USB-C/HDMI 2.1/RJ45,公开规格整理,static/images/laptop_info_华硕天选_5.jpg
+laptop_info,惠普战 66,2024-01,银色,约1.4kg,14英寸,一年有限保修,Wi-Fi/蓝牙/USB-C/HDMI,公开规格页整理,static/images/laptop_info_惠普战_66.jpg
+laptop_info,惠普星 Book Pro 14,2024年1月,月光银/微醺粉/夜航蓝,约1.52kg,14英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/雷电4/USB-C/HDMI 2.1/USB-A,公开规格整理,static/images/laptop_info_惠普星_Book_Pro_14.jpg
+laptop_info,戴尔灵越 14,2024年4月,冰川蓝/银色,约1.56kg,14英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/USB-C/HDMI/SD卡槽,公开规格整理,static/images/laptop_info_戴尔灵越_14.jpg
+laptop_info,戴尔 XPS 13,2024-01,铂金银/石墨色,约1.19kg,13.4英寸,一年有限保修,Wi-Fi 7/蓝牙/Thunderbolt,公开规格页整理,static/images/laptop_info_戴尔_XPS_13.jpg
+laptop_info,华为 MateBook 14,2024-05,深空灰/皓月银,约1.31kg,14.2英寸,一年有限保修,Wi-Fi/蓝牙/USB-C,公开规格页整理,static/images/laptop_info_华为_MateBook_14.jpg
+laptop_info,华为 MateBook X Pro,2024年4月,砚黑/宣白/晴蓝/拂晓粉,约980g,14.2英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/Thunderbolt 4/USB-C,公开规格整理,static/images/laptop_info_华为_MateBook_X_Pro.jpg
+laptop_info,荣耀 MagicBook Pro 16,2024年3月,云霓色/凝夜色,约1.79kg,16英寸,一年有限保修,Wi-Fi 6E/蓝牙5.1/雷电4/USB-C/HDMI 2.1/USB-A,公开规格整理,static/images/laptop_info_荣耀_MagicBook_Pro_16.jpg
+laptop_info,小米 Redmi Book Pro 14,2024-02,深空灰,约1.46kg,14英寸,一年有限保修,Wi-Fi/蓝牙/USB-C/HDMI,公开规格页整理,static/images/laptop_info_小米_Redmi_Book_Pro_14.jpg
+laptop_info,小米 Book Pro 16,2024年2月,星辰灰,约1.88kg,16英寸,一年有限保修,Wi-Fi 6/蓝牙5.3/雷电4/USB-C/HDMI 2.1/USB-A,公开规格整理,static/images/laptop_info_小米_Book_Pro_16.jpg
+laptop_info,ThinkPad X1 Carbon,2023年12月,沉浸黑,约1.11kg,14英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/Thunderbolt 4/USB-A/HDMI 2.1,公开规格整理,static/images/laptop_ThinkPad_X1_Carbon.jpg
+laptop_info,机械革命极光 Pro,2024年2月,灰色,约2.2kg,16英寸,一年有限保修,Wi-Fi 6/蓝牙5.2/USB-C/HDMI 2.1/MiniDP/RJ45,公开规格整理,static/images/laptop_info_机械革命极光_Pro.jpg
+laptop_info,宏碁非凡 Go 14,2024年2月,极地灰/公主粉,约1.32kg,14英寸,一年有限保修,Wi-Fi 7/蓝牙5.3/雷电4/USB-A/HDMI,公开规格整理,static/images/laptop_info_宏碁非凡_Go_14.jpg
+laptop_info,微软 Surface Laptop 6,2024年4月,亮铂金/典雅黑,约1.38kg,13.5英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3/Thunderbolt 4/USB-A/Surface Connect,公开规格整理,static/images/laptop_info_微软_Surface_Laptop_6.jpg
+earphone_info,AirPods Pro 2,2022-09,白色,单只约5.3g,不适用,一年有限保修,蓝牙5.3/USB-C充电盒,公开规格页整理,static/images/earphone_info_AirPods_Pro_2.jpg
+earphone_info,AirPods 3,2021年10月,白色,单只约4.28g,不适用,一年有限保修,蓝牙5.0/MagSafe无线充电,公开规格整理,static/images/earphone_AirPods_3.jpg
+earphone_info,Sony WF-1000XM5,2023-07,黑色/银色,单只约5.9g,不适用,一年有限保修,蓝牙/USB-C充电盒,公开规格页整理,static/images/earphone_info_Sony_WF-1000XM5.jpg
+earphone_info,Sony WH-1000XM5,2022年5月,黑色/铂金银,约250g,不适用,一年有限保修,蓝牙5.2/USB-C充电/3.5mm有线,公开规格整理,static/images/earphone_Sony_WH-1000XM5.jpg
+earphone_info,Bose QC Ultra Earbuds,2023-09,黑色/白烟色/月石蓝,单只约6.2g,不适用,一年有限保修,蓝牙/USB-C充电盒,公开规格页整理,static/images/earphone_info_Bose_QC_Ultra_Earbuds.jpg
+earphone_info,Bose QuietComfort Headphones,2024年9月,黑色/白色/砂岩色/花瓣粉/冰蓝/暮光蓝,约240g,不适用,一年有限保修,蓝牙5.1/USB-C充电/3.5mm有线,公开规格整理,static/images/earphone_Bose_QuietComfort_Headphones.jpg
+earphone_info,华为 FreeBuds Pro 3,2023-09,陶瓷白/冰霜银/星河蓝,单只约5.8g,不适用,一年有限保修,蓝牙/USB-C充电盒,公开规格页整理,static/images/earphone_info_华为_FreeBuds_Pro_3.jpg
+earphone_info,华为 FreeBuds 5,2023年3月,陶瓷白/冰霜银/珊瑚橙,单只约5.4g,不适用,一年有限保修,蓝牙5.2/USB-C充电盒/无线充电,公开规格整理,static/images/earphone_info_华为_FreeBuds_5.jpg
+earphone_info,小米 Buds 5 Pro,2025-02,黑色/白色,单只约5.6g,不适用,一年有限保修,蓝牙/USB-C充电盒,公开规格页整理,static/images/earphone_info_小米_Buds_5_Pro.jpg
+earphone_info,Redmi Buds 5,2023-09,黑色/白色/蓝色,单只约5.3g,不适用,一年有限保修,蓝牙/USB-C充电盒,公开规格页整理,static/images/earphone_info_Redmi_Buds_5.jpg
+earphone_info,荣耀 Earbuds 3 Pro,2022年3月,釉白色/亮黑色/钛银色,单只约5.1g,不适用,一年有限保修,蓝牙5.2/USB-C充电盒/无线充电,公开规格整理,static/images/earphone_info_荣耀_Earbuds_3_Pro.jpg
+earphone_info,OPPO Enco X3,2024年10月,雅黑/米白,单只约5.3g,不适用,一年有限保修,蓝牙5.4/USB-C充电盒/无线充电,公开规格整理,static/images/earphone_OPPO_Enco_X3.jpg
+earphone_info,vivo TWS 4,2024年3月,远峰白/深海蓝,单只约4.8g,不适用,一年有限保修,蓝牙5.4/USB-C充电盒,公开规格整理,static/images/earphone_vivo_TWS_4.jpg
+earphone_info,三星 Galaxy Buds2 Pro,2022年8月,幽紫秘境/哥特太空/冰雪浮绘,单只约5.5g,不适用,一年有限保修,蓝牙5.3/USB-C充电盒/无线充电,公开规格整理,static/images/earphone_info_三星_Galaxy_Buds2_Pro.jpg
+earphone_info,JBL Live Pro 2,2022-05,黑色/银色/蓝色,单只约4.8g,不适用,一年有限保修,蓝牙/USB-C充电盒,公开规格页整理,static/images/earphone_info_JBL_Live_Pro_2.jpg
+earphone_info,森海塞尔 Momentum True Wireless 4,2024年2月,石墨黑/古铜色/皓月白,单只约6.2g,不适用,一年有限保修,蓝牙5.4/USB-C充电盒/无线充电,公开规格整理,static/images/earphone_info_森海塞尔_Momentum_True_Wireless_4.jpg
+earphone_info,Beats Studio Buds +,2023年5月,黑色金色/象牙白/透明,单只约5g,不适用,一年有限保修,蓝牙Class 1/USB-C充电盒,公开规格整理,static/images/earphone_Beats_Studio_Buds_+.jpg
+earphone_info,漫步者 NeoBuds Pro 2,2023年5月,星空黑/银河灰,单只约5.5g,不适用,一年有限保修,蓝牙5.3/USB-C充电盒,公开规格整理,static/images/earphone_info_漫步者_NeoBuds_Pro_2.jpg
+earphone_info,倍思 Bowie MA10,2023年12月,黑色,单只约8g,不适用,一年有限保修,蓝牙5.3/USB-C充电盒,公开规格整理,static/images/earphone_info_倍思_Bowie_MA10.jpg
+earphone_info,Nothing Ear,2024年4月,白色/黑色,单只约4.62g,不适用,一年有限保修,蓝牙5.3/USB-C充电盒/无线充电,公开规格整理,static/images/earphone_Nothing_Ear.jpg
+phone_info,Samsung Galaxy S24 Ultra,2024-01,钛灰/钛黑/钛紫/钛黄,232g,6.8英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.3,公开规格页整理,
+phone_info,Google Pixel 9 Pro,2024-08,曜石黑/瓷白/榛果绿,199g,6.3英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格页整理,
+phone_info,小米 14 Ultra,2024-02,黑色/白色,224g,6.73英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格页整理,
+phone_info,Redmi Note 14 Pro,2024-09,星沙白/时光蓝/子夜黑,190g,6.67英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格页整理,
+phone_info,vivo X100 Pro,2023-11,星迹蓝/落日橙/白月光/辰夜黑,221g,6.78英寸,一年有限保修,5G/Wi-Fi/蓝牙,公开规格页整理,
+phone_info,ASUS ROG Phone 8,2024-01,幻影黑/风暴灰,225g,6.78英寸,一年有限保修,5G/Wi-Fi 7/蓝牙5.4,公开规格页整理,
+laptop_info,MacBook Air M4,2025-03,午夜色/星光色/银色/深空灰,1.24kg,13.6英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3,公开规格页整理,
+laptop_info,联想拯救者 Y9000P,2024-03,钛晶灰,2.55kg,16英寸,两年有限保修,Wi-Fi 6E/蓝牙5.3,公开规格页整理,
+laptop_info,华硕 灵耀 14,2024-04,磐石灰/冰川银,1.29kg,14英寸,一年有限保修,Wi-Fi 6E/蓝牙5.3,公开规格页整理,
+laptop_info,华为 MateBook D 16,2024-03,深空灰/皓月银,1.68kg,16英寸,一年有限保修,Wi-Fi 6/蓝牙5.2,公开规格页整理,
+earphone_info,Sony WH-1000XM6,2025-04,黑色/铂金银,250g,,一年有限保修,蓝牙5.4,公开规格页整理,
+earphone_info,Bose QuietComfort Ultra Headphones,2023-10,黑色/白色,252g,,一年有限保修,蓝牙5.3,公开规格页整理,
+earphone_info,小米 Buds 6,2024-09,白色/黑色,4.5g(单耳),,一年有限保修,蓝牙5.4,公开规格页整理,
+earphone_info,Beats Studio Pro,2023-07,黑色/深棕色/海军蓝/砂岩色,260g,,一年有限保修,蓝牙5.3,公开规格页整理,

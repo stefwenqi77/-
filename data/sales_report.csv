@@ -1,0 +1,81 @@
+product_table,model_name,month,sales_volume,sales_amount
+phone_info,iQOO Z9,2026-05,860,1719140
+phone_info,Redmi Note 13 Pro,2026-05,980,1567020
+phone_info,荣耀 X50,2026-05,930,1301070
+phone_info,一加 Ace 3,2026-05,690,1793310
+phone_info,华为 Mate 60,2026-05,520,2859480
+phone_info,华为 Pura 70,2026-05,430,2364570
+phone_info,华为 nova 12,2026-05,470,1409530
+phone_info,iPhone 15,2026-05,620,3719380
+phone_info,小米 14,2026-05,710,2839290
+phone_info,vivo X100,2026-05,550,2199450
+laptop_info,联想 ThinkBook 14+,2026-05,220,1319780
+laptop_info,惠普战 66,2026-05,260,1299740
+laptop_info,联想小新 Pro16,2026-05,240,1559760
+laptop_info,MacBook Air M3,2026-05,180,1619820
+laptop_info,华为 MateBook 14,2026-05,210,1280790
+laptop_info,荣耀 MagicBook Pro 16,2026-05,230,1425770
+earphone_info,Redmi Buds 5,2026-05,1200,238800
+earphone_info,小米 Buds 5 Pro,2026-05,730,510270
+earphone_info,AirPods Pro 2,2026-05,560,1063440
+earphone_info,华为 FreeBuds Pro 3,2026-05,500,649500
+earphone_info,Sony WF-1000XM5,2026-05,390,779610
+earphone_info,Bose QC Ultra Earbuds,2026-05,210,482790
+phone_info,iQOO Z9,2026-04,790,1579210
+phone_info,Redmi Note 13 Pro,2026-04,910,1455090
+phone_info,荣耀 X50,2026-04,880,1231120
+phone_info,华为 Mate 60,2026-04,470,2584530
+laptop_info,联想 ThinkBook 14+,2026-04,190,1139810
+laptop_info,惠普战 66,2026-04,230,1149770
+earphone_info,Redmi Buds 5,2026-04,1100,218900
+earphone_info,AirPods Pro 2,2026-04,510,968490
+phone_info,Samsung Galaxy S24 Ultra,2026-05,180,1619820
+phone_info,Samsung Galaxy Z Flip5,2026-05,140,1049860
+phone_info,Samsung Galaxy Z Fold5,2026-05,85,1104915
+phone_info,Samsung Galaxy A35,2026-05,520,1247480
+phone_info,Google Pixel 9 Pro,2026-05,120,959880
+phone_info,Google Pixel 8a,2026-05,280,1119720
+phone_info,小米 14 Ultra,2026-05,195,1169805
+phone_info,Redmi Note 14 Pro,2026-05,750,1349250
+phone_info,华为 Mate 60 Pro,2026-05,290,2029710
+phone_info,华为 Pura 70 Ultra,2026-05,160,1599840
+phone_info,OPPO Find X7 Ultra,2026-05,170,1019830
+phone_info,vivo X100 Pro,2026-05,320,1599680
+phone_info,iQOO 12,2026-05,420,1679580
+phone_info,realme GT5 Pro,2026-05,360,1187640
+phone_info,一加 Ace 3 Pro,2026-05,410,1311590
+phone_info,荣耀 200 Pro,2026-05,340,1189660
+phone_info,Sony Xperia 1 VI,2026-05,55,494945
+phone_info,ASUS ROG Phone 8,2026-05,130,779870
+phone_info,中兴 Axon 60 Ultra,2026-05,110,494890
+phone_info,Nothing Phone 2a,2026-05,480,1151520
+laptop_info,MacBook Air M4,2026-05,140,1329860
+laptop_info,MacBook Pro 16 M3 Max,2026-05,55,1099945
+laptop_info,联想 ThinkPad X1 Carbon Gen 12,2026-05,65,909935
+laptop_info,联想拯救者 Y9000P,2026-05,110,1099890
+laptop_info,华硕 ROG 魔霸新锐,2026-05,85,764915
+laptop_info,华硕 灵耀 14,2026-05,170,934830
+laptop_info,华为 MateBook 16s,2026-05,130,1039870
+laptop_info,华为 MateBook D 16,2026-05,280,1119720
+laptop_info,小米 Book Air 13,2026-05,140,699860
+laptop_info,戴尔 XPS 16,2026-05,45,539955
+laptop_info,惠普 Spectre x360,2026-05,75,674925
+laptop_info,三星 Galaxy Book4 Ultra,2026-05,40,599960
+laptop_info,微软 Surface Laptop 7,2026-05,55,604945
+laptop_info,宏碁 暗影骑士·擎,2026-05,140,979860
+laptop_info,机械革命 蛟龙 16,2026-05,155,852345
+earphone_info,AirPods 4,2026-05,380,531620
+earphone_info,Samsung Galaxy Buds3 Pro,2026-05,250,374750
+earphone_info,Sony WF-C510,2026-05,420,251580
+earphone_info,Sony WH-1000XM6,2026-05,180,539820
+earphone_info,Bose QuietComfort Ultra Headphones,2026-05,150,449850
+earphone_info,JBL Tune Beam,2026-05,550,274450
+earphone_info,华为 FreeBuds 6i,2026-05,620,309380
+earphone_info,小米 Buds 6,2026-05,680,271320
+earphone_info,OPPO Enco Air3 Pro,2026-05,480,239520
+earphone_info,vivo TWS Air Pro,2026-05,720,251280
+earphone_info,漫步者 NeoBuds Evo,2026-05,210,230790
+earphone_info,一加 Buds Pro 3,2026-05,290,260710
+earphone_info,Anker Soundcore Liberty 4 NC,2026-05,440,307560
+earphone_info,荣耀 Earbuds X7,2026-05,560,223440
+earphone_info,Beats Studio Pro,2026-05,120,311880

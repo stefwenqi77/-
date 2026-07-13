@@ -1,0 +1,23 @@
+product_table,model_name,source_name,source_url,source_type,collected_at
+phone_info,iPhone 15,Apple Technical Specifications,https://support.apple.com/en-us/111829,official_spec,2026-05-19
+phone_info,iPhone 15 Pro,Apple Technical Specifications,https://support.apple.com/en-us/111828,official_spec,2026-05-19
+phone_info,小米 14,Xiaomi Product Specifications,https://www.mi.com/global/product/xiaomi-14/specs,official_spec,2026-05-19
+phone_info,华为 Mate 60,HUAWEI Product Specifications,https://consumer.huawei.com/cn/phones/mate60/specs/,official_spec,2026-05-19
+laptop_info,MacBook Air M3,Apple Technical Specifications,https://support.apple.com/en-us/118551,official_spec,2026-05-19
+laptop_info,联想 ThinkBook 14+,Lenovo Product Specifications Reference,https://psref.lenovo.com/,official_spec,2026-05-19
+laptop_info,华为 MateBook 14,HUAWEI Product Specifications,https://consumer.huawei.com/cn/laptops/matebook-14-2024/specs/,official_spec,2026-05-19
+laptop_info,戴尔 XPS 13,Dell Product Specifications,https://www.dell.com/en-us/shop/dell-laptops/xps-13-laptop/spd/xps-13-9340-laptop,official_spec,2026-05-19
+earphone_info,AirPods Pro 2,Apple Technical Specifications,https://support.apple.com/en-us/111851,official_spec,2026-05-19
+earphone_info,Sony WF-1000XM5,Sony Product Specifications,https://www.sony.com/electronics/truly-wireless/wf-1000xm5/specifications,official_spec,2026-05-19
+earphone_info,Bose QC Ultra Earbuds,Bose Product Specifications,https://www.bose.com/p/earbuds/bose-quietcomfort-ultra-earbuds/QCUE-HEADPHONEIN.html,official_spec,2026-05-19
+earphone_info,华为 FreeBuds Pro 3,HUAWEI Product Specifications,https://consumer.huawei.com/cn/audio/freebuds-pro-3/specs/,official_spec,2026-05-19
+phone_info,Samsung Galaxy S24 Ultra,Samsung Official Specs,https://www.samsung.com/smartphones/galaxy-s24-ultra/specs/,official_spec,2026-05-27
+phone_info,Google Pixel 9 Pro,Google Store Specs,https://store.google.com/product/pixel_9_pro_specs,official_spec,2026-05-27
+phone_info,小米 14 Ultra,Xiaomi Official,https://www.mi.com/product/xiaomi-14-ultra/specs,official_spec,2026-05-27
+phone_info,Sony Xperia 1 VI,Sony Official Specs,https://www.sony.com/smartphones/xperia-1m6/specs/,official_spec,2026-05-27
+laptop_info,MacBook Air M4,Apple Technical Specifications,https://support.apple.com/macbook-air-m4/specs,official_spec,2026-05-27
+laptop_info,三星 Galaxy Book4 Ultra,Samsung Official,https://www.samsung.com/computers/galaxy-book4-ultra/specs/,official_spec,2026-05-27
+laptop_info,微软 Surface Laptop 7,Microsoft Official,https://www.microsoft.com/surface/laptop-7/specs,official_spec,2026-05-27
+earphone_info,Sony WH-1000XM6,Sony Official Specs,https://www.sony.com/headphones/wh-1000xm6/specs/,official_spec,2026-05-27
+earphone_info,Beats Studio Pro,Beats Official,https://www.beatsbydre.com/headphones/studio-pro/specs,official_spec,2026-05-27
+earphone_info,Anker Soundcore Liberty 4 NC,Anker Official,https://www.soundcore.com/products/liberty-4-nc/specs,official_spec,2026-05-27

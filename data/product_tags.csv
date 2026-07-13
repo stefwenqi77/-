@@ -1,0 +1,91 @@
+product_table,model_name,tag,tag_source
+phone_info,Redmi Note 13 Pro,学生党,基于价格和电池容量衍生
+phone_info,Redmi Note 13 Pro,性价比,基于价格和销量衍生
+phone_info,Redmi Note 13 Pro,长续航,基于电池容量衍生
+phone_info,Redmi K70,学生党,基于价格和性能定位衍生
+phone_info,Redmi K70,性能,基于产品定位衍生
+phone_info,Redmi K70,性价比,基于价格和销量衍生
+phone_info,荣耀 X50,学生党,基于价格和电池容量衍生
+phone_info,荣耀 X50,长续航,基于电池容量衍生
+phone_info,荣耀 X50,预算有限,基于价格衍生
+phone_info,iQOO Z9,学生党,基于价格和电池容量衍生
+phone_info,iQOO Z9,长续航,基于电池容量衍生
+phone_info,iQOO Z9,性价比,基于价格和销量衍生
+phone_info,华为 nova 12,拍照,基于产品定位衍生
+phone_info,华为 nova 12,学生党,基于价格衍生
+phone_info,OPPO A2 Pro,预算有限,基于价格衍生
+phone_info,OPPO A2 Pro,长续航,基于电池容量衍生
+laptop_info,惠普战 66,办公,基于产品定位衍生
+laptop_info,惠普战 66,学生党,基于价格衍生
+laptop_info,惠普战 66,性价比,基于价格和销量衍生
+laptop_info,小米 Redmi Book Pro 14,学生党,基于价格衍生
+laptop_info,小米 Redmi Book Pro 14,办公,基于产品定位衍生
+laptop_info,小米 Redmi Book Pro 14,性价比,基于价格和销量衍生
+laptop_info,联想 ThinkBook 14+,办公,基于产品定位衍生
+laptop_info,联想 ThinkBook 14+,学生党,基于价格衍生
+laptop_info,联想 ThinkBook 14+,轻办公,基于产品定位衍生
+laptop_info,MacBook Air M3,轻薄,基于产品定位衍生
+laptop_info,MacBook Air M3,办公,基于产品定位衍生
+laptop_info,荣耀 MagicBook Pro 16,学习办公,基于产品定位衍生
+earphone_info,Redmi Buds 5,学生党,基于价格衍生
+earphone_info,Redmi Buds 5,通勤,基于品类和价格衍生
+earphone_info,Redmi Buds 5,性价比,基于价格和销量衍生
+earphone_info,小米 Buds 5 Pro,通勤,基于降噪和续航衍生
+earphone_info,小米 Buds 5 Pro,降噪,基于商品属性衍生
+earphone_info,小米 Buds 5 Pro,长续航,基于续航衍生
+earphone_info,vivo TWS 4,通勤,基于降噪和续航衍生
+earphone_info,vivo TWS 4,长续航,基于续航衍生
+earphone_info,倍思 Bowie MA10,学生党,基于价格衍生
+earphone_info,倍思 Bowie MA10,长续航,基于续航衍生
+earphone_info,Sony WF-1000XM5,高评分,基于评价数据衍生
+earphone_info,Sony WF-1000XM5,降噪,基于商品属性衍生
+earphone_info,AirPods Pro 2,高评分,基于评价数据衍生
+earphone_info,AirPods Pro 2,降噪,基于商品属性衍生
+earphone_info,JBL Live Pro 2,通勤,基于降噪和续航衍生
+earphone_info,JBL Live Pro 2,促销,基于促销数据衍生
+phone_info,Samsung Galaxy S24 Ultra,旗舰,基于产品定位衍生
+phone_info,Samsung Galaxy S24 Ultra,拍照,基于产品定位衍生
+phone_info,Samsung Galaxy S24 Ultra,高性能,基于产品定位衍生
+phone_info,Redmi Note 14 Pro,学生党,基于产品定位衍生
+phone_info,Redmi Note 14 Pro,性价比,基于产品定位衍生
+phone_info,Redmi Note 14 Pro,长续航,基于产品定位衍生
+phone_info,Google Pixel 8a,学生党,基于产品定位衍生
+phone_info,Google Pixel 8a,性价比,基于产品定位衍生
+phone_info,Google Pixel 8a,拍照,基于产品定位衍生
+phone_info,Nothing Phone 2a,学生党,基于产品定位衍生
+phone_info,Nothing Phone 2a,时尚,基于产品定位衍生
+phone_info,一加 Ace 3 Pro,性能,基于产品定位衍生
+phone_info,一加 Ace 3 Pro,长续航,基于产品定位衍生
+phone_info,一加 Ace 3 Pro,性价比,基于产品定位衍生
+phone_info,iQOO 12,性能,基于产品定位衍生
+phone_info,iQOO 12,游戏,基于产品定位衍生
+phone_info,vivo X100 Pro,拍照,基于产品定位衍生
+phone_info,vivo X100 Pro,旗舰,基于产品定位衍生
+phone_info,ASUS ROG Phone 8,游戏,基于产品定位衍生
+phone_info,ASUS ROG Phone 8,高性能,基于产品定位衍生
+laptop_info,MacBook Air M4,轻薄,基于产品定位衍生
+laptop_info,MacBook Air M4,高性能,基于产品定位衍生
+laptop_info,MacBook Air M4,办公,基于产品定位衍生
+laptop_info,联想拯救者 Y9000P,游戏,基于产品定位衍生
+laptop_info,联想拯救者 Y9000P,高性能,基于产品定位衍生
+laptop_info,华硕 灵耀 14,轻薄,基于产品定位衍生
+laptop_info,华硕 灵耀 14,办公,基于产品定位衍生
+laptop_info,华硕 灵耀 14,学生党,基于产品定位衍生
+laptop_info,华为 MateBook D 16,办公,基于产品定位衍生
+laptop_info,华为 MateBook D 16,学生党,基于产品定位衍生
+laptop_info,华为 MateBook D 16,性价比,基于产品定位衍生
+laptop_info,小米 Book Air 13,轻薄,基于产品定位衍生
+laptop_info,小米 Book Air 13,学生党,基于产品定位衍生
+laptop_info,小米 Book Air 13,时尚,基于产品定位衍生
+earphone_info,Sony WH-1000XM6,降噪,基于产品定位衍生
+earphone_info,Sony WH-1000XM6,旗舰,基于产品定位衍生
+earphone_info,Sony WH-1000XM6,高续航,基于产品定位衍生
+earphone_info,小米 Buds 6,学生党,基于产品定位衍生
+earphone_info,小米 Buds 6,性价比,基于产品定位衍生
+earphone_info,JBL Tune Beam,学生党,基于产品定位衍生
+earphone_info,JBL Tune Beam,性价比,基于产品定位衍生
+earphone_info,JBL Tune Beam,降噪,基于产品定位衍生
+earphone_info,vivo TWS Air Pro,学生党,基于产品定位衍生
+earphone_info,vivo TWS Air Pro,性价比,基于产品定位衍生
+earphone_info,Bose QuietComfort Ultra Headphones,降噪,基于产品定位衍生
+earphone_info,Bose QuietComfort Ultra Headphones,旗舰,基于产品定位衍生

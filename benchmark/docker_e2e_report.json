@@ -1,0 +1,60 @@
+{
+  "valid": true,
+  "health": {
+    "status": "ready",
+    "model": "deepseek-v4-flash",
+    "tables": 8
+  },
+  "mysql": {
+    "tables": 8,
+    "columns_per_table": 70,
+    "rows_per_table": 20
+  },
+  "cases": [
+    {
+      "name": "cache",
+      "route": "cache",
+      "server_ms": 1,
+      "rows": 0,
+      "columns": 6
+    },
+    {
+      "name": "local",
+      "route": "local",
+      "server_ms": 1,
+      "rows": 9,
+      "columns": 6
+    },
+    {
+      "name": "three_table_join",
+      "route": "cache",
+      "server_ms": 1,
+      "rows": 0,
+      "columns": 4
+    },
+    {
+      "name": "mysql_cast_real",
+      "route": "cache",
+      "server_ms": 1,
+      "rows": 2,
+      "columns": 3
+    }
+  ],
+  "benchmark": {
+    "requests": 80,
+    "routes": {
+      "local": 40,
+      "cache": 40
+    },
+    "server_p50_ms": 1.0,
+    "server_p95_ms": 1.0,
+    "server_max_ms": 2.0,
+    "client_p50_ms": 3.58,
+    "client_p95_ms": 4.265,
+    "client_max_ms": 5.674
+  },
+  "sse_stages": [
+    "accepted",
+    "done"
+  ]
+}

@@ -1,0 +1,121 @@
+table_name,model_name,brand,price,battery_capacity,storage,chip,cpu,memory,battery_life,noise_cancelling,stock,sales
+phone_info,iPhone 15,Apple,5999,3349,128GB,A16 Bionic,,,,,18,620
+phone_info,iPhone 15 Pro,Apple,7999,3274,256GB,A17 Pro,,,,,9,430
+phone_info,iPhone 15 Plus,Apple,6999,4383,128GB,A16 Bionic,,,,,13,420
+phone_info,iPhone 14,Apple,4999,3279,128GB,A15 Bionic,,,,,21,530
+phone_info,小米 14,小米,3999,4610,256GB,Snapdragon 8 Gen 3,,,,,31,710
+phone_info,小米 14 Pro,小米,4999,4880,256GB,Snapdragon 8 Gen 3,,,,,19,510
+phone_info,Redmi Note 13 Pro,小米,1599,5100,256GB,Snapdragon 7s Gen 2,,,,,56,980
+phone_info,Redmi K70,小米,2499,5000,256GB,Snapdragon 8 Gen 2,,,,,42,860
+phone_info,华为 Mate 60,华为,5499,4750,256GB,Kirin 9000S,,,,,12,520
+phone_info,华为 Pura 70,华为,5499,4900,256GB,Kirin 9010,,,,,17,430
+phone_info,华为 nova 12,华为,2999,4600,256GB,Kirin 8000,,,,,26,470
+phone_info,荣耀 100,荣耀,2499,5000,256GB,Snapdragon 7 Gen 3,,,,,24,610
+phone_info,荣耀 X50,荣耀,1399,5800,256GB,Snapdragon 6 Gen 1,,,,,48,930
+phone_info,荣耀 Magic6,荣耀,4399,5450,256GB,Snapdragon 8 Gen 3,,,,,16,390
+phone_info,OPPO Reno11,OPPO,2799,4800,256GB,Dimensity 8200,,,,,20,470
+phone_info,OPPO Find X7,OPPO,3999,5000,256GB,Dimensity 9300,,,,,15,360
+phone_info,OPPO A2 Pro,OPPO,1799,5000,256GB,Dimensity 7050,,,,,39,720
+phone_info,vivo X100,vivo,3999,5000,256GB,Dimensity 9300,,,,,18,550
+phone_info,vivo S18,vivo,2299,5000,256GB,Snapdragon 7 Gen 3,,,,,33,640
+phone_info,iQOO Z9,vivo,1999,6000,256GB,Dimensity 7200,,,,,44,860
+phone_info,iQOO Neo9,vivo,2299,5160,256GB,Snapdragon 8 Gen 2,,,,,37,770
+phone_info,三星 Galaxy S24,Samsung,5999,4000,256GB,Exynos 2400,,,,,10,300
+phone_info,三星 Galaxy A55,Samsung,2999,5000,256GB,Exynos 1480,,,,,22,410
+phone_info,一加 Ace 3,OnePlus,2599,5500,256GB,Snapdragon 8 Gen 2,,,,,28,690
+phone_info,一加 12,OnePlus,4299,5400,256GB,Snapdragon 8 Gen 3,,,,,14,350
+phone_info,realme GT Neo6,realme,2099,5500,256GB,Snapdragon 8s Gen 3,,,,,35,760
+phone_info,魅族 21,魅族,3399,4800,256GB,Snapdragon 8 Gen 3,,,,,11,280
+phone_info,努比亚 Z60 Ultra,努比亚,4299,6000,256GB,Snapdragon 8 Gen 3,,,,,8,220
+phone_info,Motorola Edge 50 Pro,Motorola,3499,4500,256GB,Snapdragon 7 Gen 3,,,,,7,180
+phone_info,Nothing Phone 2,Nothing,3999,4700,256GB,Snapdragon 8+ Gen 1,,,,,6,160
+laptop_info,联想 ThinkBook 14+,联想,5999,,,,Intel Core Ultra 5,16GB,,,14,220
+laptop_info,联想小新 Pro16,联想,6499,,,,AMD Ryzen 7,32GB,,,12,240
+laptop_info,联想拯救者 Y7000P,联想,7999,,,,Intel Core i7,16GB,,,9,180
+laptop_info,MacBook Air M3,Apple,8999,,,,Apple M3,16GB,,,8,180
+laptop_info,MacBook Pro 14 M3,Apple,12999,,,,Apple M3 Pro,18GB,,,5,120
+laptop_info,华硕无畏 Pro15,华硕,6299,,,,AMD Ryzen 7,16GB,,,10,165
+laptop_info,华硕天选 5,华硕,7499,,,,AMD Ryzen 9,16GB,,,7,140
+laptop_info,惠普战 66,惠普,4999,,,,Intel Core i5,16GB,,,22,260
+laptop_info,惠普星 Book Pro 14,惠普,5799,,,,Intel Core Ultra 5,16GB,,,15,190
+laptop_info,戴尔灵越 14,戴尔,4599,,,,Intel Core i5,16GB,,,16,150
+laptop_info,戴尔 XPS 13,戴尔,9999,,,,Intel Core Ultra 7,16GB,,,6,90
+laptop_info,华为 MateBook 14,华为,6099,,,,Intel Core Ultra 5,16GB,,,13,210
+laptop_info,华为 MateBook X Pro,华为,11199,,,,Intel Core Ultra 9,32GB,,,4,80
+laptop_info,荣耀 MagicBook Pro 16,荣耀,6199,,,,Intel Core Ultra 5,16GB,,,17,230
+laptop_info,小米 Redmi Book Pro 14,小米,5299,,,,Intel Core Ultra 5,16GB,,,19,250
+laptop_info,小米 Book Pro 16,小米,6999,,,,Intel Core i7,16GB,,,11,160
+laptop_info,ThinkPad X1 Carbon,联想,12999,,,,Intel Core Ultra 7,32GB,,,3,70
+laptop_info,机械革命极光 Pro,机械革命,6499,,,,Intel Core i7,16GB,,,14,175
+laptop_info,宏碁非凡 Go 14,宏碁,4499,,,,Intel Core Ultra 5,16GB,,,20,205
+laptop_info,微软 Surface Laptop 6,Microsoft,10999,,,,Intel Core Ultra 7,16GB,,,4,65
+earphone_info,AirPods Pro 2,Apple,1899,,,,,,6,是,16,560
+earphone_info,AirPods 3,Apple,1299,,,,,,6,否,18,430
+earphone_info,Sony WF-1000XM5,Sony,1999,,,,,,8,是,11,390
+earphone_info,Sony WH-1000XM5,Sony,2599,,,,,,30,是,6,260
+earphone_info,Bose QC Ultra Earbuds,Bose,2299,,,,,,6,是,8,210
+earphone_info,Bose QuietComfort Headphones,Bose,2499,,,,,,24,是,5,170
+earphone_info,华为 FreeBuds Pro 3,华为,1299,,,,,,6.5,是,25,500
+earphone_info,华为 FreeBuds 5,华为,899,,,,,,5,否,29,420
+earphone_info,小米 Buds 5 Pro,小米,699,,,,,,8,是,36,730
+earphone_info,Redmi Buds 5,小米,199,,,,,,10,否,80,1200
+earphone_info,荣耀 Earbuds 3 Pro,荣耀,899,,,,,,6,是,22,360
+earphone_info,OPPO Enco X3,OPPO,999,,,,,,7,是,20,340
+earphone_info,vivo TWS 4,vivo,499,,,,,,11,是,32,510
+earphone_info,三星 Galaxy Buds2 Pro,Samsung,1099,,,,,,5,是,13,300
+earphone_info,JBL Live Pro 2,JBL,799,,,,,,10,是,17,280
+earphone_info,森海塞尔 Momentum True Wireless 4,Sennheiser,2199,,,,,,7.5,是,7,150
+earphone_info,Beats Studio Buds +,Beats,1199,,,,,,9,是,12,260
+earphone_info,漫步者 NeoBuds Pro 2,漫步者,899,,,,,,5.5,是,19,330
+earphone_info,倍思 Bowie MA10,倍思,299,,,,,,8,是,45,680
+earphone_info,Nothing Ear,Nothing,1099,,,,,,8.5,是,9,190
+phone_info,Samsung Galaxy S24 Ultra,Samsung,8999,5000,512GB,Snapdragon 8 Gen 3,,,,,5,180
+phone_info,Samsung Galaxy Z Flip5,Samsung,7499,3700,256GB,Snapdragon 8 Gen 2,,,,,7,140
+phone_info,Samsung Galaxy Z Fold5,Samsung,12999,4400,512GB,Snapdragon 8 Gen 2,,,,,3,85
+phone_info,Samsung Galaxy A35,Samsung,2399,5000,128GB,Exynos 1380,,,,,28,520
+phone_info,Google Pixel 9 Pro,Google,7999,5050,256GB,Tensor G4,,,,,4,120
+phone_info,Google Pixel 8a,Google,3999,4492,128GB,Tensor G3,,,,,11,280
+phone_info,小米 14 Ultra,小米,5999,5000,512GB,Snapdragon 8 Gen 3,,,,,7,195
+phone_info,Redmi Note 14 Pro,小米,1799,5100,256GB,Snapdragon 7s Gen 3,,,,,38,750
+phone_info,华为 Mate 60 Pro,华为,6999,5000,512GB,Kirin 9000S,,,,,6,290
+phone_info,华为 Pura 70 Ultra,华为,9999,5200,512GB,Kirin 9010,,,,,4,160
+phone_info,OPPO Find X7 Ultra,OPPO,5999,5000,512GB,Snapdragon 8 Gen 3,,,,,8,170
+phone_info,vivo X100 Pro,vivo,4999,5400,256GB,Dimensity 9300,,,,,10,320
+phone_info,iQOO 12,vivo,3999,5000,256GB,Snapdragon 8 Gen 3,,,,,15,420
+phone_info,realme GT5 Pro,realme,3299,5400,256GB,Snapdragon 8 Gen 3,,,,,12,360
+phone_info,一加 Ace 3 Pro,OnePlus,3199,6100,256GB,Snapdragon 8 Gen 3,,,,,14,410
+phone_info,荣耀 200 Pro,荣耀,3499,5200,256GB,Snapdragon 8s Gen 3,,,,,11,340
+phone_info,Sony Xperia 1 VI,Sony,8999,5000,256GB,Snapdragon 8 Gen 3,,,,,3,55
+phone_info,ASUS ROG Phone 8,华硕,5999,5500,256GB,Snapdragon 8 Gen 3,,,,,5,130
+phone_info,中兴 Axon 60 Ultra,中兴,4499,5000,256GB,Snapdragon 8 Gen 2,,,,,6,110
+phone_info,Nothing Phone 2a,Nothing,2399,5000,128GB,Dimensity 7200 Pro,,,,,18,480
+laptop_info,MacBook Air M4,Apple,9499,,,,Apple M4,16GB,,,6,140
+laptop_info,MacBook Pro 16 M3 Max,Apple,19999,,,,Apple M3 Max,36GB,,,2,55
+laptop_info,联想 ThinkPad X1 Carbon Gen 12,联想,13999,,,,Intel Core Ultra 7,32GB,,,3,65
+laptop_info,联想拯救者 Y9000P,联想,9999,,,,Intel Core i9,32GB,,,5,110
+laptop_info,华硕 ROG 魔霸新锐,华硕,8999,,,,Intel Core i9,16GB,,,4,85
+laptop_info,华硕 灵耀 14,华硕,5499,,,,Intel Core Ultra 5,16GB,,,12,170
+laptop_info,华为 MateBook 16s,华为,7999,,,,Intel Core i9,32GB,,,6,130
+laptop_info,华为 MateBook D 16,华为,3999,,,,Intel Core i5,16GB,,,20,280
+laptop_info,小米 Book Air 13,小米,4999,,,,Intel Core Ultra 5,16GB,,,8,140
+laptop_info,戴尔 XPS 16,戴尔,11999,,,,Intel Core Ultra 9,32GB,,,3,45
+laptop_info,惠普 Spectre x360,惠普,8999,,,,Intel Core Ultra 7,16GB,,,5,75
+laptop_info,三星 Galaxy Book4 Ultra,Samsung,14999,,,,Intel Core Ultra 9,32GB,,,2,40
+laptop_info,微软 Surface Laptop 7,Microsoft,10999,,,,Snapdragon X Elite,16GB,,,3,55
+laptop_info,宏碁 暗影骑士·擎,宏碁,6999,,,,Intel Core i7,16GB,,,9,140
+laptop_info,机械革命 蛟龙 16,机械革命,5499,,,,AMD Ryzen 7,16GB,,,10,155
+earphone_info,AirPods 4,Apple,1399,,,,,,6,否,12,380
+earphone_info,Samsung Galaxy Buds3 Pro,Samsung,1499,,,,,,7,是,8,250
+earphone_info,Sony WF-C510,Sony,599,,,,,,11,否,20,420
+earphone_info,Sony WH-1000XM6,Sony,2999,,,,,,35,是,4,180
+earphone_info,Bose QuietComfort Ultra Headphones,Bose,2999,,,,,,24,是,4,150
+earphone_info,JBL Tune Beam,JBL,499,,,,,,10,是,25,550
+earphone_info,华为 FreeBuds 6i,华为,499,,,,,,8,是,18,620
+earphone_info,小米 Buds 6,小米,399,,,,,,9,是,22,680
+earphone_info,OPPO Enco Air3 Pro,OPPO,499,,,,,,7,是,15,480
+earphone_info,vivo TWS Air Pro,vivo,349,,,,,,8,否,28,720
+earphone_info,漫步者 NeoBuds Evo,漫步者,1099,,,,,,7,是,7,210
+earphone_info,一加 Buds Pro 3,OnePlus,899,,,,,,9,是,11,290
+earphone_info,Anker Soundcore Liberty 4 NC,Anker,699,,,,,,10,是,14,440
+earphone_info,荣耀 Earbuds X7,荣耀,399,,,,,,8,否,16,560
+earphone_info,Beats Studio Pro,Beats,2599,,,,,,22,是,5,120

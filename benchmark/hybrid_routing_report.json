@@ -1,0 +1,10 @@
+{
+  "total": 200,
+  "local_eligible": 7,
+  "local_matches": 7,
+  "fallbacks": 193,
+  "local_accuracy": 1.0,
+  "routing_p50_ms": 0.108,
+  "routing_p95_ms": 0.761,
+  "failures": []
+}

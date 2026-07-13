@@ -1,0 +1,80 @@
+{
+  "count": 613,
+  "unique_sql": 613,
+  "duplicate_sql_rows": 0,
+  "latency_seconds": {
+    "count": 613,
+    "mean": 5.704881,
+    "p50": 3.372,
+    "p95": 16.2726,
+    "max": 56.693,
+    "over_2": 546,
+    "over_5": 207,
+    "over_10": 92
+  },
+  "sql_length_characters": {
+    "count": 613,
+    "mean": 140.150082,
+    "p50": 122.0,
+    "p95": 267.4,
+    "max": 474.0
+  },
+  "sql_patterns": {
+    "join": 161,
+    "group_by": 3,
+    "order_by": 134,
+    "limit": 88,
+    "or": 10,
+    "like": 42,
+    "between": 60,
+    "distinct": 6,
+    "aggregate": 22,
+    "subquery": 20,
+    "select_star": 44,
+    "cast": 62
+  },
+  "parse_errors": 0,
+  "tables": {
+    "air_conditioner": 79,
+    "computer_join_config": 155,
+    "computer_join_main": 235,
+    "computer_join_price": 45,
+    "desktop_computer": 78,
+    "digital_camera": 76,
+    "electric_vehicle": 78,
+    "headphones": 75
+  },
+  "candidate_tables": {
+    "count": 0,
+    "mean": null,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "generation": {
+    "count": 613,
+    "success": 613,
+    "errors": 0,
+    "repairs": 12,
+    "sql_latency_seconds": {
+      "count": 613,
+      "mean": 5.704878,
+      "p50": 3.371937,
+      "p95": 16.272635,
+      "max": 56.693491,
+      "over_2": 546,
+      "over_5": 207,
+      "over_10": 92
+    },
+    "first_token_seconds": {
+      "count": 607,
+      "mean": 4.853719,
+      "p50": 2.925111,
+      "p95": 14.813757,
+      "max": 32.659676,
+      "over_2": 457,
+      "over_5": 174,
+      "over_10": 75
+    }
+  }
+}

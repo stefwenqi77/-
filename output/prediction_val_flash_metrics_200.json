@@ -1,0 +1,1805 @@
+{
+  "team_id": "TEAM001",
+  "metrics": [
+    {
+      "id": "0",
+      "query": "车架材质是铝合金而且有三个档位的电动车，它们的品牌、型号和最高时速分别是多少？",
+      "first_token_seconds": 1.6942735999982688,
+      "sql_latency_seconds": 1.999393099998997,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "1",
+      "query": "想买还在售的LG笔记本：屏幕刷新率至少240Hz，而且配置里的屏幕亮度不低于400nit的有哪些？请按官方指导价从低到高列出型号名称、SKU编码、屏幕刷新率Hz、屏幕亮度nit和官方指导价。",
+      "first_token_seconds": 3.4070377000025474,
+      "sql_latency_seconds": 4.0279055000028166,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "2",
+      "query": "想买一辆后轮驱动、充电时间不超过6小时、有TFT彩色仪表盘、储物箱容积至少15升的电动车，显示品牌、型号、续航里程和充电时间",
+      "first_token_seconds": 1.7937435999992886,
+      "sql_latency_seconds": 2.2866265999982716,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "3",
+      "query": "搭载NVIDIA显卡且带有RGB灯效的台式机，它们的品牌、型号、显卡型号以及机箱颜色分别是什么？",
+      "first_token_seconds": 2.363681799997721,
+      "sql_latency_seconds": 2.5930464999983087,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "4",
+      "query": "防抖级数在5级以上且有触摸屏的相机，它们的品牌、型号、防抖类型、液晶屏分辨率和屏幕是否可翻转分别是什么？",
+      "first_token_seconds": 1.9216349000016635,
+      "sql_latency_seconds": 2.3263560000013968,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "5",
+      "query": "美的酷金KFR-32GW/BP3DN8Y-PC401(B1)这款空调支持WiFi控制吗？它的智能控制、语音控制、自清洁功能和睡眠模式情况怎么样？",
+      "first_token_seconds": 3.4853432000018074,
+      "sql_latency_seconds": 3.80558750000273,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "6",
+      "query": "车架材质是航空铝合金的电动车有哪些，它们的减震类型、防水等级和价格分别是多少？",
+      "first_token_seconds": 1.9997689000010723,
+      "sql_latency_seconds": 2.2500312000011036,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "7",
+      "query": "制冷功率在1000到1500瓦之间、适用面积在15到30平方米、噪音不超过40分贝的空调都有哪些，按年耗电量从低到高排，显示品牌、型号、制冷功率、适用面积、噪音和年耗电量",
+      "first_token_seconds": 2.8723157000022184,
+      "sql_latency_seconds": 3.4037248000022373,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "8",
+      "query": "制冷功率最低的前6款一级能效空调有哪些？请告诉我品牌、型号、制冷功率、制冷量和压缩机类型",
+      "first_token_seconds": 2.345963900002971,
+      "sql_latency_seconds": 2.6498487000026216,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "9",
+      "query": "我想找处理器核心数至少8核、线程数16以上、基础频率不低于3.0GHz、内存类型DDR5、电源认证80PLUS金牌、带RGB灯效的台式机，列出品牌、型号、处理器型号、电源功率和整机重量",
+      "first_token_seconds": 2.2611219999998866,
+      "sql_latency_seconds": 2.7944590999977663,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "10",
+      "query": "雷神911-Pro9用的是什么散热方式？",
+      "first_token_seconds": 1.756259499998123,
+      "sql_latency_seconds": 1.9613494999975956,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "11",
+      "query": "想挑几款还在售的“苹果”笔记本：配置里屏幕亮度至少400nit，并且在“京东自营”渠道有过成交记录的有哪些？请按成交均价从低到高列出型号名称、SKU编码、屏幕亮度nit和成交均价。",
+      "first_token_seconds": 3.249947499996779,
+      "sql_latency_seconds": 3.919951799998671,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "12",
+      "query": "天鹰T3用的是什么类型的电池？",
+      "first_token_seconds": 2.310237199999392,
+      "sql_latency_seconds": 2.483582500000921,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "13",
+      "query": "格力KFR-26GW/NhAa3BAk这个型号的循环风量有多大？",
+      "first_token_seconds": 1.2510383000008005,
+      "sql_latency_seconds": 1.4737672000010207,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "14",
+      "query": "松下CS-Z60VKHS这款空调的能效、制冷制热能力以及智能功能方面的配置是怎样的？",
+      "first_token_seconds": 1.8936151999987487,
+      "sql_latency_seconds": 2.3253014999972947,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "15",
+      "query": "Beats Studio ANC、Jabra Coach 100和一加Bullets Wireless 2 Lite这三款耳机在电池容量、耳机续航时长、无线充电支持、耳机重量和连接方式上各有什么不同",
+      "first_token_seconds": 1.7782492000005732,
+      "sql_latency_seconds": 2.246832299999369,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "16",
+      "query": "我想看看苹果目前在售、并且配置里写的是 Wi-Fi 6E 的笔记本都有哪些？把型号名称、CPU型号、内存总容量GB和官方指导价列出来，按内存总容量从高到低排。",
+      "first_token_seconds": 3.0122422999993432,
+      "sql_latency_seconds": 3.5623301999985415,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "17",
+      "query": "想找适合客厅用的立柜式空调，要求是直流变频、使用R32冷媒、噪音不超过50分贝的，有哪些型号？",
+      "first_token_seconds": 1.7262260999996215,
+      "sql_latency_seconds": 2.239045199999964,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "18",
+      "query": "帮我找一下佳能品牌的单反相机，要求有效像素在2000万以上，支持RAW格式，并且有双卡槽的都有哪些型号？",
+      "first_token_seconds": 1.470413399998506,
+      "sql_latency_seconds": 1.9156498000011197,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "19",
+      "query": "价格在500到1500之间的蓝牙入耳式耳机，支持快充的那些，快充时间和充电时长各是多少？",
+      "first_token_seconds": 5.143557999999757,
+      "sql_latency_seconds": 5.5627574999998615,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "20",
+      "query": "整车最重的电动车是哪款，它的车架材质是什么，轴距多少？",
+      "first_token_seconds": 3.6790934999989986,
+      "sql_latency_seconds": 4.016964799997368,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "21",
+      "query": "壁挂式和柜式空调在保修年限、压缩机保修年限和防护等级上有什么区别？帮我列出来对比下",
+      "first_token_seconds": 7.071074700001191,
+      "sql_latency_seconds": 7.496323200000916,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "22",
+      "query": "想找一款索尼的微单相机，要求连拍速度在10张每秒以上，支持眼部对焦，有耳机接口，液晶屏可以翻转，并且视频能拍4K 60帧的，有哪些型号？",
+      "first_token_seconds": 1.8655065999992075,
+      "sql_latency_seconds": 2.4254895999984,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "23",
+      "query": "哪些台式机的处理器核心数最多？列出核心数排名前5的型号及其品牌、处理器型号和核心数",
+      "first_token_seconds": 1.5471122999988438,
+      "sql_latency_seconds": 1.86508909999975,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "24",
+      "query": "循环风量最大的前5款空调分别是什么？请列出品牌、型号、循环风量、适用面积和安装方式",
+      "first_token_seconds": 1.9560254999996687,
+      "sql_latency_seconds": 2.263772500002233,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "25",
+      "query": "帮我找一下2020年之后发布的、支持无线充电、有环境声模式的头戴式耳机都有哪些，要看品牌型号和价格",
+      "first_token_seconds": 4.937690899998415,
+      "sql_latency_seconds": 5.283705999998347,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "26",
+      "query": "请帮我查一下立柜式安装、使用R410A冷媒、制冷量在5000W以上、循环风量超过1000立方米每小时、而且室外机重量不超过55公斤的空调有哪些？",
+      "first_token_seconds": 2.2073071000013442,
+      "sql_latency_seconds": 2.7546956000005594,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "27",
+      "query": "整机重量最轻的台式机是哪台，它的品牌、型号和重量分别是什么？",
+      "first_token_seconds": 1.4159375000017462,
+      "sql_latency_seconds": 1.7292240000024321,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "28",
+      "query": "开利42QHC018FS的制冷剂充注量是多少公斤？",
+      "first_token_seconds": 1.749431000000186,
+      "sql_latency_seconds": 1.9734052999992855,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "29",
+      "query": "噪音最低的前8款壁挂式空调是哪些？请列出品牌、系列、型号、噪音和能效等级",
+      "first_token_seconds": 2.3666918000017176,
+      "sql_latency_seconds": 2.766515999999683,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "30",
+      "query": "连拍速度在20张每秒以上的微单相机，液晶屏尺寸和取景器分辨率分别是多少？",
+      "first_token_seconds": 5.158579999999347,
+      "sql_latency_seconds": 5.475152799997886,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "31",
+      "query": "哪些台式机配备了RTX 4060显卡？帮我列出品牌、型号和显存容量",
+      "first_token_seconds": 1.5878494999997201,
+      "sql_latency_seconds": 1.8467616000016278,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "32",
+      "query": "支持蓝牙5.2且有RGB灯效的台式机，它们的品牌、型号、显卡型号、散热器类型、电源功率和适用场景分别是什么？",
+      "first_token_seconds": 2.012850500002969,
+      "sql_latency_seconds": 2.50692170000184,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "33",
+      "query": "雷蛇 Blade 14 (2021) 这款笔记本的屏幕面板类型、显存容量、内存总容量，以及在天猫旗舰店最新一天的成交均价分别是多少？",
+      "first_token_seconds": 17.475965699999506,
+      "sql_latency_seconds": 18.446009100000083,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "34",
+      "query": "处理器核心数在8到16之间、内存容量不低于16GB、并且电源认证为80PLUS金牌的台式机有哪些，帮我看看品牌、型号、处理器型号、处理器核心数、内存容量和电源功率？",
+      "first_token_seconds": 1.7736805000022287,
+      "sql_latency_seconds": 2.1719813000017894,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "35",
+      "query": "处理器核心数在8到16之间、内存容量不低于16GB的台式机有哪些，列出品牌、型号、处理器型号和内存容量？",
+      "first_token_seconds": 1.6899832999988575,
+      "sql_latency_seconds": 1.9952112999999372,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "36",
+      "query": "我想找出WiFi标准是“Wi-Fi 7”，而且内存总容量正好是64GB的笔记本都有哪几款？请按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "first_token_seconds": 3.2932378000004974,
+      "sql_latency_seconds": 3.794552000003023,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "37",
+      "query": "电源认证为80PLUS金牌且内存类型是DDR5的台式机，它们的品牌、型号、处理器型号、内存容量和固态硬盘容量分别是多少？",
+      "first_token_seconds": 1.8842258000004222,
+      "sql_latency_seconds": 2.2208519999985583,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "38",
+      "query": "联想天骄550支持的最大内存是多少GB？",
+      "first_token_seconds": 3.313697500001581,
+      "sql_latency_seconds": 3.5374007999998867,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "39",
+      "query": "制冷能效比最高的前5款空调是哪些？请列出品牌、系列、型号、制冷能效比和能效等级",
+      "first_token_seconds": 1.5532951999994111,
+      "sql_latency_seconds": 1.8883703999999852,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "40",
+      "query": "蓝牙5.3版本、支持LDAC编解码并且有主动降噪的耳机，它们的品牌、型号、价格、降噪深度、耳机续航时长和充电接口类型分别是什么？",
+      "first_token_seconds": 2.728862099997059,
+      "sql_latency_seconds": 3.154312899998331,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "41",
+      "query": "支持主动降噪的入耳式耳机里，续航时长超过6小时的都有哪些型号，它们的价格和蓝牙版本分别是多少？",
+      "first_token_seconds": 1.9980894000000262,
+      "sql_latency_seconds": 2.29059849999976,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "42",
+      "query": "我想对比一下比德文豹Ultra、九号D20C和雅迪星跃S1这三款车，看看它们的电池类型、电池容量、续航里程、充电时间和价格，哪款性价比更高？按价格从低到高排",
+      "first_token_seconds": 2.550478599998314,
+      "sql_latency_seconds": 3.0816147999976238,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "43",
+      "query": "2025年4月2日这天，在上海的天猫旗舰店渠道里，成交均价最低的笔记本是哪一款？请把品牌名称、型号名称和成交均价一起列出来。",
+      "first_token_seconds": 2.8169167000014568,
+      "sql_latency_seconds": 3.3068156000008457,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "44",
+      "query": "支持WiFi控制和语音控制的立柜式空调，它们的品牌、型号、制冷量和年耗电量分别是多少？",
+      "first_token_seconds": 1.6310902999975951,
+      "sql_latency_seconds": 1.9670331999986956,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "45",
+      "query": "有没有嵌入式安装的、出风口数量4个、制冷功率在2000W以上、最大管道长度不低于30米、而且带自清洁和除湿功能的空调？帮我列一下",
+      "first_token_seconds": 5.008628799998405,
+      "sql_latency_seconds": 5.6010681000007025,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "46",
+      "query": "帮我把“三星 NP950XCJ-K02US”这款笔记本的关键信息查出来：主表里的产品标题、上市状态和上市日期、屏幕尺寸与分辨率、处理器型号、显卡型号；再把它对应配置里的配置名称、CPU型号、内存总容量和硬盘位1容量也一起列出来。",
+      "first_token_seconds": 1.7297045000013895,
+      "sql_latency_seconds": 2.4537366000004113,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "47",
+      "query": "续航张数最多的前10款数码相机有哪些？请列出品牌、型号、电池型号、电池容量和续航张数",
+      "first_token_seconds": 1.973841099999845,
+      "sql_latency_seconds": 2.2653927999999723,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "48",
+      "query": "帮我横向对比一下Sony MDR-7590、AKG Y500和Beats X Wireless，我想看看它们的价格、连接方式、蓝牙版本、线缆材质、充电接口类型和保修期",
+      "first_token_seconds": 5.817913099999714,
+      "sql_latency_seconds": 6.178150799998548,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "49",
+      "query": "漫步者Halley Ultra这款耳机的配置和参数都有哪些？",
+      "first_token_seconds": 1.4358996000009938,
+      "sql_latency_seconds": 1.631957900000998,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "50",
+      "query": "2025年4月7日这天，上海地区在天猫旗舰店卖得最好的笔记本是哪一款？请给出品牌名称、型号名称和当日销量。",
+      "first_token_seconds": 1.8877849000018614,
+      "sql_latency_seconds": 2.4970658000020194,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "51",
+      "query": "整机最重的台式机是哪台？我想了解它的品牌、型号、机箱类型和整机重量。",
+      "first_token_seconds": 1.3842674999978044,
+      "sql_latency_seconds": 1.6923720999984653,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "52",
+      "query": "我想看看有没有三相电源、适用面积在70平方米以上、能效等级不超过2级、带自清洁和除湿功能、而且室外机防腐等级达到C3的冷暖型空调，列出来看看？",
+      "first_token_seconds": 4.668731199999456,
+      "sql_latency_seconds": 5.341174999997747,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "53",
+      "query": "帮我比较一下松下FZ330、徕卡V-Lux 2和大疆Neo 5这三款相机，看看它们的产品类型、传感器尺寸、最大光圈、视频帧率和机身材质有什么不同？",
+      "first_token_seconds": 2.333157000000938,
+      "sql_latency_seconds": 2.699592400000256,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "54",
+      "query": "我想找噪音不超过20分贝、适用面积20平以上、有自清洁功能和除湿功能的壁挂式空调，最好是日立或者大金的，有哪些型号？",
+      "first_token_seconds": 2.8731645999978355,
+      "sql_latency_seconds": 3.4566904999992403,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "55",
+      "query": "在2025年4月的天猫平台上，按单日当日销售额从高到低排序，当日销售额最高的前5条记录对应的是哪些笔记本？请返回业务日期、品牌名称、型号名称和当日销售额。",
+      "first_token_seconds": 2.0226326000010886,
+      "sql_latency_seconds": 2.4835254000026907,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "56",
+      "query": "零跑猎豹C31 GT这款电摩各方面表现如何？帮我把所有参数信息都查出来看看",
+      "first_token_seconds": 2.2064342999983637,
+      "sql_latency_seconds": 2.4350505999973393,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "57",
+      "query": "车架材质是高强度钢铝混合车身的电动车都有哪些？给我看看品牌、系列、型号和整车重量",
+      "first_token_seconds": 2.5492634999973234,
+      "sql_latency_seconds": 2.7942655999977433,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "58",
+      "query": "防水等级达到IP67并且支持倒车功能的电动车，它们的品牌、型号、最高时速、档位数量、驱动方式和原产地分别是什么？",
+      "first_token_seconds": 2.3606849999996484,
+      "sql_latency_seconds": 2.675871700001153,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "59",
+      "query": "苹果Mac mini M2 MMFJ3CH/A的散热方式、操作系统版本、整机重量、无线网卡标准和蓝牙版本分别是什么？",
+      "first_token_seconds": 1.7786191000013787,
+      "sql_latency_seconds": 2.047765100000106,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "60",
+      "query": "我想对比一下JBL Tune 710BT、小米骨传导Sport和Beats Flex Active这三款耳机，看看它们的价格、耳机类型、佩戴方式、耳机续航时长和防水防尘等级分别是怎样的",
+      "first_token_seconds": 4.111808300000121,
+      "sql_latency_seconds": 4.529276699999173,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "61",
+      "query": "2020年到2023年之间发布的、续航时长超过30小时的头戴式蓝牙耳机有哪些？给我看看品牌、型号、价格和续航时长",
+      "first_token_seconds": 2.516846499998792,
+      "sql_latency_seconds": 2.9540721000012127,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "62",
+      "query": "价格在1000到2000元之间的头戴式耳机，它们的品牌、型号和蓝牙版本分别是什么？",
+      "first_token_seconds": 1.6385238000002573,
+      "sql_latency_seconds": 1.927806399999099,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "63",
+      "query": "2023年上市的台式机中，噪音最低的前5款是哪些？请列出品牌、型号、噪音等级、散热方式和适用场景",
+      "first_token_seconds": 2.2338544000012917,
+      "sql_latency_seconds": 2.5711566999998468,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "64",
+      "query": "帮我查一下三星 Galaxy Book3 Ultra 16 这款笔记本的屏幕响应时间是多少毫秒？",
+      "first_token_seconds": 2.4294089000031818,
+      "sql_latency_seconds": 2.871117000002414,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "65",
+      "query": "想查一下机械革命 曙光16Max 这款笔记本对应的配置里，WiFi 标准是什么？",
+      "first_token_seconds": 2.9269156999980623,
+      "sql_latency_seconds": 3.291330199997901,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "66",
+      "query": "三星 NP940XFG-KC1CN 这款笔记本的配置里，WiFi标准是什么？",
+      "first_token_seconds": 2.8540433999987727,
+      "sql_latency_seconds": 3.234752299998945,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "67",
+      "query": "机身材质是镁合金、铝合金的相机有哪些？请列出品牌、型号和机身重量",
+      "first_token_seconds": 1.3692551000021922,
+      "sql_latency_seconds": 1.6609177000027557,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "68",
+      "query": "我想找还在售的戴尔笔记本里，配置内存总容量至少64GB、并且在京东自营渠道出现过成交记录的有哪些？请按官方指导价从低到高列出型号名称、SKU编码、内存总容量GB和官方指导价。",
+      "first_token_seconds": 3.07461179999882,
+      "sql_latency_seconds": 3.7297417000008863,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "69",
+      "query": "我想找一款2020年以后出的微单相机，要镁合金机身，有电子取景器且分辨率在300万点以上，机身五轴防抖至少5级，还得有外接麦克风接口和耳机接口，适合拍视频用的，有哪些选择？",
+      "first_token_seconds": 2.7463425999994797,
+      "sql_latency_seconds": 3.6550992999982554,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "70",
+      "query": "噪音最低的台式机是哪款，它的品牌、型号、散热方式和噪音等级分别是多少？",
+      "first_token_seconds": 1.0550083000016457,
+      "sql_latency_seconds": 1.3566218000014487,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "71",
+      "query": "年耗电量在200到500度之间、压缩机保修年限不低于10年的全直流变频空调有哪些，按年耗电量从低到高排列，显示品牌、系列、型号、年耗电量、压缩机保修年限和变频类型",
+      "first_token_seconds": 1.2517759000002115,
+      "sql_latency_seconds": 1.695106900002429,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "72",
+      "query": "想筛一下宏碁目前在售、屏幕刷新率是165Hz的笔记本都有哪些？把每个型号的型号名称、CPU型号、WiFi标准和官方指导价列出来，并按官方指导价从高到低排序。",
+      "first_token_seconds": 3.249761299997772,
+      "sql_latency_seconds": 3.6849208999992697,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "73",
+      "query": "松下CS-TX71WKA的压缩机类型是什么？",
+      "first_token_seconds": 1.7669892000012624,
+      "sql_latency_seconds": 2.007680900002015,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "74",
+      "query": "处理器核心数达到16核及以上的台式机，它们的型号、处理器基础频率、最大睿频以及处理器缓存分别是多少？",
+      "first_token_seconds": 1.3852737000015622,
+      "sql_latency_seconds": 1.6610242999995535,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "75",
+      "query": "年耗电量最少的空调是哪个品牌的什么型号，它的能效等级是几级，制冷能效比和制热能效比各是多少？",
+      "first_token_seconds": 2.1376101999994717,
+      "sql_latency_seconds": 2.473330900000292,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "76",
+      "query": "奥林巴斯E-400的快门速度范围是什么？",
+      "first_token_seconds": 1.6273824999989301,
+      "sql_latency_seconds": 1.8159866999994847,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "77",
+      "query": "佳能EOS R10这款相机的连拍速度多少，ISO范围是什么，自动对焦点数有多少个，支持哪些对焦模式，能拍多高分辨率的视频，帧率多少？",
+      "first_token_seconds": 1.8683992000005674,
+      "sql_latency_seconds": 2.2789914999993925,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "78",
+      "query": "能查一下小米 X 14 Ultra 2023款 这款笔记本的配置里内存频率是多少MHz？",
+      "first_token_seconds": 1.7636614999973972,
+      "sql_latency_seconds": 2.170663599998079,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "79",
+      "query": "想筛一下在售的惠普笔记本里，配置CPU型号是155H、内存总容量至少24GB，而且在2025-04-07这天“线下零售”渠道是现货的有哪些配置？请列出型号名称、配置名称和当天券后价，并按券后价从低到高排。",
+      "first_token_seconds": 4.563246000001527,
+      "sql_latency_seconds": 5.392386300001817,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "80",
+      "query": "爬坡角度最大的前5款电动车有哪些，列出品牌、型号、爬坡角度和驱动方式？",
+      "first_token_seconds": 1.0258890000004612,
+      "sql_latency_seconds": 1.3309515000000829,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "81",
+      "query": "价格最贵的头戴式耳机是哪个品牌的什么型号，发布于哪一年，阻抗和灵敏度各是多少？",
+      "first_token_seconds": 1.855856700000004,
+      "sql_latency_seconds": 2.209556000001612,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "82",
+      "query": "哪些相机是镁合金机身的？帮我列出它们的品牌、型号、机身重量和防尘防水等级。",
+      "first_token_seconds": 1.8858176999965508,
+      "sql_latency_seconds": 2.138726499997574,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "83",
+      "query": "续航能力最强的数码相机是哪款，能拍多少张，用的什么电池？",
+      "first_token_seconds": 1.7291968999998062,
+      "sql_latency_seconds": 2.0200078999987454,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "84",
+      "query": "我想看看AKG K612 Pro这款耳机的价格、阻抗、最大输入功率、总谐波失真率和信噪比各是多少？",
+      "first_token_seconds": 1.9319991999982449,
+      "sql_latency_seconds": 8.556243800001539,
+      "repair_count": 1,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "85",
+      "query": "想筛选一下：独显型号是“GeForce RTX 4060”，并且WiFi标准为“Wi-Fi 6”的笔记本有哪些？请按官方指导价从高到低列出品牌名称、型号名称和产品标题。",
+      "first_token_seconds": 3.616507900002034,
+      "sql_latency_seconds": 4.154096099999151,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "86",
+      "query": "帮我找一下适用面积在20平方米以上、循环风量超过800立方米每小时、制热最低温度能到零下20度以下、并且有空气净化功能的直流变频空调有哪些？",
+      "first_token_seconds": 3.2334561000025133,
+      "sql_latency_seconds": 3.742980900002294,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "87",
+      "query": "机身最轻的前8款数码相机是哪些？请列出型号、品牌、产品类型、机身重量和机身材质",
+      "first_token_seconds": 1.6044927000002644,
+      "sql_latency_seconds": 1.8743589000005159,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "88",
+      "query": "连拍速度最快的数码相机是哪款，连拍速度是多少张每秒，它的ISO范围是什么？",
+      "first_token_seconds": 1.4799958000003244,
+      "sql_latency_seconds": 1.825972599999659,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "89",
+      "query": "有没有支持LDAC编解码、主动降噪深度在30dB以上、耳机续航不低于20小时、可以折叠、并且有APP支持的头戴式耳机？列出品牌、型号、价格、降噪深度和续航时长",
+      "first_token_seconds": 1.7036364000014146,
+      "sql_latency_seconds": 2.2265127999999095,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "90",
+      "query": "蓝牙5.3版本的耳机中，有APP支持并且支持空间音频的，它们的品牌、型号、价格和连接方式分别是什么？",
+      "first_token_seconds": 1.6192042999973637,
+      "sql_latency_seconds": 1.8641217999975197,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "91",
+      "query": "森海塞尔Momentum 3 Wireless的蓝牙版本是多少？",
+      "first_token_seconds": 3.510583700001007,
+      "sql_latency_seconds": 3.716936100001476,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "92",
+      "query": "USB接口总数最多的台式机是哪款？请告诉我品牌、型号、USB接口数量、USB Type-C接口数量以及上市年份。",
+      "first_token_seconds": 8.236334799999895,
+      "sql_latency_seconds": 8.563261899998906,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "93",
+      "query": "室外机防腐等级为C3、适用气候类型为T1的三相电空调，它们的型号、制冷量和制热量分别是多少？",
+      "first_token_seconds": 1.6533801000005042,
+      "sql_latency_seconds": 1.9760859000016353,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "94",
+      "query": "想了解一下Jabra Elite 85t这款耳机，它的耳机类型、麦克风数量、支持的编解码格式、是否支持无线充电以及保修期是多少？",
+      "first_token_seconds": 1.3711010000006354,
+      "sql_latency_seconds": 1.6686244999982591,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "95",
+      "query": "想对比一下森海塞尔ADAPT 761、Jabra Drive Max和Beats Fit Pro Wireless，主要关注价格、主动降噪、降噪深度、蓝牙版本、多点连接数量和耳机续航时长这几项",
+      "first_token_seconds": 3.7279086999988067,
+      "sql_latency_seconds": 4.083184199997049,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "96",
+      "query": "2024年上市的Mini-ITX机箱类型台式机，它们的品牌、型号、整机重量和产品尺寸分别是什么？",
+      "first_token_seconds": 2.6206308000000718,
+      "sql_latency_seconds": 2.943083199999819,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "97",
+      "query": "机身重量在300克到600克之间、有效像素不低于1000万、上市年份在2010到2020年之间且机身材质是镁合金的相机，按有效像素从高到低排列，显示品牌、型号、有效像素、机身重量和传感器尺寸？",
+      "first_token_seconds": 1.8286999000010837,
+      "sql_latency_seconds": 2.289234200001374,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "98",
+      "query": "2024年上市的带自清洁功能的柜式空调，室外机重量和室外机尺寸分别是多少？",
+      "first_token_seconds": 3.7199086000000534,
+      "sql_latency_seconds": 4.0793622999990475,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "99",
+      "query": "哪款电动车的爬坡角度最大？告诉我它的品牌、型号、爬坡角度以及驱动方式",
+      "first_token_seconds": 1.156009799997264,
+      "sql_latency_seconds": 1.4236328999977559,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "100",
+      "query": "有哪些支持8K视频拍摄且机身重量不超过700克的微单相机？",
+      "first_token_seconds": 3.6574436999981117,
+      "sql_latency_seconds": 4.015700399999332,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "101",
+      "query": "绿源劲途Max的防水等级是什么？",
+      "first_token_seconds": 1.5528890000023239,
+      "sql_latency_seconds": 1.7541125999996439,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "102",
+      "query": "格力天丽和格力大松这两个系列，在循环风量、噪音、除湿量、摆风方式和风速档位数上各是什么情况？",
+      "first_token_seconds": 4.100759400000243,
+      "sql_latency_seconds": 4.5055442999982915,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "103",
+      "query": "电源功率最高的台式机是哪款，它的品牌、型号、电源功率和电源认证分别是什么？",
+      "first_token_seconds": 1.5880272000031255,
+      "sql_latency_seconds": 1.8755740000015066,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "104",
+      "query": "帮我比较一下Sony WH-1000XM3和森海塞尔HE 1 Reference这两款耳机，主要看总谐波失真率、信噪比、频响范围、耳垫材质和头梁材质的区别",
+      "first_token_seconds": 1.735922899999423,
+      "sql_latency_seconds": 2.1430851000004623,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "105",
+      "query": "电池容量最大的6款蓝牙耳机是哪些？列出品牌、型号、电池容量和续航时长",
+      "first_token_seconds": 2.310726599996997,
+      "sql_latency_seconds": 2.648138900000049,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "106",
+      "query": "想问下松下GX880的液晶屏尺寸和分辨率各是多少，屏幕能翻转吗，有没有触摸屏，支不支持WiFi和蓝牙，充电方式是怎样的？",
+      "first_token_seconds": 2.560872800000652,
+      "sql_latency_seconds": 2.9302299000009953,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "107",
+      "query": "内存类型是DDR5并且支持扩展的台式机，它们的品牌、型号、内存频率和最大支持内存分别是多少？",
+      "first_token_seconds": 1.687826800000039,
+      "sql_latency_seconds": 1.9950334999994084,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "108",
+      "query": "我想对比一下宏碁PO9-900、微星MEG Trident X 10SD-010US和雷神ST-I7-32G512，看看它们的电源功率、电源认证、机箱类型、机箱材质、散热方式和散热器类型分别是什么样的？",
+      "first_token_seconds": 7.424900699999853,
+      "sql_latency_seconds": 8.144745599998714,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "109",
+      "query": "想找充电时长在1到2小时之间、充电盒重量30到50克、并且支持无线充电的入耳式耳机，帮我列出品牌、型号、充电时长、充电盒重量、无线充电支持和价格",
+      "first_token_seconds": 1.603591700000834,
+      "sql_latency_seconds": 2.052986400001828,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "110",
+      "query": "JBL Tour 800NC的完整规格信息能给我看一下吗",
+      "first_token_seconds": 1.6382534999975178,
+      "sql_latency_seconds": 1.8650673999982246,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "111",
+      "query": "我想找噪音不超过25分贝、能效比制冷在4.0以上、使用R32冷媒、带负离子功能和空气净化功能、而且适用面积在20到35平方米之间的壁挂式空调，有哪些选择？",
+      "first_token_seconds": 2.6819475999982387,
+      "sql_latency_seconds": 3.3329941000010876,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "112",
+      "query": "帮我筛选一下支持LDAC编解码、有Hi-Res认证、降噪深度在30dB以上、并且充电盒续航超过20小时的耳机，我要看品牌、型号、价格和降噪深度",
+      "first_token_seconds": 2.92480859999705,
+      "sql_latency_seconds": 3.252602599997772,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "113",
+      "query": "我想了解一下尼康P80这台相机，它的光学变焦是多少倍，镜头焦距范围覆盖多少，ISO范围怎样，内置闪光灯有没有，还有它支不支持WiFi和蓝牙？",
+      "first_token_seconds": 1.848494900001242,
+      "sql_latency_seconds": 2.167616700000508,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "114",
+      "query": "富士X-E4的传感器尺寸是多大的？",
+      "first_token_seconds": 1.449477599999227,
+      "sql_latency_seconds": 1.6929929999969318,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "115",
+      "query": "哪些电动车整车最重？列出前3款的品牌、型号、整车重量和最大载重",
+      "first_token_seconds": 1.9937156999985746,
+      "sql_latency_seconds": 2.296277999997983,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "116",
+      "query": "有哪些耳机的耳垫材质是蛋白皮的？帮我看看品牌、型号和佩戴方式",
+      "first_token_seconds": 1.821479599999293,
+      "sql_latency_seconds": 2.0140949999986333,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "117",
+      "query": "我想找显卡类型是独立显卡、显存容量不低于12GB、电源功率750W以上、主板规格ATX、支持扩展并且带有RGB灯效的台式机，请列出品牌、型号、显卡型号、显存容量、电源功率和电源认证",
+      "first_token_seconds": 2.0802191000002495,
+      "sql_latency_seconds": 2.5759773999998288,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "118",
+      "query": "年耗电量在200到500度之间、保修年限不少于3年且上市年份为2024年的直流变频空调有哪些，按年耗电量从低到高排列，显示品牌、系列、型号、年耗电量、保修年限和变频类型",
+      "first_token_seconds": 4.489455300001282,
+      "sql_latency_seconds": 4.9364399000005506,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "119",
+      "query": "荣耀 MagicBook Slim 16 Ultra 这款笔记本的屏幕面板类型、屏幕色域、屏幕亮度、CPU型号、内存总容量和电池容量分别是多少？",
+      "first_token_seconds": 4.009103599997616,
+      "sql_latency_seconds": 4.587327900000673,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "120",
+      "query": "想对比一下“15Z90RT-K.AA55C”和“NP930XCJ-K01US”这两款笔记本的屏幕尺寸、机身重量，以及它们对应配置里的CPU型号分别是什么？",
+      "first_token_seconds": 1.7219781999992847,
+      "sql_latency_seconds": 2.2253203000000212,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "121",
+      "query": "雷诺Zoe Riviera R135这款车的整车重量是多少公斤？",
+      "first_token_seconds": 1.667097499997908,
+      "sql_latency_seconds": 1.8487703999999212,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "122",
+      "query": "电源功率在600W以上且使用水冷散热的台式机中，整机功耗最高的前4款是哪些？请列出品牌、型号、电源功率、电源认证、整机功耗和散热器类型",
+      "first_token_seconds": 4.224362199998723,
+      "sql_latency_seconds": 4.625058399997215,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "123",
+      "query": "我想找还在售的惠普笔记本里，配置是锐龙9 8945HS、并且在“京东自营”渠道有过成交记录的型号有哪些？按官方指导价从高到低列出型号名称、SKU编码、CPU型号和官方指导价。",
+      "first_token_seconds": 4.295808400001988,
+      "sql_latency_seconds": 5.070753100000729,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "124",
+      "query": "我想查一下京东自营渠道在2025-04-02这天，上市状态为“在售”的笔记本里，券后价最低的前5个SKU分别是什么？请给出品牌名称、产品标题、SKU编码和券后价。",
+      "first_token_seconds": 1.9407174000007217,
+      "sql_latency_seconds": 2.471097000001464,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "125",
+      "query": "我想买LG的S3-W306K3AA，能帮我把这个型号的参数都拉出来看看吗",
+      "first_token_seconds": 1.904601800000819,
+      "sql_latency_seconds": 2.117173000002367,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "126",
+      "query": "帮我找找有没有适合游戏玩家用的、支持低延迟模式、蓝牙5.0以上版本的入耳式耳机？",
+      "first_token_seconds": 12.400574499999493,
+      "sql_latency_seconds": 12.621152100000472,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "127",
+      "query": "骑士K8这款车的防水等级是什么？",
+      "first_token_seconds": 2.2586167000008572,
+      "sql_latency_seconds": 2.4240308000007644,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "128",
+      "query": "帮我找一下2023年以后上市的、整车重量不超过60公斤、支持APP互联和GPS定位、续航里程在70公里以上的电动车，列出品牌、系列、型号、续航里程和价格",
+      "first_token_seconds": 2.186926999998832,
+      "sql_latency_seconds": 2.6394898999969882,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "129",
+      "query": "富士X70 Black这款相机的传感器尺寸、有效像素、最大光圈、连拍速度和续航张数分别是多少？",
+      "first_token_seconds": 6.923632999998517,
+      "sql_latency_seconds": 7.291313000001537,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "130",
+      "query": "Sony H5 Sport支持的编解码格式有哪些？",
+      "first_token_seconds": 2.333894200000941,
+      "sql_latency_seconds": 2.5224359999992885,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "131",
+      "query": "戴尔 Studio 1557 这款笔记本的主要参数和配置是什么（包括屏幕尺寸、处理器型号、显卡型号、内存总容量、硬盘位1容量）？",
+      "first_token_seconds": 2.36949420000019,
+      "sql_latency_seconds": 2.770543500002532,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "132",
+      "query": "液晶屏尺寸在3.0到3.5英寸之间、液晶屏分辨率在100万点到200万点之间、屏幕可翻转且支持触摸屏的相机有哪些，按有效像素从高到低排列，显示品牌、型号、液晶屏尺寸、液晶屏分辨率和有效像素？",
+      "first_token_seconds": 2.6619895999974688,
+      "sql_latency_seconds": 3.199912999996741,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "133",
+      "query": "想找续航8小时以上、重量不超过6克、有通话降噪功能、支持APP的蓝牙入耳式耳机，列出品牌型号价格和续航时长",
+      "first_token_seconds": 1.9873946999978216,
+      "sql_latency_seconds": 2.355839500000002,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "134",
+      "query": "想查一下2025年4月1日到2025年4月7日期间，在“线下零售”渠道里，屏幕刷新率在120Hz到240Hz之间的笔记本有哪些？按屏幕刷新率从高到低列出品牌名称、型号名称、SKU编码、业务日期和屏幕刷新率。",
+      "first_token_seconds": 2.7653557999983605,
+      "sql_latency_seconds": 3.416784100001678,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "135",
+      "query": "支持WiFi控制和语音控制的柜式空调，它们的品牌、型号、制冷量、循环风量和适用场景分别是什么？",
+      "first_token_seconds": 4.5134109999999055,
+      "sql_latency_seconds": 4.922314700001152,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "136",
+      "query": "想筛选一下：在售的华硕笔记本里，屏幕刷新率达到165Hz的型号有哪些？把型号名称、屏幕尺寸英寸和官方指导价列出来，并按官方指导价从高到低排序。",
+      "first_token_seconds": 2.3008353000004718,
+      "sql_latency_seconds": 2.6573578999996244,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "137",
+      "query": "哪些头戴式耳机的降噪深度最强？列出降噪最深的8款，显示品牌、型号和降噪深度",
+      "first_token_seconds": 2.0232185999993817,
+      "sql_latency_seconds": 2.407772599999589,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "138",
+      "query": "室外机最重的空调是哪款，它的安装方式是什么，管道最长能拉多远？",
+      "first_token_seconds": 3.4800945999995747,
+      "sql_latency_seconds": 3.754364100001112,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "139",
+      "query": "2023年上市的、带机身五轴防抖、有触摸屏、ISO上限能到25600以上的微单相机有哪些？",
+      "first_token_seconds": 5.6682342999993125,
+      "sql_latency_seconds": 6.290891599997849,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "140",
+      "query": "哪些空调使用R32冷媒、制冷量在3500W以上、能效比制热超过4.0，而且支持语音控制和睡眠模式，适合卧室用的？",
+      "first_token_seconds": 1.9772985999989032,
+      "sql_latency_seconds": 2.5279214000001957,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "141",
+      "query": "雷神911-X7A这台主机的显卡型号、显存容量、电源功率、散热方式和无线网卡标准分别是什么？",
+      "first_token_seconds": 1.832878699999128,
+      "sql_latency_seconds": 2.1426401999997324,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "142",
+      "query": "森海塞尔GSP 671的连接方式、声场类型、麦克风类型、耳机续航时长和耳机重量分别是怎样的？",
+      "first_token_seconds": 1.9568657999989227,
+      "sql_latency_seconds": 2.214569499999925,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "143",
+      "query": "电池容量最大的数码相机是哪款，电池容量多少毫安时，支持什么充电方式？",
+      "first_token_seconds": 1.521026800000982,
+      "sql_latency_seconds": 1.9985460999996576,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "144",
+      "query": "哪些相机是2022年上市的、带触摸屏并且支持RAW格式拍摄的？",
+      "first_token_seconds": 2.6423527999977523,
+      "sql_latency_seconds": 3.0092339999973774,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "145",
+      "query": "我想看看2018年上市的Canon卡片相机和2017年上市的徕卡微单相机，在有效像素、ISO范围、连拍速度、液晶屏分辨率和机身材质方面各有什么表现？",
+      "first_token_seconds": 5.097876100000576,
+      "sql_latency_seconds": 5.680502000002889,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "146",
+      "query": "有游戏模式并且支持低延迟模式的入耳式耳机，它们的品牌、型号、蓝牙版本、连接方式、延迟模式和防水防尘等级分别是什么？",
+      "first_token_seconds": 2.187050700002146,
+      "sql_latency_seconds": 2.577483299999585,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "147",
+      "query": "额定电压72V、峰值功率在3000W以上的电动车，它们的品牌、型号、电机类型、电机品牌、最高时速和续航里程分别是多少？",
+      "first_token_seconds": 1.8292279999986931,
+      "sql_latency_seconds": 2.1274312999994436,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "148",
+      "query": "2015年到2020年上市的、液晶屏分辨率在100万点以上且支持触摸屏的相机，按有效像素从高到低排列，显示品牌、型号、液晶屏分辨率和有效像素？",
+      "first_token_seconds": 1.6590439999999944,
+      "sql_latency_seconds": 2.0630483999993885,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "149",
+      "query": "我想筛选一下2025年4月1日到2025年4月7日期间，在“线下零售”渠道里，电池容量在56Wh到70Wh之间的笔记本有哪些？请按电池容量从大到小列出品牌名称、型号名称、SKU编码、业务日期和电池容量。",
+      "first_token_seconds": 3.1847420999984024,
+      "sql_latency_seconds": 3.8097215999987384,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "150",
+      "query": "帮我看看有没有电池是三元锂电池、充电时间6小时以内、支持APP互联、而且整车质保至少3年的电动车？",
+      "first_token_seconds": 1.7948197000005166,
+      "sql_latency_seconds": 2.2578572999991593,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "151",
+      "query": "循环风量最大的空调用的是什么冷媒，压缩机是什么类型的，制冷功率多大？",
+      "first_token_seconds": 5.363043000001198,
+      "sql_latency_seconds": 5.665484100001777,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "152",
+      "query": "大金和三星的壁挂式空调在制冷功率、制热功率、年耗电量和能效比方面各是什么情况？",
+      "first_token_seconds": 2.4874235000024782,
+      "sql_latency_seconds": 2.9362330000003567,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "153",
+      "query": "想找一款索尼E卡口的微单相机，要求连拍速度不低于10张每秒，有眼部对焦功能，并且支持WiFi，有哪些可以选？",
+      "first_token_seconds": 4.164594400001079,
+      "sql_latency_seconds": 4.569153500000539,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "154",
+      "query": "续航里程超过100公里且价格在5000元以下的电动车，它们的型号和电池容量分别是多少？",
+      "first_token_seconds": 1.6759090999985347,
+      "sql_latency_seconds": 1.9519994999973278,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "155",
+      "query": "帮我找出在售的荣耀笔记本里，屏幕亮度不低于500nit并且支持Wi‑Fi 6E的SKU有哪些？请列出SKU编码、产品标题、屏幕亮度nit和WiFi标准。",
+      "first_token_seconds": 3.2309213999978965,
+      "sql_latency_seconds": 3.8226862999981677,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "156",
+      "query": "佳能IXUS系列的DC-2000这款相机，它的传感器类型、传感器尺寸、有效像素、最大分辨率、连拍速度和续航张数分别是多少？",
+      "first_token_seconds": 1.9529179000019212,
+      "sql_latency_seconds": 2.3645228000023053,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "157",
+      "query": "苹果iMac M3 MQRR3LL/A的处理器最大睿频能到多少GHz？",
+      "first_token_seconds": 2.1846293000016885,
+      "sql_latency_seconds": 2.407576199999312,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "158",
+      "query": "价格在1000元以下、支持触控操作的入耳式耳机，它们的品牌、型号、蓝牙版本和防水防尘等级分别是什么？",
+      "first_token_seconds": 1.7853428999987955,
+      "sql_latency_seconds": 2.060411099999328,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "159",
+      "query": "轴距在1250到1350毫米之间、峰值功率不低于2500瓦而且有现货的电动车，帮我看看品牌、型号、轴距、峰值功率、续航里程和价格？",
+      "first_token_seconds": 1.5694077000007383,
+      "sql_latency_seconds": 2.0053903000007267,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "160",
+      "query": "朋友推荐我看看富士GFX 100 II这台中画幅微单，能不能帮我把它的详细参数都调出来看看？",
+      "first_token_seconds": 1.7288406000006944,
+      "sql_latency_seconds": 1.9105219999983092,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "161",
+      "query": "整车重量不超过50公斤并且支持APP互联的电动车，它们的品牌、型号、续航里程和最高时速分别是什么？",
+      "first_token_seconds": 1.9619901000005484,
+      "sql_latency_seconds": 2.276598100001138,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "162",
+      "query": "帮我找一下2020到2022年上市的、整机重量在5到10公斤之间、电源功率不超过600W的台式机，按上市年份从近到远排，显示品牌、型号、上市年份、上市月份、整机重量和电源功率？",
+      "first_token_seconds": 2.7774296999996295,
+      "sql_latency_seconds": 3.226117799997155,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "163",
+      "query": "雷神黑武士Titan这台主机配置怎么样？帮我查查它的详细规格",
+      "first_token_seconds": 2.32116379999934,
+      "sql_latency_seconds": 2.515873799999099,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "164",
+      "query": "想筛选一下在售的联想笔记本里，屏幕刷新率至少240Hz、屏幕尺寸为16英寸，并且在2025-04-06这天京东自营渠道是现货的配置有哪些？请列出型号名称、配置名称和当天券后价，并按券后价从低到高排序。",
+      "first_token_seconds": 4.427808200001891,
+      "sql_latency_seconds": 5.345942200001446,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "165",
+      "query": "储物箱容积在10到20升之间、整车重量不超过100公斤并且配备了GPS定位的电动车，帮我查一下品牌、型号、储物箱容积、整车重量和续航里程？",
+      "first_token_seconds": 2.3631567000011273,
+      "sql_latency_seconds": 2.7211311000028218,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "166",
+      "query": "噪音只有19分贝的空调是哪些品牌的什么系列？",
+      "first_token_seconds": 1.1466523000017332,
+      "sql_latency_seconds": 1.7647773000026064,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "167",
+      "query": "哪些相机的传感器尺寸是全画幅的？告诉我它们的品牌、型号和ISO范围。",
+      "first_token_seconds": 2.235430999997334,
+      "sql_latency_seconds": 2.458251599997311,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "168",
+      "query": "有没有驱动单元直径在40到53毫米之间、信噪比75到100之间的头戴式耳机？我想看看它们的品牌、型号、驱动单元直径、信噪比、阻抗和连接方式",
+      "first_token_seconds": 2.2022851999972772,
+      "sql_latency_seconds": 2.685570599998755,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "169",
+      "query": "蓝牙版本在5.0及以上、无线传输距离在10到30米之间并且支持主动降噪的耳机有哪些？请列出品牌、型号、蓝牙版本、无线传输距离和降噪深度",
+      "first_token_seconds": 3.183900199997879,
+      "sql_latency_seconds": 3.619295199998305,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "170",
+      "query": "长虹KFR-32GW/DHY+C1这款空调的安装方式、循环风量、制热最低温度、适用气候类型和防护等级各是什么？",
+      "first_token_seconds": 1.944383399997605,
+      "sql_latency_seconds": 2.257895599999756,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "171",
+      "query": "朋友推荐我看看富士X30 Advanced，这款卡片机到底怎么样，能把它的完整参数拉出来给我看看吗？",
+      "first_token_seconds": 1.9930542000001878,
+      "sql_latency_seconds": 2.183572500001901,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "172",
+      "query": "铁三角ATH-SQ505的耳垫材质是什么材料的？",
+      "first_token_seconds": 1.7584643999980472,
+      "sql_latency_seconds": 1.9307894999983546,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "173",
+      "query": "我在二手市场看到一台Canon EOS M，想全面了解下这款相机的各项参数再决定值不值得收，帮我查查吧",
+      "first_token_seconds": 1.4190435000018624,
+      "sql_latency_seconds": 1.5756789000006393,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "174",
+      "query": "三菱电机MSZ-EF25VES的制冷最高工作温度能到多少度？",
+      "first_token_seconds": 2.0655182999980752,
+      "sql_latency_seconds": 2.3346369999999297,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "175",
+      "query": "充电时间最短的电动车是哪款，它的电池类型和电池容量分别是什么？",
+      "first_token_seconds": 3.6355369000011706,
+      "sql_latency_seconds": 3.877217599998403,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "176",
+      "query": "台铃TL-Q15、立马领航S2和小牛Gova C2 Pro这三款车，哪个最轻？把它们的整车重量、续航里程、最高时速和价格都列出来对比一下",
+      "first_token_seconds": 2.618919600001391,
+      "sql_latency_seconds": 3.244296900000336,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "177",
+      "query": "帮我对比一下“三星 NP750QDA-KB2CN”和“外星人 R10”这两款笔记本的CPU型号、内存总容量以及2025年4月的成交均价分别是多少？",
+      "first_token_seconds": 19.89906400000109,
+      "sql_latency_seconds": 20.839102199999616,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "178",
+      "query": "我想筛选一下在售的荣耀笔记本：机身重量不超过1.3kg、屏幕尺寸在14英寸及以上、并且在2025-04-01这天京东自营是现货的配置有哪些？请给出型号名称、配置名称和当天券后价，并按券后价从低到高排。",
+      "first_token_seconds": 3.5041554999988875,
+      "sql_latency_seconds": 4.454270800000813,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "179",
+      "query": "帮我找一下佳能品牌的微单相机，要求有效像素在2000万以上，支持RAW格式，有双卡槽，并且机身重量不超过600克的，都有哪些型号？",
+      "first_token_seconds": 1.5925285999983316,
+      "sql_latency_seconds": 2.09411209999962,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "180",
+      "query": "采用水冷散热并且支持Wi-Fi 6E无线网卡的台式机，它们的品牌、型号、处理器型号、内存容量、显卡型号和电源功率分别是什么？",
+      "first_token_seconds": 1.5930006000016874,
+      "sql_latency_seconds": 1.9718070000017178,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "181",
+      "query": "三相电源的定频空调都有哪些，想了解它们的品牌、型号、制冷量、额定功率、适用面积和压缩机品牌？",
+      "first_token_seconds": 1.7588345000003756,
+      "sql_latency_seconds": 2.1300745000007737,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "182",
+      "query": "在2025年4月的京东平台上，按单日当日销量从高到低排序，当日销量最高的前5条交易记录对应的是哪些笔记本？请返回业务日期、品牌名称、型号名称和当日销量。",
+      "first_token_seconds": 3.062735999999859,
+      "sql_latency_seconds": 3.6413737000002584,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "183",
+      "query": "帮我对比一下“LG 14Z90RT-G.AA85C”和“HP DragonFly G4”这两款笔记本的CPU型号、显卡型号以及官方指导价分别是多少？",
+      "first_token_seconds": 10.539522099999886,
+      "sql_latency_seconds": 11.101014100000612,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "184",
+      "query": "使用R32冷媒、能效等级为1级、而且制热最低温度能到零下20度的空调有哪些？给我品牌、系列和型号",
+      "first_token_seconds": 2.3281033000021125,
+      "sql_latency_seconds": 2.598242600000958,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "185",
+      "query": "我想找适合客厅用的柜机，要求使用R32冷媒、带自清洁功能，而且噪音不超过50分贝，有哪些可以选？",
+      "first_token_seconds": 2.475028900000325,
+      "sql_latency_seconds": 2.9063470999972196,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "186",
+      "query": "内存频率最高的前7款台式机有哪些？请列出品牌、系列、型号、内存类型、内存频率和内存容量",
+      "first_token_seconds": 3.6046370999974897,
+      "sql_latency_seconds": 3.975536699999793,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "187",
+      "query": "帮我对比一下“MagicBook Pro 16 旗舰版”和“Yoga 7i Gen 9”这两款笔记本的机身重量、CPU核心数以及内存总容量分别是多少？",
+      "first_token_seconds": 4.7689811999989615,
+      "sql_latency_seconds": 5.307151000000886,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "188",
+      "query": "哪些电动车是2024年上市的，使用锂离子电池，并且有现货？",
+      "first_token_seconds": 2.1505467999995744,
+      "sql_latency_seconds": 2.4562702999974135,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "189",
+      "query": "有哪些电动车是2024年上市的？帮我列出品牌、系列、型号和价格",
+      "first_token_seconds": 1.9196120999986306,
+      "sql_latency_seconds": 2.1457402000014554,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "190",
+      "query": "我想看看京东自营渠道在2025-04-02这天券后价不超过3000元的笔记本有哪些？请把品牌名称、产品标题、SKU编码和券后价列出来，并按券后价从低到高排序。",
+      "first_token_seconds": 3.3291867000007187,
+      "sql_latency_seconds": 3.927291400003014,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "191",
+      "query": "2020年之后发布的、支持多点连接（连接数量大于1）的颈挂式蓝牙耳机，它们的品牌、型号、蓝牙版本、耳机续航时长和快充支持情况是怎样的？",
+      "first_token_seconds": 2.527994799998851,
+      "sql_latency_seconds": 2.8950646000012057,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "192",
+      "query": "帮我查一下三菱电机霓虹系列MSZ-NX50VFD这款空调的所有参数信息",
+      "first_token_seconds": 2.2778268000001844,
+      "sql_latency_seconds": 2.5300759000019752,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "193",
+      "query": "哪些电动车支持三电机全轮驱动？帮我看看品牌、型号、续航里程和最高时速",
+      "first_token_seconds": 1.9460677999995823,
+      "sql_latency_seconds": 2.2263090000014927,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "194",
+      "query": "电源认证为80PLUS铜牌的台式机有哪些？我想知道它们的品牌、型号和电源功率",
+      "first_token_seconds": 1.749032100000477,
+      "sql_latency_seconds": 1.9916387000012037,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "195",
+      "query": "有没有支持双卡槽并且能拍RAW格式的相机？我想知道它们的品牌、型号、存储卡类型和传感器尺寸。",
+      "first_token_seconds": 2.05539090000093,
+      "sql_latency_seconds": 2.308166300001176,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "196",
+      "query": "有哪些支持空间音频、带环境声模式、充电盒续航超过24小时的在售入耳式蓝牙耳机？",
+      "first_token_seconds": 2.8682680999991135,
+      "sql_latency_seconds": 3.306108900000254,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "197",
+      "query": "帮我找一下灵敏度在100到107之间、阻抗16到40欧姆、降噪深度25dB以上的在售耳机，显示品牌、型号、灵敏度、阻抗、降噪深度、价格和耳机类型",
+      "first_token_seconds": 3.1901378000002296,
+      "sql_latency_seconds": 3.6381723000013153,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "198",
+      "query": "帮我看看铁三角ATH-GL5 Limited这款耳机怎么样，把所有参数都列出来",
+      "first_token_seconds": 1.533622099999775,
+      "sql_latency_seconds": 1.7192715000019234,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    },
+    {
+      "id": "199",
+      "query": "电源功率最大的台式机是哪台？想看看它的品牌、型号、电源功率、电源认证和散热方式。",
+      "first_token_seconds": 2.344949500002258,
+      "sql_latency_seconds": 2.687944100001914,
+      "repair_count": 0,
+      "success": true,
+      "error": null
+    }
+  ]
+}
