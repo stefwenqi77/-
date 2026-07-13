@@ -1,7 +1,9 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from nl2sql.dynamic_schema import ColumnSchema, SchemaCatalog, TableSchema
-from scripts.validate_official_submission import validate_submission
+from scripts.validate_official_submission import load_submission_payload, validate_submission
 
 
 class SubmissionValidatorTests(unittest.TestCase):
@@ -51,6 +53,14 @@ class SubmissionValidatorTests(unittest.TestCase):
         self.assertTrue(
             {"placeholder_team_id", "result_count", "duplicate_id", "unsafe_sql"}.issubset(codes)
         )
+
+    def test_submission_loader_rejects_utf8_bom(self):
+        with TemporaryDirectory() as temp_dir:
+            path = Path(temp_dir) / "prediction.json"
+            path.write_text('{"team_id":"test","results":[]}', encoding="utf-8-sig")
+
+            with self.assertRaisesRegex(ValueError, "UTF-8 BOM"):
+                load_submission_payload(path)
 
 
 if __name__ == "__main__":

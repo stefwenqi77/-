@@ -23,6 +23,14 @@ from nl2sql.official_nl2sql import validate_official_sql  # noqa: E402
 REQUIRED_FIELDS = {"id", "query", "predicted_sql", "lantancy"}
 PLACEHOLDER_TEAM_IDS = {"team001", "team_id", "your_team_id", "请填写团队id"}
 LATENCY_PATTERN = re.compile(r"^(?:0|[1-9]\d*)(?:\.\d+)?s$")
+UTF8_BOM = b"\xef\xbb\xbf"
+
+
+def load_submission_payload(path: Path) -> dict[str, Any]:
+    raw = path.read_bytes()
+    if raw.startswith(UTF8_BOM):
+        raise ValueError("提交 JSON 必须使用 UTF-8 无 BOM 编码，当前文件包含 UTF-8 BOM")
+    return json.loads(raw.decode("utf-8"))
 
 
 def validate_submission(
@@ -139,7 +147,7 @@ def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     args = parse_args()
-    payload = json.loads(args.submission.read_text(encoding="utf-8-sig"))
+    payload = load_submission_payload(args.submission)
     report = validate_submission(
         payload,
         load_jsonl(args.test),

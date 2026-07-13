@@ -1397,3 +1397,12 @@ DeepSeek不应被完全删除，而应从“每题必调”改为“复杂题和
 - 正式格式校验：`Valid: True`、`Results: 613/613`、`Errors: 0`；重复 ID 0，兜底 SQL 0，SQL 解析错误 0。报告为 `reports/submission_validation_report_improved.json`。
 - 新候选生成时延平均 `5.704881s`、P50 `3.372s`、P95 `16.2726s`，高于旧基线 `5.038418s / 2.853s / 15.8796s`。这一轮不得宣称时延已改善；Prompt 缩短是代码层成果，API 网络长尾仍需平台复测。
 - 测试集无标准 SQL，因此无法在本地宣称新 613 条准确率提高；只能将它标记为“结构/语义改进候选”，官方分数提升必须以平台新一次评测为准。
+
+### 2026-07-13：V9.2.1 初赛提交 UTF-8 BOM 失败修复
+
+- 官方平台在下载文件后、SQL 匹配评测前报错：`Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)`。该次失败是 JSON 编码失败，平台未进入 SQL 准确率评分。
+- 本地复现确认：旧基线 `BOM=False`，新候选 `BOM=True`。根因是使用 Windows PowerShell `Set-Content -Encoding UTF8` 重组 613 条后写入了 BOM，而本地校验器使用宽松的 `utf-8-sig` 读取，未能提前拦截。
+- 已将 `output/prediction_test_improved_613.json` 与对应 metrics 转换为严格 UTF-8 无 BOM，不修改任何问题、SQL、ID、时延或队伍 ID。
+- `scripts/validate_official_submission.py` 改为严格 UTF-8 读取，检测到 BOM 会直接报错；新增回归测试 `test_submission_loader_rejects_utf8_bom`。
+- 修复后验收：`BOM=False`，首字节为 `{` 的 ASCII 123，严格 `encoding='utf-8'` 解析成功，队伍 ID `2075438978563178497`，数量 `613/613`，提交校验 `Valid: True`、`Errors: 0`。
+- 全量自动化测试更新为 `179/179` 通过。修复文件 SHA-256：`E1D32B5F243C5A8421E125180EDF523AB831A00270E272B027418962E0F3424A`。
